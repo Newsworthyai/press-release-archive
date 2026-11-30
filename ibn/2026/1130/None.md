@@ -1,41 +1,37 @@
-# BioMedNewsBreaks – MindBio Therapeutics Corp. (CSE: MBIO; Frankfurt: WF6; OTCQB: MBQIF) Negotiates Proposed Settlement to Significantly Reduce Outstanding Debt
+# Safe Pro Group Inc. (NASDAQ: SPAI) Awarded Contract to Deliver American AI Technology to Help Support Ukraine’s National Demining Crisis
 
-This article has been disseminated on behalf of MindBio Therapeutics Corp. and may include paid advertising.
+* Safe Pro Group just announced it has been awarded a contract by the Ukrainian Deminers Association (“UDA”) to support Ukraine’s national demining crisis with American AI technology.
+* Currently, over six million Ukrainians live in or around heavily mined and contaminated areas, impacting around $11 billion in agriculture business each year, making demining these areas crucial both for saving lives and helping Ukraine’s economy.
+* The initial project will use Safe Pro’s SpotlightAI, a cloud-based hyper scalable AI-powered image analysis and threat mapping platform, to show the practical application of using drones and remote sensing to inspect contaminated areas.
 
- MindBio Therapeutics (CSE: MBIO; Frankfurt: WF6; OTCQB: MBQIF) announced that it has negotiated a proposed settlement with lender Riverfort Global Opportunities PCC Limited to reduce its outstanding debt from $2,235,186 to $950,000, together with additional equity conversion entitlements. Under the proposed terms, the lender and a third-party facilitator will each have the right to convert up to an additional $150,000 into common shares at the applicable 20-day volume-weighted average price (“VWAP”). Each will also receive 500,000 common share purchase warrants exercisable at $0.16 per share and an additional 500,000 warrants exercisable at $0.30 per share. The settlement remains subject to definitive closing documentation and applicable regulatory and stock exchange approvals.
+ Safe Pro Group (NASDAQ: SPAI), a provider of AI-enabled defense, security, and situational awareness solutions, just announced that it has been awarded a contract by the Ukrainian Deminers Association (“UDA”) under a United Nations Mine Action Service (“UNMAS”) Program to deliver American AI technology to support Ukraine’s national demining crisis (https://ibn.fm/dgbCi).
 
- The proposed settlement is expected to strengthen MindBio’s balance sheet and allow the company to focus resources on commercializing its proprietary artificial intelligence (“AI”)-driven voice intoxication detection technology. Final software testing and hardware integration of its Edge AI intoxication detection kiosks are underway, with the company recently reporting accuracy levels of up to 83% across its intoxication detection models. MindBio expects to unveil its initial commercial product strategy and outline its pathway toward commercial deployment shortly.
+ Today, more than six million Ukrainians live either in or around heavily mined and contaminated areas, and this impacts over $11 billion in agriculture business annually. Demining these areas not only saves lives, but also aids in Ukraine’s…
 
- To view the full press release, visit https://ibn.fm/LuTU4
+ Read More>>
 
- About MindBio Therapeutics Corp.
+ NOTE TO INVESTORS: The latest news and updates relating to SPAI are available in the company’s newsroom at https://ibn.fm/SPAI
 
- MindBio is a biotechnology company that is commercialising AI prediction technologies for drug and alcohol intoxication detection via voice analysis. The AI prediction model uses over 50 million data points to predict alcohol intoxication with remarkable accuracy, just by using the human voice. The Company is developing an enterprise platform including Edge-AI kiosks integrating bespoke hardware and software for the detection of drug and alcohol intoxication using the human voice and AI in a range of enterprise environments including the mining industry, aviation, construction and law enforcement.
+ About MissionIR
 
- NOTE TO INVESTORS: The latest news and updates relating to MBQIF are available in the company’s newsroom at https://ibn.fm/MBQIF
+ MissionIR (“MIR”) is a specialized communications platform with a focus on assisting IR firms with syndicated content to enhance the visibility of private and public companies within the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, MIR is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, MIR brings its clients unparalleled recognition and brand awareness.
 
- About BioMedWire
+ MIR is where breaking news, insightful content and actionable information converge.
 
- BioMedWire (“BMW”) is a specialized communications platform with a focus on the latest developments in the Biotechnology (BioTech), Biomedical Sciences (BioMed) and Life Sciences sectors. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, BMW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, BMW brings its clients unparalleled recognition and brand awareness.
+ For more information, please visit www.MissionIR.com
 
- BMW is where breaking news, insightful content and actionable information converge.
+ Please see full terms of use and disclaimers on the MissionIR website applicable to all content provided by MIR, wherever published or re-published: https://www.MissionIR.com/Disclaimer
 
- To receive SMS alerts from BioMedWire, “Biotech” to 888-902-4192 (U.S. Mobile Phones Only)
+ MissionIRAustin, Texaswww.MissionIR.com512.354.7000 OfficeEditor@MissionIR.com
 
- For more information, please visit https://www.BioMedWire.com
-
- Please see full terms of use and disclaimers on the BioMedWire website applicable to all content provided by BMW, wherever published or re-published: https://www.BioMedWire.com/Disclaimer
-
- BioMedWireAustin, Texaswww.BioMedWire.com512.354.7000 OfficeEditor@BioMedWire.com
-
- BioMedWire is powered by IBN 
+ MissionIR is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/bmw/biomednewsbreaks-mindbio-therapeutics-corp-cse-mbio-frankfurt-wf6-otcqb-mbqif-negotiates-proposed-settlement-to-significantly-reduce-outstanding-debt/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/mir/safe-pro-group-inc-nasdaq-spai-awarded-contract-to-deliver-american-ai-technology-to-help-support-ukraines-national-demining-crisis/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/mindbio-slashes-debt-to-950k-focuses-on-ai-intoxication-detection/6e5d3c76e316294dd4c901ec7a97ef1d) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/safe-pro-group-wins-contract-to-deploy-ai-demining-tech-in-ukraine/b4d5292a0a7c6e4753d35728d954f092) 
 
  
 
@@ -43,4 +39,4 @@ This article has been disseminated on behalf of MindBio Therapeutics Corp. and m
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2611/30/chipaCEn.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2611/30/bossZI06.webp)
