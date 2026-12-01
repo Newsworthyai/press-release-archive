@@ -1,30 +1,60 @@
-# Moody's upgrades SeABank's Long-term Deposit and Issuer Ratings to Ba2, Stable Outlook
+# Kling AI Integrates Dolby Vision for AI Video Creation
 
-HANOI, VIETNAM – [Media OutReach Newswire](https://www.media-outreach.com/) – 1 December 2026 – Moody's Ratings (Moody's) has upgraded the long-term local- and foreign-currency deposit ratings and Issuer Ratings of Southeast Asia Commercial Joint Stock Bank (SeABank, HOSE: SSB) to Ba2 from Ba3. At the same time, Moody's has revised the Bank's rating outlook to Stable from Positive.    The rating action forms part of Moody's latest assessment of 13 Vietnamese banks, announced on November 30, following the agency's upgrade of Vietnam's sovereign rating from Ba2 to Ba1 on November 27, with the outlook revised from Positive to Stable. Vietnam's Ba1 sovereign rating is now one notch below investment grade on Moody's rating scale. The upgrade reflects improvements in institutional quality, policy effectiveness, economic growth prospects and overall economic resilience.   Following this rating action, SeABank's long-term local- and foreign-currency deposit ratings and Issuer Ratings stand at Ba2, one notch above the Bank's Baseline Credit Assessment (BCA) of Ba3. This reflects Moody's assessment of a moderate likelihood of government support for the Bank in times of need. The revision of SeABank's outlook to Stable is aligned with the Stable outlook on Vietnam's sovereign rating.   SeABank's current BCA dates from Moody's July 2026 rating action, when the agency upgraded the Bank's BCA and Adjusted BCA to Ba3, its long-term Counterparty Risk Ratings (CRRs) to Ba2, and its long-term Counterparty Risk Assessment to Ba2(cr). The BCA upgrade at that time reflected improvements in SeABank's standalone credit profile, underpinned by stable asset quality, a strengthened capital base and enhanced risk management capabilities.   The November 2026 rating action further recognizes SeABank's improved credit standing, reflecting both its intrinsic credit strength and the additional rating uplift arising from Moody's assessment of potential government support.   Looking ahead, SeABank's ratings could be upgraded if the Bank's BCA and Vietnam's sovereign rating continue to improve. An upgrade of the Bank's BCA could be supported by sustained improvements in key financial metrics, including LSF/TBA, CBL/TBA and NI/TA, while maintaining stable asset quality and a strong capital position.  Hashtag: #SeABank #SSB #Moodys[https://seabank.com.vn/](https://seabank.com.vn/)The issuer is solely responsible for the content of this announcement. 
+LOS ANGELES, US – [Media OutReach Newswire](https://www.media-outreach.com/) – 1 December 2026 – Kling AI today announced the integration of Dolby Vision® into its AI video creation workflow. The collaboration marks the first time Dolby Vision has been made available within an AI video generation platform. With this adoption, creators can select Dolby Vision directly within the Kling AI workflow, bringing a compelling visual experience to the videos they create.    AI video creation is moving fast. Today, creators can do much more than turn an idea into a video: they can bring imaginative worlds to life, create cinematic scenes, animate still images, and experiment with increasingly realistic motion and visual storytelling. As these capabilities continue to evolve, the quality of the final image is becoming just as important as the creative possibilities themselves.   Dolby Vision is an advanced high dynamic range (HDR) visual experience used across film, television, streaming services, and UGC. By bringing Dolby Vision into Kling AI, the two companies are working to make high-quality visual experiences accessible to more creators.   "Creators have more freedom than ever to imagine and make the videos they want. Now, they have another way to make those creations look even better," Wayne Wen, Head of Product & Operations, KlingAI. "By bringing Dolby Vision directly into the Kling AI workflow, we're making it easier for creators to add greater depth, richer colors, and more visual impact to their AI-generated videos."   "Dolby has always taken our technology to where content gets created, and today that means bringing Dolby Vision to a new generation of AI-powered creation tools," said John Couling, Senior Vice President, Entertainment, Dolby Laboratories. "We're evolving how we deliver Dolby Vision, so it can work directly inside new content tools and use cases, helping more videos feel vivid and true to the choices behind it. Our collaboration with Kling AI is an important step in that direction."   Using Dolby Vision within Kling AI Kling AI enables users to transform text prompts and images into dynamic videos with expressive motion, detailed environments, and increasingly sophisticated visual storytelling.   With this latest integration, creators can apply Dolby Vision to their finished videos through a simple click, to enhance their visuals with brighter highlights, deeper blacks, richer colors, and more vivid details.   Taking AI Video Quality to the Next Level As generative AI continues to reshape the creative landscape, the possibilities of video creation are expanding rapidly through the simplicity of just an idea, a prompt, or a single image.   Kling AI is pushing these possibilities forward by giving creators more ways to shape their videos, from generating scenes and building characters to creating fluid motion and more visually sophisticated content. The integration of Dolby Vision into the workflow adds another dimension to this experience, helping creators present their finished videos with a premium HDR look.   More Ways to Bring Creative Ideas to Life From vibrant scenes and imaginative worlds to social videos and everyday visual stories, Kling AI aims to make powerful video creation tools accessible to creators with different levels of experience and creative ambitions.   With Dolby Vision now integrated into Kling AI's video creation workflow, users can give their videos a premium HDR visual experience with just a simple selection. Their creations can be shared and experienced on Dolby Vision-compatible platforms and devices. Hashtag: #KlingAI #DolbyVision #AIVideoCreationThe issuer is solely responsible for the content of this announcement. 
 
 ---
 
-[Original/Source Press Release](https://www.media-outreach.com/news/vietnam/2026/12/01/505598/)
+[Original/Source Press Release](https://www.media-outreach.com/news/united-states/2026/12/01/505605/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/moody-s-upgrades-seabank-to-ba2-outlook-stable/4749b2f7d418ce0ef9df70b96076cb1f) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kling-ai-integrates-dolby-vision-for-first-time-in-ai-video-creation/6023b84a0d68cbb5a32ef7a12c3f49fa) 
 
 
-Pickup - [https://advos.io/en](https://advos.io/en/moodys-upgrades-seabank-to-ba2-stable-outlook-signaling-stronger-vietnamese-banking-sector)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/moodys-upgrades-seabank-to-ba2-aligning-with-vietnams-improved-sovereign-rating)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/moodys-upgrades-seabank-to-ba2-stable-outlook)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
 
-Pickup - [https://burstable.news](https://burstable.news/news/moodys-upgrades-seabank-to-ba2-with-stable-outlook-following-vietnam-sovereign-rating-action)
+Pickup - [https://advos.io/en](https://advos.io/en/kling-ai-becomes-first-ai-video-platform-to-integrate-dolby-vision)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/moodys-upgrades-seabank-to-ba2-signaling-stronger-credit-profile-and-sovereign-tailwinds)
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
 
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/moodys-lifts-seabank-deposit-and-issuer-ratings-to-ba2-with-stable-outlook)
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
+
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
+
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
+
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
+
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
+
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
+
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/mediaoutreach/kling-ai-integrates-dolby-vision-for-ai-video-creation)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/kling-ai-integrates-dolby-vision-bringing-hdr-quality-to-ai-generated-videos)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/kling-ai-brings-dolby-vision-to-ai-video-generation-for-the-first-time)
+
+Pickup - [https://burstable.news](https://burstable.news/news/kling-ai-brings-dolby-vision-to-ai-video-generation-for-the-first-time)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kling-ai-bringt-dolby-vision-erstmals-in-die-ki-videogenerierung)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kling-ai-lleva-dolby-vision-a-la-generacion-de-video-con-ia-por-primera-vez)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kling-ai-integre-dolby-vision-a-la-generation-de-videos-par-ia-pour-la-premiere-fois)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kling-ai-traz-dolby-vision-para-a-geracao-de-video-por-ia-pela-primeira-vez)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kling-ai-integrates-dolby-vision-bringing-premium-hdr-to-ai-video-creation)
+
+Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/kling-ai-integrates-dolby-vision-bringing-premium-hdr-to-ai-video-creation)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/mediaoutreach/qrcode/2612/1/envyE4mQ.webp)
+![Blockchain Registration](https://cdn.newsramp.app/mediaoutreach/qrcode/2612/1/waitImyl.webp)
