@@ -1,33 +1,33 @@
-# Woodstock Launches Kava Drinks: A Better Way to Unwind
+# Meiogenix Launches Industry Advisory Board with Global Seed Leaders to Advance Resilient Tomato Varieties
 
-SOMERVILLE, MA, DECEMBER 1, 2026
+RESEARCH TRIANGLE PARK, N.C. – DECEMBER 1, 2026
 
-Woodstock, the iconic brand born from the 1969 festival, introduces Woodstock Kava: THC-free, alcohol-free drinks crafted for unwinding and connection. The line debuts in two flavors, Raspberry Lychee (Solace) and Yuzu Ginger (Chill), available now at SipWoodstock.com and shipping to all 50 states.
+Meiogenix today announced the launch of its Industry Advisory Board (IAB) following its inaugural meeting. The IAB supports Meiogenix’s ongoing collaboration with the Boyce Thompson Institute (BTI) under a Seeding Solutions grant jointly funded by Meiogenix and the Foundation for Food & Agriculture Research (FFAR). The board will provide strategic input on research priorities, breeding relevance, commercial applicability and potential routes to industry adoption as the project advances toward translation.
 
 To view the full announcement, including downloadable images, bios, and more, click here.
 
-Key Takeaways:* Woodstock launches Woodstock Kava, a THC-free, alcohol-free kava beverage for unwinding and connection, available now at SipWoodstock.com with shipping to all 50 states.
-* Woodstock Kava uses a micro-encapsulated extract concentrated to 75%+ kavalactones sourced exclusively from the lateral noble root, with each can delivering 50 mg kavalactones, 200 mg L-Theanine, 100 mg organic Lion's Mane, and a QR code linking to current lab results.
-* The line debuts in Raspberry Lychee (Solace) and Yuzu Ginger (Chill) flavors and sells in 4-packs per flavor or a Variety Pack priced at $19.99 and $35.99, respectively.
+Key Takeaways:* Meiogenix's Industry Advisory Board supports the company's ongoing collaboration with the Boyce Thompson Institute (BTI) under a Seeding Solutions grant jointly funded by Meiogenix and the Foundation for Food & Agriculture Research (FFAR).
+* The founding industry advisors are globally recognized leaders in vegetable breeding and seed innovation, spanning fresh market and processing value chains.
+* The Industry Advisory Board will support a $2 million collaboration focused on identifying beneficial diversity from wild tomato relatives and developing approaches to introduce prioritized drought-tolerance and early blight resistance traits into breeding germplasm.
 
-[Click image above to view full announcement.](https://newsworthy.reportablenews.com/pr/woodstock-launches-kava-drinks-a-better-way-to-unwind)
+[Click image above to view full announcement.](https://meiogenix.reportablenews.com/pr/meiogenix-launches-industry-advisory-board-with-global-seed-leaders-to-advance-resilient-tomato-varieties)
 
-About Woodstock
+About Meiogenix
 
-Since the 1969 festival, Woodstock has stood for peace, love, music and bringing people together. Today the brand channels that spirit into elevated, better-for-you beverages, including Woodstock Kava, designed to help people connect, unwind and feel good. Learn more at SipWoodstock.com.
+Meiogenix, Inc. is a biotechnology company developing AI-powered precision breedingtechnologies that target recombination to increase access to natural genetic diversity of crops and accelerate the development of next‑generation varieties. By precisely stimulating natural meiotic recombination, Meiogenix helps plant breeders unlock hard‑to‑access genomic regions and assemble complex traits more efficiently across major crops. For more information, visit www.meiogenix.com.
 
-Contacts:Alexandra Van Iden 310-487-4628alexandra@weareprismatics.com
+Contacts:Sara Winterssara@agtechpr.com
 
-Source: Newsworthy.ai
+Source: Meiogenix
 
 Distributed by: Reportable, Inc. 
 
 ---
 
-[Original/Source Press Release](https://newsworthy.reportablenews.com/pr/woodstock-launches-kava-drinks-a-better-way-to-unwind)
+[Original/Source Press Release](https://meiogenix.reportablenews.com/pr/meiogenix-launches-industry-advisory-board-with-global-seed-leaders-to-advance-resilient-tomato-varieties)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/woodstock-launches-kava-drinks-alcohol-free-thc-free-unwinding/ef2ee09ea9551de88bc11fd7eeea93b0) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/meiogenix-launches-industry-advisory-board-to-advance-resilient-tomato-varieties/5cc3749a6e56ef6d656735dff9176074) 
 
  
 
@@ -35,4 +35,4 @@ Distributed by: Reportable, Inc.
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/reportable/qrcode/2612/1/tintUYtE.webp)
+![Blockchain Registration](https://cdn.newsramp.app/reportable/qrcode/2612/1/glowwVvd.webp)
