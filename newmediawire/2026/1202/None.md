@@ -1,20 +1,20 @@
-# Safe Pro Group (SPAI) Awarded Contract to Deliver American AI Technology to Help Support Ukraine's National Demining Crisis
+# BOXABL (BXBL) Unveils AI-Integrated Organizational Structure
 
-* Safe Pro Group just announced it has been awarded a contract by the Ukrainian Deminers Association (“UDA”) to support Ukraine’s national demining crisis with American AI technology.
-* Currently, over six million Ukrainians live in or around heavily mined and contaminated areas, impacting around $11 billion in agriculture business each year, making demining these areas crucial both for saving lives and helping Ukraine’s economy.
-* The initial project will use Safe Pro’s SpotlightAI, a cloud-based hyper scalable AI-powered image analysis and threat mapping platform, to show the practical application of using drones and remote sensing to inspect contaminated areas.
+LOS ANGELES, CA - December 2, 2026 (NEWMEDIAWIRE) - BOXABL (NASDAQ: BXBL), a technology company specializing in modular building systems, unveiled a new organizational structure designed to integrate artificial intelligence (“AI”) through Grok Bot across its operations and board of directors. The proposed model centers on BrainBox, a central knowledge repository that will connect 10 departmental AI lieutenants designed to capture institutional knowledge, best practices and regulatory requirements. The structure also includes personal assistant bots for employees, task-specific service bots and a dedicated Board Advisor bot to support corporate governance.
 
- LOS ANGELES, CA - December 2, 2026 (NEWMEDIAWIRE) - Safe Pro Group (NASDAQ: SPAI), a provider of AI-enabled defense, security, and situational awareness solutions, just announced that it has been awarded a contract by the Ukrainian Deminers Association (“UDA”) under a United Nations Mine Action Service (“UNMAS”) Program to deliver American AI technology to support Ukraine’s national demining crisis (https://ibn.fm/dgbCi).
+ ![](http://newmediawire.s3.amazonaws.com/6b105ebbda846f0bfdc82680_1)
 
- ![](http://newmediawire.s3.amazonaws.com/6b0f0e24da846f0bfdc82664_1)
+ The initiative is designed to streamline operations through AI-supported marketing campaigns, inbound lead management, customer service, employee management and regulatory compliance. Co-founder and co-CEO Paolo Tiramani said the approach applies the company’s philosophy of repeatable manufacturing processes to its corporate operations, with the goal of improving knowledge sharing and employee efficiency.
 
- Today, more than six million Ukrainians live either in or around heavily mined and contaminated areas, and this impacts over $11 billion in agriculture business annually. Demining these areas not only saves lives, but also aids in Ukraine’s…
+ To view the full press release, visit https://ibn.fm/HMg3H
 
- Read More
+ About BOXABL
+
+ Since its founding in 2017, BOXABL has raised more than $230 million from more than 50,000 investors. The North Las Vegas-based company is working to transform the housing industry through innovative technology and design, with a mission of making housing affordable at mass-production scale. BOXABL’s flagship product, the Casita, is a 361-square-foot studio unit with a full kitchen, bathroom and utilities that unfolds on-site in under an hour. The company also offers the smaller, 120-square-foot Baby Box and is developing stackable and connectable modules designed to form townhomes, multifamily units and larger single-family homes. BOXABL began trading on the Nasdaq Stock Market under the ticker symbol “BXBL” on July 20, 2026, following completion of its business combination with FG Merger II Corp.
 
  Please see full terms of use and disclaimers on the InvestorBrandNetwork website applicable to all content provided by IBN, wherever published or re-published: https://IBN.ai/Disclaimer
 
- The latest news and updates relating to SPAI are available in the company’s newsroom at https://ibn.fm/SPAI
+ The latest news and updates relating to BXBL are available in the company’s newsroom at https://ibn.fm/BXBL
 
  Forward Looking Statements
 
@@ -24,10 +24,10 @@ View the original release on www.newmediawire.com
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/safe-pro-group-spai-awarded-contract-to-deliver-american-ai-technology-to-help-support-ukraine-s-national-demining-crisis-7091687)
+[Original/Source Press Release](https://www.newmediawire.com/news/boxabl-bxbl-unveils-ai-integrated-organizational-structure-7091693)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/safe-pro-group-wins-contract-to-deploy-ai-demining-tech-in-ukraine/aa03091963e3f274680f5164d43a1aff) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/boxabl-unveils-ai-integrated-organizational-structure-with-grok-bot/5f6bb82e8566c6f203fcf37ec218a36b) 
 
  
 
@@ -35,4 +35,4 @@ View the original release on www.newmediawire.com
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/2/echoio1m.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/2/lamby1GL.webp)
