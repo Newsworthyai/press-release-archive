@@ -1,72 +1,52 @@
-# Adaptogenics Health Corp. (CSE: ADPT) Builds Leadership, U.S. Investor Reach with Mitochondrial Biology in Focus
+# TinyGemsBreaks – AZIO AI Holdings, Inc. (NASDAQ: AZIO) Details First Enterprise GPU Cloud Compute Services Agreement
 
-Disseminated on behalf of Adaptogenics Health Corp. and may include paid advertising.
+AZIO AI Holdings (NASDAQ: AZIO) announced details of its first enterprise GPU cloud compute services agreement, entered into Nov. 19, 2026, representing approximately $90.1 million in aggregate scheduled customer service fees through July 2031. Through a corresponding capacity agreement with Konsttech LTD. (“KONST”), AZIO is providing an enterprise AI compute customer with access to 576 NVIDIA B300 Blackwell Ultra GPUs across 72 compute nodes, delivering contracted minimum FP16 performance of 1.296 exaFLOPS. AZIO has received approximately $2.27 million as the first installment of a $10 million deposit.
 
- * The FDA’s 2025 approval of elamipretide as the first treatment for Barth syndrome marked a milestone for drugs that target the mitochondria.
-* A 2025 review identified mitochondrial dysfunction as a central driver of age-related muscle loss, extending the field’s relevance far beyond rare disease.
-* Adaptogenics Health Corp., led by a CEO whose published work includes mechanistic research on elamipretide, which is not a company asset, has made mitochondrial biology a core focus and recently uplisted to the OTCQB Venture Market.
+ Under the capital-light arrangement, KONST operates the computing capacity without AZIO acquiring GPU hardware. Substantially all scheduled customer service fees are payable to KONST, with AZIO expecting a contractual spread of approximately $473,000 before other expenses over the agreement’s term, assuming full contractual performance. The aggregate contract value does not represent anticipated recognized revenue, earnings or guaranteed collections, and gross versus net revenue recognition remains subject to accounting review.
 
- The mitochondria, the structures that produce most of a cell’s energy, have long been one of biology’s most compelling and elusive drug targets, and a 2025 FDA approval showed that peptides can reach them. Adaptogenics (CSE: ADPT) is now led by a scientist whose published work includes foundational mechanistic research on that peptide, and the company has made mitochondrial biology a pillar of its new strategy.
+ To view the full press release, visit https://ibn.fm/hswOQ
 
- In September 2025, the U.S. Food and Drug Administration (“FDA”) granted accelerated approval to Stealth BioTherapeutics’ Forzinity (elamipretide) as the first treatment for Barth syndrome, a rare, serious and life-threatening disease of the mitochondria. The FDA describes Forzinity as a mitochondrial cardiolipin binder, injected under the skin once a day to improve…
+ About AZIO AI Holdings Inc.
 
- Read More>>
+ AZIO AI Holdings is a technology infrastructure company focused on developing, owning, and operating artificial intelligence data centers, enterprise GPU compute infrastructure, digital power solutions and digital asset mining operations.
 
- NOTE TO INVESTORS: The latest news and updates relating to ADPT are available in the company’s newsroom at https://ibn.fm/ADPT
+ The company operates an integrated AI infrastructure business encompassing AI data center development, the sale and distribution of enterprise GPU systems and server infrastructure, high-performance computing solutions, power hosting, and strategic technology investments, serving enterprise and institutional customers across domestic and international markets.
 
- About BioMedWire
+ Through this diversified AI infrastructure strategy, the company is positioned to capitalize on the rapidly expanding global demand for AI infrastructure, compute capacity, digital power and next-generation AI technologies.
 
- BioMedWire (“BMW”) is a specialized communications platform with a focus on the latest developments in the Biotechnology (BioTech), Biomedical Sciences (BioMed) and Life Sciences sectors. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, BMW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, BMW brings its clients unparalleled recognition and brand awareness.
+ NOTE TO INVESTORS: The latest news and updates relating to AZIO are available in the company’s newsroom at https://ibn.fm/AZIO
 
- BMW is where breaking news, insightful content and actionable information converge.
+ About TinyGems
 
- To receive SMS alerts from BioMedWire, “Biotech” to 888-902-4192 (U.S. Mobile Phones Only)
+ TinyGems is a specialized communications platform with a focus on innovative small-cap and mid-cap companies with bright futures and huge potential. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, TinyGems is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, TinyGems brings its clients unparalleled recognition and brand awareness. TinyGems is where breaking news, insightful content and actionable information converge.
 
- For more information, please visit https://www.BioMedWire.com
+ To receive SMS alerts from TinyGems, text “Gems” to 888-902-4192 (U.S. Mobile Phones Only)
 
- Please see full terms of use and disclaimers on the BioMedWire website applicable to all content provided by BMW, wherever published or re-published: https://www.BioMedWire.com/Disclaimer
+ For more information, please visit https://www.TinyGems.com
 
- BioMedWireAustin, Texaswww.BioMedWire.com512.354.7000 OfficeEditor@BioMedWire.com
+ Please see full terms of use and disclaimers on the TinyGems website applicable to all content provided by TinyGems, wherever published or re-published: https://www.TinyGems.com/Disclaimer
 
- BioMedWire is powered by IBN 
+ TinyGemsAustin, Texaswww.TinyGems.com512.354.7000 OfficeEditor@TinyGems.com
+
+ TinyGems is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/bmw/adaptogenics-health-corp-cse-adpt-builds-leadership-u-s-investor-reach-with-mitochondrial-biology-in-focus/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/tg/tinygemsbreaks-azio-ai-holdings-inc-nasdaq-azio-details-first-enterprise-gpu-cloud-compute-services-agreement/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/adaptogenics-leverages-mitochondrial-biology-after-fda-nod/5438d21592c3516f4217aec0af855129) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/azio-ai-inks-90m-gpu-cloud-deal-with-576-nvidia-b300-gpus/aea7c76b9ee033025d37336580b76da4) 
 
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
+Pickup - [https://advos.io/en](https://advos.io/en/azio-ai-inks-first-enterprise-gpu-cloud-deal-worth-901m-through-2031)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/azio-ais-90-million-gpu-cloud-deal-tests-capital-light-model)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
-
-Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/adaptogenics-health-corp-cse-adpt-builds-leadership-us-investor-reach-with-mitochondrial-biology-in-focus)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/azio-ais-901-million-gpu-cloud-deal-signals-capital-light-strategy)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/1/camcXgeX.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/2/mask7hV2.webp)
