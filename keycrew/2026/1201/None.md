@@ -1,80 +1,60 @@
-# ZAMINAI Receives the Award for Excellence in AI at the International MLS Forum for Pioneering Property Decision Intelligence
+# Selling a Parent’s Adirondack Home Starts Long Before the For Sale Sign
 
-Recognition honors ZAMINAI for bringing explained, personalized and evidence-based property intelligence to the real estate industry.
+In towns across the Adirondacks, homes that have stayed in the same family for generations are quietly coming up for sale. Often the reason is the same: a parent or grandparent can no longer live safely on their own and is moving into assisted living or in with family.
 
- BOSTON, USA — December 1, 2026 — ZAMINAI has received the Award for Excellence in AI at the fourth International MLS Forum, held in November 2026 at Raffles Istanbul. ZAMINAI is a real estate AI company building a new category: Property Decision Intelligence that is explained, personalized and evidence-based.
+ For the adult children involved, that can mean a crash course in paperwork, pricing and repairs. Often it happens from hundreds of miles away, at one of the most emotional moments in a family’s life.
 
- The recognition celebrates ZAMINAI’s innovative approach to transforming trusted real estate data into actionable, personalized intelligence, enabling buyers, sellers, real estate professionals, and financial institutions to make more informed and confident property decisions.
+ It is also a side of the market that rarely gets talked about, even though it may shape what comes up for sale in the region for years to come.
 
- For decades, real estate technology has centered on finding listings and estimating prices. ZAMINAI asks a deeper question: not only what a property is worth, but what drives its value beyond its price, and what that value means to the person behind every decision.
+ Chase Jermano, broker at Tina Leonard Real Estate in Lake Placid, sees it regularly. Over the last two years, he estimates that one or two of every 10 sales in his office have been families selling a loved one’s home for this reason. Many of those homes had been in the same family for generations.
 
- ZAMINAI’s platform uses advanced AI to integrate trusted MLS data with layers of geospatial, neighborhood and community, economic, financing and market-cycle intelligence. The platform reveals the forces that shape a property’s value, places each property in the context of its comparables, its community and the wider market, and enables buyers and sellers to explore how different choices and market conditions could influence their decisions and outcomes.
+ A Slow, Steady Wave Jermano points to county figures showing that about 28 percent of Essex County residents and 22 percent of Franklin County residents are 65 or older. Even so, he doesn’t expect a flood of listings.
 
- “Real estate is one of the most important decisions people make, yet the information behind those decisions has historically been fragmented, difficult to interpret, and insufficiently personalized,” said Dr. Alireza Haghighi, Founder and Chair of ZAMINAI. “We founded ZAMINAI to change that. We create real estate intelligence that is explained, personalized, and accessible, so people can understand not just what a property is worth, but what it is worth to them. We are delighted to receive this award from the International MLS Forum. It is an important validation of our approach and the work of our exceptional team. We are deeply grateful to our MLS partners, the Global Data Exchange (GDX) and RESO for their partnership and support.”
+ “It’s going to be like a slow, steady trickle,” he said. “But over the next several years, it’ll bring a lot of homes to market that haven’t been for sale in decades or longer.”
 
- Shaping the Next Generation of Real Estate Intelligence ZAMINAI’s model is designed to keep real estate professionals in the loop while delivering deeper, explained insight to everyone involved in a property decision, from buyers and sellers to lenders. This builds trust across the transaction and enhances the value of the MLS data on which the market relies.
+ Why Families Let Go Many of the children in these families moved away for careers and settled elsewhere. Some are simply done with mountain winters. Keeping the home means heating or winterizing it and maintaining a house nobody lives in, and Jermano says most families would rather take the proceeds and put them to use.
 
- “Innovations like ZAMINAI demonstrate how trusted, standardized data can power more transparent, useful, and intelligent applications,” said Sam DeBord, CEO of the Real Estate Standards Organization (RESO). “This is the kind of progress that helps move our industry beyond simply exchanging information toward making that information more meaningful.”
+ He also sees a generational shift. “We’re not keeping every little piece of every little thing,” he said. His office even gets calls from people who were handed a family home they never wanted.
 
- “The future of real estate technology is about turning trusted data into intelligence that genuinely helps people make better decisions,” said Merri Jo Cowen, President of the Global Data Exchange (GDX). “ZAMINAI represents an exciting direction for our industry, combining AI innovation with a focus on transparency, personalization, and the needs of real estate professionals and consumers. It is encouraging to see this kind of innovation recognized on an international stage.”
+ Plan Before It’s Urgent Jermano estimates only 30 to 40 percent of these sales are planned in advance. He is currently working with one couple who will be ready to sell next spring after five years of conversations. That is the exception. In many cases, a family suddenly learns their loved one needs to be out of the house in a month or less.
 
- During the Forum, ZAMINAI also signed MOUs and collaboration agreements with international partners, including San Diego MLS, to advance AI-powered property intelligence through the GDX network.
+ Money often plays a role, since the sale frequently helps pay for care. Jermano recommends talking with an attorney experienced in elder law well before any move, because how the home is held can affect how care is paid for. His office connects families with attorneys who have handled these situations.
 
- “I believe the technology ZAMINAI has built has the potential to become a new standard for property valuation and property intelligence, for buyers, lenders and ultimately the broader capital markets,” said Saul Klein, CEO of San Diego MLS.
+ Start With Paperwork When a family is ready to sell, Jermano says the first steps are:
 
- “We believe the next major transformation in real estate will not simply be about accessing more information,” added Dr. Haghighi. “It will be about understanding that information, explaining its implications, and making it personally relevant. At ZAMINAI, our ambition is to fundamentally change how people understand property value and make property decisions.”
+ Confirm who can sign. Know who holds power of attorney and who can legally sign documents.Make a plan for belongings. There is usually a lifetime of them.Get a valuation. That way everyone is working from the same number.
 
- About ZAMINAI
+ From there, belongings typically move through estate sale companies or antique dealers when there’s value, then donations to local churches and thrift stores, and finally a cleanout company for the rest. Jermano says the house itself can be ready in a month or less, though closing takes longer. In winter, an unmaintained, iced-over driveway can push the work to spring.
 
- ZAMINAI is a real estate AI company pioneering Property Decision Intelligence to help people understand what drives a property’s value and make decisions that reflect their priorities. Its platform uses advanced AI to integrate trusted MLS data with layers of geospatial, neighborhood and community, economic, financing and market-cycle data to provide explained, personalized and evidence-based property intelligence. ZAMINAI enables real estate professionals, buyers, sellers, and financial institutions to make property decisions with greater transparency, understanding and confidence. ZAMINAI is the technology partner of the Global Data Exchange (GDX). Website: www.zaminai.com
+ What to Fix First Jermano’s first recommendation for an older home is almost always a deep cleaning, followed by paint and minor repairs. “That’s where your quickest return is going to be,” he said.
 
- About the International MLS Forum
+ Bigger projects only make sense when they will return more than they cost. Most buyers would rather renovate to their own taste. More important is knowing what an inspection might turn up in a home from the early 1900s, such as old wiring, an aging septic system or roof, and years of deferred maintenance. In Lake Placid, a larger update can pay off. In other areas, Jermano often advises families to save their money, especially when they already have so much on their plate caring for a loved one.
 
- The International MLS Forum is a global gathering of multiple listing service leaders, real estate organizations, technology innovators, and industry decision-makers. Its fourth edition took place in November 2026 at Raffles Istanbul, bringing together international stakeholders to explore trusted data, interoperability, artificial intelligence, governance, and cross-border collaboration.
+ Selling From Far Away Most families he works with on these sales don’t live locally. The process often starts with a video tour so every family member can see the home’s true condition. From there, his office connects them with an estate lawyer, cleanout crews and contractors, and coordinates everything through closing.
 
- Media Contacts
+ “Selling a house shouldn’t have to add to that stress,” Jermano said.
 
- ZAMINAI media@zaminai.com
+ The Hardest Part The emotional side is often tougher than the logistics. Siblings can disagree about belongings or money, and parents may not be ready to leave. Jermano says facilities commonly report that new residents settle in within two to three weeks, and many end up happier with prepared meals, no cooking or cleaning, and plenty of people to socialize with.
 
- International MLS Forum info@mlsforum.org
+ For families who want to start the conversation early, he suggests a gentle approach. Drop hints, bring brochures, and ask what the plan will be when living alone in the house is no longer possible. In the meantime, connected water sensors, smoke and carbon monoxide detectors, and fall alert devices can help families keep an eye on a loved one’s safety from a distance.
 
- 
+ About the Expert: Chase Jermano is the broker of Tina Leonard Real Estate, serving buyers and sellers in Lake Placid, Saranac Lake, Keene, Tupper Lake and the surrounding Adirondack region of New York.
 
- 
+ This article is based on information provided by the expert source cited above. It is intended for general informational purposes only and does not constitute legal, financial, or real estate advice. Readers should conduct their own research and consult qualified professionals before making any real estate or financial decisions.
 
  Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew. 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/zaminai-receives-the-award-for-excellence-in-ai-at-the-international-mls-forum-for-pioneering-property-decision-intelligence/)
+[Original/Source Press Release](https://keycrew.co/journal/selling-a-parents-adirondack-home-starts-long-before-the-for-sale-sign/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/zaminai-wins-ai-excellence-award-at-international-mls-forum/15e2945cfa443669e769092f87b9efbe) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/adirondack-generational-home-sales-rise-as-families-navigate-care-transitions/3f1400baec31de4317e48195b252b598) 
 
-
-Pickup - [https://advos.io/en](https://advos.io/en/zaminai-wins-ai-excellence-award-at-international-mls-forum-for-property-decision-intelligence)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/zaminais-ai-excellence-award-signals-shift-toward-explained-property-decision-intelligence)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/zaminai-wins-ai-excellence-award-redefining-property-decisions-with-explained-intelligence)
-
-Pickup - [https://news.bostondailytribune.com/curated](https://news.bostondailytribune.com/curated/zaminai-wins-ai-excellence-award-pushing-real-estate-beyond-price-estimates)
-
-Pickup - [https://burstable.news](https://burstable.news/news/zaminai-wins-ai-excellence-award-at-international-mls-forum-for-property-decision-intelligence)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/zaminai-gana-el-premio-a-la-excelencia-en-ia-en-el-foro-internacional-mls-por-su-inteligencia-para-la-toma-de-decisiones-inmobiliarias)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/zaminai-remporte-le-prix-dexcellence-en-ia-au-forum-international-mls-pour-lintelligence-decisionnelle-immobiliere)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/zaminai-wins-ai-excellence-award-signaling-shift-to-explained-property-decision-intelligence)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/zaminai-wins-ai-excellence-award-at-international-mls-forum-for-property-decision-intelligence)
-
-Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/zaminai-wins-ai-excellence-award-at-international-mls-forum-redefining-property-decision-intelligence)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/1/zestLO3q.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/2/keepurnf.webp)
