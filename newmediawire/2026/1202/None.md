@@ -1,20 +1,24 @@
-# BOXABL (BXBL) Unveils AI-Integrated Organizational Structure
+# AZIO AI Holdings (AZIO) Highlights Potential Benefits of Federal Legislation for Project Atlas
 
-LOS ANGELES, CA - December 2, 2026 (NEWMEDIAWIRE) - BOXABL (NASDAQ: BXBL), a technology company specializing in modular building systems, unveiled a new organizational structure designed to integrate artificial intelligence (“AI”) through Grok Bot across its operations and board of directors. The proposed model centers on BrainBox, a central knowledge repository that will connect 10 departmental AI lieutenants designed to capture institutional knowledge, best practices and regulatory requirements. The structure also includes personal assistant bots for employees, task-specific service bots and a dedicated Board Advisor bot to support corporate governance.
+LOS ANGELES, CA - December 2, 2026 (NEWMEDIAWIRE) - AZIO AI Holdings (NASDAQ: AZIO) highlighted the potential implications of the Bipartisan American Affordability and Jobs Act of 2026 for its Project Atlas AI infrastructure strategy following congressional passage of the legislation. The Act establishes federal environmental review deadlines and requires data centers to pay for grid upgrades they necessitate. AZIO believes these provisions align with its behind-the-meter power model, including Atlas One in Live Oak County, Texas, which is designed to operate independently of the ERCOT grid using on-site natural gas. Federal permitting deadlines could also benefit its planned Atlas Two through Atlas Six campuses.
 
- ![](http://newmediawire.s3.amazonaws.com/6b105ebbda846f0bfdc82680_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b10697fda846f0bfdc82685_1)
 
- The initiative is designed to streamline operations through AI-supported marketing campaigns, inbound lead management, customer service, employee management and regulatory compliance. Co-founder and co-CEO Paolo Tiramani said the approach applies the company’s philosophy of repeatable manufacturing processes to its corporate operations, with the goal of improving knowledge sharing and employee efficiency.
+ The company also highlighted its lunar power development ambitions and previously announced enterprise GPU cloud compute services agreement representing approximately $90.1 million in scheduled customer service fees through July 2031, with an approximately $473,000 contractual spread. AZIO noted that it has no relationship with SpaceX and has not been awarded any NASA or DARPA contracts.
 
- To view the full press release, visit https://ibn.fm/HMg3H
+ To view the full press release, visit https://ibn.fm/sACxc
 
- About BOXABL
+ About AZIO AI Holdings Inc.
 
- Since its founding in 2017, BOXABL has raised more than $230 million from more than 50,000 investors. The North Las Vegas-based company is working to transform the housing industry through innovative technology and design, with a mission of making housing affordable at mass-production scale. BOXABL’s flagship product, the Casita, is a 361-square-foot studio unit with a full kitchen, bathroom and utilities that unfolds on-site in under an hour. The company also offers the smaller, 120-square-foot Baby Box and is developing stackable and connectable modules designed to form townhomes, multifamily units and larger single-family homes. BOXABL began trading on the Nasdaq Stock Market under the ticker symbol “BXBL” on July 20, 2026, following completion of its business combination with FG Merger II Corp.
+ AZIO AI Holdings is a technology infrastructure company focused on developing, owning, and operating artificial intelligence data centers, enterprise GPU compute infrastructure, digital power solutions and digital asset mining operations.
+
+ The company operates an integrated AI infrastructure business encompassing AI data center development, the sale and distribution of enterprise GPU systems and server infrastructure, high-performance computing solutions, power hosting, and strategic technology investments, serving enterprise and institutional customers across domestic and international markets.
+
+ Through this diversified AI infrastructure strategy, the company is positioned to capitalize on the rapidly expanding global demand for AI infrastructure, compute capacity, digital power and next-generation AI technologies.
 
  Please see full terms of use and disclaimers on the InvestorBrandNetwork website applicable to all content provided by IBN, wherever published or re-published: https://IBN.ai/Disclaimer
 
- The latest news and updates relating to BXBL are available in the company’s newsroom at https://ibn.fm/BXBL
+ The latest news and updates relating to AZIO are available in the company’s newsroom at https://ibn.fm/AZIO
 
  Forward Looking Statements
 
@@ -24,15 +28,23 @@ View the original release on www.newmediawire.com
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/boxabl-bxbl-unveils-ai-integrated-organizational-structure-7091693)
+[Original/Source Press Release](https://www.newmediawire.com/news/azio-ai-holdings-azio-highlights-potential-benefits-of-federal-legislation-for-project-atlas-7091696)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/boxabl-unveils-ai-integrated-organizational-structure-with-grok-bot/5f6bb82e8566c6f203fcf37ec218a36b) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/azio-ai-sees-federal-legislation-boosting-project-atlas/8e0510205e4223da205c15a2787d1f28) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/azio-ai-holdings-sees-federal-legislation-boosting-project-atlas-data-center-strategy)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/azio-ai-holdings-sees-federal-legislation-boosting-project-atlas-data-center-strategy)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/azio-ai-holdings-touts-federal-legislation-alignment-with-project-atlas-power-strategy)
+
+Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/azio-ai-sees-federal-data-center-legislation-boosting-project-atlas-strategy)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/2/lamby1GL.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/2/riceqvy4.webp)

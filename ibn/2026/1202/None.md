@@ -1,48 +1,64 @@
-# Metalsource Mining Inc. (CSE: MSM) (OTCQB: MSMMF) (FSE: E9Z) Raises $1.38 Million Through Eric Sprott Warrant Exercise to Fund North Carolina Exploration
+# InvestorNewsBreaks – Frontieras North America Inc. Advances Coal-to-Products Strategy Amid Rising Demand
 
-Disseminated on behalf of Metalsource Mining Inc. and may include paid advertising.
+Frontieras is positioning its proprietary coal-processing technology to capitalize on growing global energy demand by transforming existing coal infrastructure into multi-output industrial production facilities. Through FASForm(TM), the company aims to convert coal into a range of commercial products, including diesel, jet fuel, naphtha, hydrogen, technical carbon, ammonium sulfate fertilizer and sulfuric acid, rather than relying solely on traditional combustion. Its approach incorporates the patented Witherspoon Method, which recovers sulfur as a valuable product for industrial chemicals and fertilizers, creating additional potential revenue streams. Frontieras recently broke ground on its first commercial-scale facility in Mason County, West Virginia, which is designed to process approximately 7,500 tons of coal daily, or 2.7 million tons annually. The company believes its FASGEN(TM) and FASForm platforms can help modernize existing coal infrastructure and expand its role in supporting energy, manufacturing and industrial supply chains.
 
- * Investor Eric Sprott has exercised 4,387,158 Metalsource Mining warrants, generating approximately $1.38 million in gross proceeds for the company.
-* Sprott now beneficially owns or controls 16.62 million common shares, representing approximately 19.9% of Metalsource’s outstanding shares on a non-diluted basis.
-* The company plans to direct the proceeds toward exploration at its Silver Hill and Byrd-Pilot projects in North Carolina, as well as general working capital.
-* Silver Hill remains the company’s principal exploration focus, with drilling intended to test the extent of its gold, silver and base-metal mineralization.
-* Metalsource is using modern exploration methods to reassess a historic mining district that dates to 1839.
+ To view the article, visit https://ibn.fm/oL7J8
 
- Metalsource Mining (CSE: MSM) (OTCQB: MSMMF) (FSE: E9Z) has received approximately $1.38 million in gross proceeds after prominent mining investor Eric Sprott exercised more than 4.38 million common share purchase warrants, providing additional funding for exploration at the company’s North Carolina projects. In a November announcement, the company said Sprott, through 2176423 Ontario Ltd., a corporation he beneficially owns, exercised 4,387,158 warrants for aggregate consideration of $1,379,863.20. The transaction comprised 3.75 million warrants exercised at $0.30 per share and 637,158 exercised at $0.40 (https://ibn.fm/TuD1a).
+ About Frontieras North America Inc.
 
- Following the exercise, Metalsource reported 83,557,556 common shares issued and outstanding. Sprott now beneficially owns or controls 16,620,491 shares and holds a further 1,729,508 warrants. His shareholding represents approximately 19.9% of the company’s outstanding shares on a non-diluted basis. Assuming exercise of his remaining warrants, his position represents…
+ Frontieras North America is an energy and environmental technology company working to redefine the entire global sector of coal utilization. Through its patented FASForm(TM) Solid Carbon Fractionation technology, Frontieras converts coal and other hydrocarbons into clean fuels, fertilizers, and industrial chemicals through a zero-waste process. Headquartered in Houston, Texas, the company is planning to construct its first commercial-scale facility in Mason County, West Virginia. For company news, announcements, and future updates, visit Frontieras.com.
 
- Read More>>
+ NOTE TO INVESTORS: The latest news and updates relating to Frontieras are available in the company’s newsroom at https://ibn.fm/Frontieras
 
- NOTE TO INVESTORS: The latest news and updates relating to MSMMF are available in the company’s newsroom at https://ibn.fm/MSMMF
+ About InvestorWire
 
- About Rocks & Stocks
+ InvestorWire (“IW”) is a specialized communications platform with a focus on advanced wire-grade press release syndication for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, IW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, IW brings its clients unparalleled recognition and brand awareness. IW is where breaking news, insightful content and actionable information converge.
 
- Rocks & Stocks (“R&S”) is a specialized communications platform delivering deep insights into the mining industry. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets ; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions . With broad reach and a seasoned team of contributing journalists and writers, R&S is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, R&S brings its clients unparalleled recognition and brand awareness.
+ For more information, please visit https://www.InvestorWire.com
 
- R&S is where breaking news, insightful content and actionable information converge.
+ Please see full terms of use and disclaimers on the InvestorWire website applicable to all content provided by IW, wherever published or re-published: https://www.InvestorWire.com/Disclaimer
 
- To receive SMS alerts from Rocks & Stocks, text “Rocks” to 888-902-4192 (U.S. Mobile Phones Only)
+ InvestorWireAustin, Texaswww.InvestorWire.com512.354.7000 OfficeEditor@InvestorWire.com
 
- For more information, please visit https://RocksAndStocks.news
-
- Please see full terms of use and disclaimers on the Rocks & Stocks website applicable to all content provided by R&S, wherever published or re-published: https://RocksAndStocks.news/Disclaimer
-
- Rocks & StocksAustin, TexasRocksAndStocks.news512.354.7000 OfficeEditor@RocksAndStocks.news
-
- Rocks & Stocks is powered by IBN 
+ InvestorWire is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/rns/metalsource-mining-inc-cse-msm-otcqb-msmmf-fse-e9z-raises-1-38-million-through-eric-sprott-warrant-exercise-to-fund-north-carolina-exploration/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/iw/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/eric-sprott-exercises-warrants-injecting-1-38m-into-metalsource-mining/cbb11a27ac1c76b9d6295c608ce4151c) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/frontieras-turns-coal-into-fuel-fertilizer-with-zero-waste-tech/4a207664ee5a53d7cf8a83a3361b504a) 
 
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/investornewsbreaks-frontieras-north-america-inc-advances-coal-to-products-strategy-amid-rising-demand)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/2/quizACIu.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/2/limedbXa.webp)

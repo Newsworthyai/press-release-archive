@@ -1,13 +1,37 @@
-# Indiana Lawmakers Return in January as Business Groups Renew Push to Cap Injury Awards
+# Elf Watch Reaches 100,000 Downloads and Hits No. 1 on UK App Store Download Charts as Holiday Season Takes Off
 
-INDIANAPOLIS, IN, December 02, 2026 /24-7PressRelease/ -- The 125th Indiana General Assembly gathered for Organization Day on November 17 and set up a 2027 session in which lawmakers will write the state's next two-year budget. The session begins in January and must adjourn by April 29. Business groups have already named limits on injury lawsuits as a top goal. The Indiana Chamber of Commerce said tort reform is "at the top of the list" for 2027.  The push follows a failed attempt earlier this year. As introduced, House Bill 1417 would have limited noneconomic damages in civil suits to $1 million. It also would have barred certain injury claims by rideshare passengers against companies such as Uber and Lyft. Lawmakers stripped both provisions in committee, and the bill did not become law. Supporters, including the Indiana Alliance for Legal Reform, argue that a cap would make awards more predictable and lower costs for Indiana households.  Ward & Ward Personal Injury Lawyers encourages Indianapolis residents to follow the debate. Indiana currently places no general cap on compensatory damages in personal injury cases against private businesses. Their personal injury lawyer in Indianapolis, IN can explain how current law applies to a pending claim and what a future cap could change.  What Are Noneconomic Damages?  Unlike economic damages, which repay losses with a price tag, such as medical bills and lost wages, noneconomic damages compensate for harms that have none: physical pain, emotional distress, permanent scarring, and the loss of activities a person once enjoyed.   Indiana already caps damages in medical malpractice cases and in claims against government entities. A general cap would extend limits to car crashes, unsafe property, defective products, and most other injury claims.  Examples of Damages a Cap Could Limit  A cap would limit what a jury can award for the personal toll of an injury, apart from medical bills and lost paychecks. Those losses include:  • Chronic pain and lost mobility from permanent brain and spinal injuries • Scarring, disfigurement, or amputation that changes how a person looks and moves through daily life • Anxiety, depression, and post-traumatic stress after a serious truck accident or other violent crash • The lost love and companionship of a spouse or parent in a wrongful death claim • The lost ability to enjoy hobbies, sports, and time with family  "Lawmakers will hear a lot about costs this session, and they should also hear from Hoosiers whose lives were changed by someone else's carelessness," said Donald W. Ward, partner at Ward & Ward Personal Injury Lawyers and former president of the Indiana Trial Lawyers Association. "A jury that hears every fact is in the best position to decide what a lifetime of pain is worth. A number written into law years in advance is not."  About Ward & Ward Personal Injury Lawyers  Ward & Ward Personal Injury Lawyers represents injured people and grieving families across Indiana, from Indianapolis car crashes to serious truck, pedestrian, and premises cases. Partners Don and Charlie Ward believe every client deserves the best representation, respect, and consideration. Charles P. Ward has been named to Super Lawyers every year since 2005 and holds an AV Preeminent rating from Martindale-Hubbell. The firm offers free consultations, and Indianapolis residents can contact Ward & Ward to discuss an injury claim. 
+LOS ANGELES, CA, December 02, 2026 /24-7PressRelease/ -- With December only just beginning, Elf Watch is already celebrating an extraordinary holiday season. The family-friendly app that lets parents catch their Christmas elf causing mischief on camera has surpassed 100,000 downloads and reached No. 1 on the UK App Store download charts, while also ranking among the Top 100 Entertainment apps in the United States.
+
+Created by UK entrepreneur and mother of four Kirsten Boisvert, Elf Watch is transforming the beloved Christmas elf tradition by allowing families to create personalized videos of their mischievous holiday visitor getting into trouble right inside their own homes. Now in its second holiday season, the app has introduced an exciting lineup of new features designed to make the experience more personal, interactive, and magical than ever.
+
+The concept is simple: parents upload a photo of a room in their home, select an elf from the app or upload a photo of their own elf, and choose from a variety of mischievous scenarios. Elf Watch then generates a personalized 30-second video showing the elf getting up to no good in that exact space. This year's edition features 40 new scenarios, longer videos, and the ability for parents to capture their children's reactions as they watch their elf caught in the act.
+
+"Reaching 100,000 downloads already, and reaching number 1 in the UK App Store download charts with December only just beginning, is absolutely incredible. We honestly couldn't have imagined this level of support when we first started Elf Watch. What began as a simple idea sparked by a question from my son has grown into something enjoyed by families all over the world. As two mums who built this business from the ground up, we're incredibly proud of how far we've come. Knowing that we're helping create magical Christmas memories for so many children is what makes it all worthwhile. And with the busiest part of the season still ahead of us, we're so excited to see what the next few weeks bring!" says Boisvert.
+
+The inspiration behind Elf Watch came from a simple question Boisvert's son repeatedly asked: Could they catch their elf on camera? That childhood curiosity sparked an idea that has since grown into an internationally successful business, connecting families through imagination, technology, and one of Christmas's most cherished traditions.
+
+"We've really pushed the boundaries with Elf Watch this year, making it bigger, better and more interactive than ever. One of our biggest additions is that families can now photograph and use their very own elf, making the videos much more personal. We've also extended the videos to 30 seconds, introduced the ability for parents to capture their children's reactions as they watch their elf caught on camera, and added lots of new adventures and mischief. We want to keep surprising families and giving children those magical moments that make Christmas so special. Next year we are hoping for our own merchandise, and trying to capture more than just one elf!!" Boisvert adds.
+
+Since its debut holiday season in 2025, Elf Watch has demonstrated remarkable international appeal, reaching families in 96 countries and surpassing 75,000 downloads in its first week. Its growing celebrity following includes Grammy-nominated singer Meghan Trainor, The Real Housewives of New Jersey star Danielle Cabral, EastEnders actress Jacqueline Jossa, UK television actress Catherine Tyldesley, and designer Dee Hilfiger, among others.
+
+By combining technology, imagination, and a cherished holiday tradition, Elf Watch gives parents an effortless way to surprise their children with a little holiday magic. Whether an elf is making a mess in the kitchen, getting into the Christmas decorations, or causing mischief somewhere unexpected, every video creates a new opportunity for family fun.
+
+Elf Watch is available for download on the Apple App Store and Google Play for iPhone and Android users. Families can choose between a 25-day, advent-calendar-style experience or a single-purchase option.
+
+As Elf Watch continues its remarkable growth this holiday season, Boisvert and her co-founder are looking ahead to expanding the brand, with plans for merchandise and new ways to bring even more magical characters and adventures into the experience.
+
+Members of the media are invited to experience Elf Watch firsthand with complimentary press credits to create their own personalized elf videos. Interviews with creator Kirsten Boisvert are available upon request. For press access or interview opportunities, contact Mosaic PR.
+
+For more information, visit: www.elf.watch
+
+Media Contact:Mosaic PRTad Hamiltontad@mosaicpr.com 
 
 ---
 
-[Original/Source Press Release](https://www.24-7pressrelease.com/press-release/540987/indiana-lawmakers-return-in-january-as-business-groups-renew-push-to-cap-injury-awards)
+[Original/Source Press Release](https://www.24-7pressrelease.com/press-release/541033/elf-watch-reaches-100000-downloads-and-hits-no-1-on-uk-app-store-download-charts-as-holiday-season-takes-off)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/indiana-tort-reform-battle-heats-up-as-2027-session-nears/5b138f33fcb763ea68dbdedd63a20b25) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/elf-watch-hits-100k-downloads-tops-uk-app-store-charts/e471247c8441800f30337fcac194a95e) 
 
  
 
@@ -15,4 +39,4 @@ INDIANAPOLIS, IN, December 02, 2026 /24-7PressRelease/ -- The 125th Indiana Gene
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/24-7PressRelease/qrcode/2612/2/kissnLUo.webp)
+![Blockchain Registration](https://cdn.newsramp.app/24-7PressRelease/qrcode/2612/2/moonxghZ.webp)
