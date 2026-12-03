@@ -1,86 +1,80 @@
-# Running a Small Condo Association in Philadelphia When Nobody Wants to Be on the Board
+# KeyCrew Media Partners with Matt Bremner of Philadelphia’s Property Management Group to Co-Produce Condo Association and Property Management Coverage
 
-A small condo association in Philadelphia carries the same legal duties as a large one, with a fraction of the people to share them. A building of 6 to 50 units still needs a functioning board, current governing documents and a clear view of its finances. In small buildings, gaps in those basics tend to grow quietly, because there are so few owners to notice them.
+The partnership will feature Bremner, who leads the Philadelphia firm his father founded in 1982, as an expert voice across KeyCrew’s editorial network, deepening the company’s coverage of small condo associations, reserves, and rental management in Philadelphia.
 
- Matt Bremner, President of Property Management Group (formerly PhillyLiving Management Group), works with small Philadelphia associations every day. He says these buildings rarely get into trouble because of one bad decision. More often, board seats go unfilled, documents go out of date and repairs get pushed off until a large bill forces the issue. “Rarely do owners want to serve on a six unit condo executive board,” he says.
+ PHILADELPHIA, Pennsylvania, December 3, 2026 – KeyCrew Media, the expert-first real estate media company, has selected Matt Bremner, President of Property Management Group (formerly PhillyLiving Management Group), as an expert source on small condo associations, reserve funding, special assessments, condo insurance, and rental management in the Philadelphia market, based on his demonstrated experience and on-the-ground market activity. Bremner joins KeyCrew’s growing roster of expert sources across hundreds of markets worldwide.
 
- The larger point is that a small association stays healthy through a few steady habits, not one big fix. Four matter most: keeping a working board, keeping the documents current, planning for owners who leave, and reviewing the numbers every year.
+ Through the partnership, KeyCrew’s team will work with Bremner to co-produce dedicated thought leadership and market insights on condo management and property management in Philadelphia, published across KeyCrew Media’s portfolio of publications and distributed through its network of syndication partners, portals, and AI platforms.
 
- Keep a Working Board Pennsylvania law expects a real board. Once a developer hands over control, owners must elect an executive board of at least three members, a majority of them unit owners, with an exception for two-unit condos. The state’s planned community law sets the same minimum for homeowners associations. In a small building, especially one where most units are rented out, three volunteers can be hard to find, and Bremner has seen associations operating with a single board member.
+ “We’re delighted to be working with Matt and Property Management Group, formerly PhillyLiving Management Group,” said Steve Marcinuk, Co-Founder and CEO of KeyCrew. “Small condo associations make up a big part of Philadelphia’s housing, and they rarely get coverage. Bringing what PMG sees in those buildings every day to an open, non-paywalled audience of owners, boards, and investors is exactly what this partnership does.”
 
- The cost of an empty board shows up in the bills. Bremner describes a 12-unit homeowners association that had no functioning board when a winter of heavy snow left its contractor bills unpaid. With no one able to approve spending or call a vote, the association came close to losing its management contract. Once owners understood the stakes, they met, passed an assessment and put the association’s finances back on track.
+ Bremner leads Property Management Group, the Philadelphia company Robert Bremner founded in 1982. Matt spent about 10 years working across the business, mostly on the accounting side, before buying it in 2016. Today, PMG Philadelphia’s team of about 30 manages more than 120 condo and homeowners associations and about 2,000 rental units from its office at 2401 Walnut Street. The firm focuses on small condo associations of roughly 6 to 50 units, buildings that typically run on volunteer boards with no on-site staff. On December 15, 2026, the company relaunches under the Property Management Group name as an independently owned, family-run business.
 
- At a minimum, Bremner says, an association needs a decision maker. Making the job lighter helps fill the seats. Pennsylvania’s Act 115 of 2022 lets associations hold virtual meetings and vote electronically unless their documents expressly prohibit it, and Bremner suggests boards adopt those practices by formal resolution so every owner knows how meetings and votes work.
+ “My father built this company one client at a time, and that’s still how we work,” said Matt Bremner, President of Property Management Group. “I’m only as good as the board I work with, and the best thing I can do for a board is tell the truth, then give a solution. Partnering with KeyCrew Media is a chance to share what we’ve learned with owners and boards across Philadelphia.”
 
- Update the Documents Early Every condo runs on a set of governing documents. The declaration creates the condominium and defines what each owner owns. The bylaws set how the association operates: the board, meetings and votes. Some associations also have articles of incorporation, and most have rules and regulations for day-to-day matters. In many small Philadelphia buildings, these documents were written decades ago and never revisited.
+ Coverage is underway. KeyCrew’s first articles with Bremner examine how small condo associations in Philadelphia can run and sustain themselves, how boards can build reserves ahead of a stricter lender reserve guideline taking effect in January 2027, and how owners can navigate special assessments and rising insurance costs. Ahead: Property Management Group’s return, managing rentals and leasing in Philadelphia, and apartment living in the city.
 
- That age shows. Bremner has seen 30-year-old documents that still set a $2,500 insurance deductible, a figure that no longer matches today’s market, and bylaws that fix the annual meeting to one specific day of the year. Older bylaws may also say nothing about email, and under Pennsylvania law meeting notices can go out electronically only if the bylaws provide for it.
+ Bremner’s Areas of Expertise Include: Small Condo Association Management – Running and sustaining Philadelphia associations of roughly 6 to 50 units, including boards with few volunteers.
 
- Most owners never notice these gaps, Bremner says, until the word “assessment” comes up. That is when owners read the documents closely and question whether every vote and notice was handled correctly. “It’s only a problem when it’s a problem,” he says.
+ Reserve Funding and Capital Planning – Building reserves, phasing increases over several years, and planning for roofs and other major systems before the bill arrives.
 
- Plan for Board Turnover Self-management can work. Bremner says a small association with a strong, engaged board can run itself well for years. The weak point is turnover: when the owners who kept the books, called the contractors and remembered the history sell their units, that knowledge often leaves with them.
+ Special Assessments and Condo Insurance – Communicating assessments to owners, payment plans, and navigating rising premiums and water-claim limits as a former insurance agent.
 
- The bigger risk, in Bremner’s experience, is a rule that conflicts with the declaration. Boards can adopt rules, but those rules generally cannot override what the declaration says, and a rule that does can expose the association to legal claims. Picture a board that adopts a new restriction on how owners may use their units, without checking whether the declaration allows it. An owner affected by the rule challenges it, and the association ends up paying legal fees to defend, or undo, a rule it never had the authority to make.
+ Governing Documents and Compliance – Declarations, bylaws, and rules under Pennsylvania’s Uniform Condominium Act, including board size, outdated deductibles, and virtual meetings.
 
- For boards that self-manage, the practical safeguards are simple: keep records where the next board can find them, and have new rules reviewed against the declaration, often by an attorney, before they take effect.
+ Rental Management and Leasing in Philadelphia – Managing about 2,000 rental units alongside PMG’s leasing and tenant relations team.
 
- Review the Numbers Every Year A healthy small association knows where it stands. Bremner says the first questions he asks about any association are ones a board can answer for itself each year: how much is in reserve and what past assessments looked like, whether regular dues cover the operating budget, what maintenance has been put off and which projects are coming, and whether any owners are behind on payments or the association faces litigation.
+ About Property Management Group
 
- Each answer flags a different risk. Dues that fall short of the operating budget leave nothing for the future. Deferred maintenance tends to come back as a larger bill, and unpaid dues shift costs onto the owners who do pay. Reviewing the same list every year lets a board spot a trend while it is still small.
+ Property Management Group (formerly PhillyLiving Management Group) is an independently owned, family-run property management company in Philadelphia, founded in 1982 by Robert Bremner and led by Matt Bremner since 2016. PMG Philadelphia manages more than 120 condo and homeowners associations and about 2,000 rental units, with a focus on small condo associations of roughly 6 to 50 units, plus rental management and leasing.
 
- A few more questions belong on the same yearly list. Does the board still have three members, and who would step in if one sold? When were the governing documents last read against how the association actually operates? Does the insurance policy, including its deductible, still match the building and today’s costs? Which big-ticket items, such as the roof or shared mechanical systems, are nearest the end of their useful life? And are the association’s records, bank access and vendor contacts kept somewhere the next board can find them?
+ About KeyCrew
 
- Small Philadelphia condo associations don’t need a big building’s budget, but they do need a working board, current documents and a clear picture of their finances. For most owners, Bremner says, the goal is simple: “They want to keep their aggravation quotient down.”
+ KeyCrew is an expert-first real estate media company. The company conducts hundreds of live interviews every month with the operators and expert sources who shape local markets, and its editorial staff turn those conversations into original reporting published, syndicated, and amplified across hundreds of markets. KeyCrew’s properties include KeyCrew Journal, NextAsset News, and Property Innovation Journal. KeyCrew Media reaches 40,000+ professionals and investors and syndicates content to 300+ publications, platforms, and AI engines. Learn more at keycrew.co.
 
- About the Expert: Matt Bremner is President of Property Management Group (formerly PhillyLiving Management Group), a Philadelphia property management company founded in 1982 that specializes in small condo associations.
+ Media Contact
 
- This article is based on information provided by the expert source cited above. It is intended for general informational purposes only and does not constitute legal, financial, or real estate advice. Readers should conduct their own research and consult qualified professionals before making any real estate or financial decisions.
+Mihai Vicol
 
- Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew.
+ KeyCrew Media
+
+ mike@keycrew.co
 
  Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew. 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/running-a-small-condo-association-in-philadelphia-when-nobody-wants-to-be-on-the-board/)
+[Original/Source Press Release](https://keycrew.co/journal/keycrew-media-partners-with-matt-bremner-of-philadelphias-property-management-group-to-co-produce-condo-association-and-property-management-coverage/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/small-condo-associations-big-duties-few-hands/7b1fc9b7b3656ea38910954c5bc8f674) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/keycrew-taps-matt-bremner-as-philadelphia-condo-expert/a55b684975163e6d666f964ca7651529) 
 
 
-Pickup - [https://advos.io/en](https://advos.io/en/small-philadelphia-condo-associations-face-big-legal-duties-with-few-volunteers)
+Pickup - [https://advos.io/en](https://advos.io/en/keycrew-media-taps-matt-bremner-to-expand-coverage-of-philadelphias-small-condo-associations)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/small-philadelphia-condo-associations-face-big-risks-when-boards-go-unfilled)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/keycrew-media-taps-philadelphia-property-manager-matt-bremner-for-condo-association-coverage)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/small-philadelphia-condo-associations-face-big-risks-without-active-boards)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/keycrew-media-taps-philadelphia-property-manager-matt-bremner-to-expand-condo-association-coverage)
 
-Pickup - [https://burstable.news](https://burstable.news/news/small-philadelphia-condo-associations-face-big-risks-without-active-boards-and-updated-documents)
+Pickup - [https://burstable.news](https://burstable.news/news/keycrew-media-taps-matt-bremner-to-expand-condo-association-coverage-in-philadelphia)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kleine-wohnungseigentumergemeinschaften-in-philadelphia-sind-ohne-aktive-verwaltungsrate-und-aktualisierte-dokumente-grossen-risiken-ausgesetzt)
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/keycrew-media-holt-matt-bremner-an-bord-um-die-berichterstattung-uber-wohnungseigentumergemeinschaften-in-philadelphia-auszubauen)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/pequenas-asociaciones-de-condominios-de-filadelfia-enfrentan-grandes-riesgos-sin-juntas-activas-y-documentos-actualizados)
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/keycrew-media-ficha-a-matt-bremner-para-ampliar-la-cobertura-de-asociaciones-de-condominios-en-filadelfia)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/les-petites-associations-de-coproprietaires-de-philadelphie-font-face-a-de-grands-risques-sans-conseils-dadministration-actifs-et-sans-documents-a-jour)
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/keycrew-media-sassocie-a-matt-bremner-pour-elargir-la-couverture-des-petites-coproprietes-a-philadelphie)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/pequenas-associacoes-de-condominios-da-filadelfia-enfrentam-grandes-riscos-sem-conselhos-ativos-e-documentos-atualizados)
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/keycrew-media-escolhe-matt-bremner-para-ampliar-a-cobertura-de-associacoes-de-condominios-na-filadelfia)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/small-philadelphia-condo-associations-face-big-risks-without-active-boards-and-updated-rules)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/keycrew-media-taps-philadelphia-property-manager-matt-bremner-to-expand-condo-association-coverage)
 
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/small-philadelphia-condo-associations-face-big-risks-without-engaged-boards)
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/keycrew-media-taps-matt-bremner-as-expert-on-philadelphia-condo-management)
 
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/small-condo-associations-in-philadelphia-face-big-risks-without-engaged-boards)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/small-condo-associations-face-big-risks-from-board-apathy-outdated-documents)
-
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/small-philadelphia-condo-associations-face-legal-and-financial-risks-from-board-gaps-and-outdated-documents)
-
-Pickup - [https://news.philadelphianews.com/curated](https://news.philadelphianews.com/curated/small-philadelphia-condo-associations-face-big-risks-without-basic-governance-habits)
-
-Pickup - [https://news.tsigcommandsphere.com](https://news.tsigcommandsphere.com/news/small-philadelphia-condo-associations-face-big-risks-without-engaged-boards)
+Pickup - [https://news.philadelphianews.com/curated](https://news.philadelphianews.com/curated/keycrew-media-taps-matt-bremner-as-expert-on-small-condo-associations)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/3/knotaYIQ.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/3/jazzgvpf.webp)
