@@ -1,58 +1,86 @@
-# KeyCrew Media Partners with Airdomo’s Stephanie Gilezan to Co-Produce International Destination Real Estate Coverage
+# Running a Small Condo Association in Philadelphia When Nobody Wants to Be on the Board
 
-The partnership will feature Gilezan, co-founder and CEO of Airdomo, as an expert voice across KeyCrew’s editorial network, deepening the company’s coverage of emerging destination-home markets and buying a home abroad.
+A small condo association in Philadelphia carries the same legal duties as a large one, with a fraction of the people to share them. A building of 6 to 50 units still needs a functioning board, current governing documents and a clear view of its finances. In small buildings, gaps in those basics tend to grow quietly, because there are so few owners to notice them.
 
- LOUISVILLE, Kentucky, December 3, 2026 – KeyCrew Media, the expert-first real estate media company, has selected Stephanie Gilezan, co-founder and CEO of Airdomo, as an expert source on international destination real estate, cross-border home buying, and emerging second-home markets, based on her demonstrated experience and active work with developers and brokers across dozens of countries. Gilezan joins KeyCrew’s growing roster of expert sources across hundreds of markets worldwide.
+ Matt Bremner, President of Property Management Group (formerly PhillyLiving Management Group), works with small Philadelphia associations every day. He says these buildings rarely get into trouble because of one bad decision. More often, board seats go unfilled, documents go out of date and repairs get pushed off until a large bill forces the issue. “Rarely do owners want to serve on a six unit condo executive board,” he says.
 
- Through the partnership, KeyCrew’s team will work with Gilezan to co-produce dedicated thought leadership and market insights on buying property outside one’s home country, published across KeyCrew Media’s portfolio of publications and distributed through its network of syndication partners, portals, and AI platforms.
+ The larger point is that a small association stays healthy through a few steady habits, not one big fix. Four matter most: keeping a working board, keeping the documents current, planning for owners who leave, and reviewing the numbers every year.
 
- “Stephanie has spent more than 25 years helping buyers close deals, and now she’s focused on the part of the market where buyers need the most guidance,” said Steve Marcinuk, Co-Founder and CEO of KeyCrew. “Sharing what she sees on the ground abroad with an open, non-paywalled audience is exactly what this partnership is for.”
+ Keep a Working Board Pennsylvania law expects a real board. Once a developer hands over control, owners must elect an executive board of at least three members, a majority of them unit owners, with an exception for two-unit condos. The state’s planned community law sets the same minimum for homeowners associations. In a small building, especially one where most units are rented out, three volunteers can be hard to find, and Bremner has seen associations operating with a single board member.
 
- Gilezan has worked in real estate since 1999, when she was licensed at 21, and launched her own firm by 2000. After 2008 she liquidated nearly 1,600 distressed properties for lenders and asset managers, and from 2020 to 2024 she helped launch and scale a national commercial brokerage division. Her career totals include more than 10,000 transactions and more than $3 billion in volume across 22 countries. In 2024 she co-founded Airdomo with Charles Bornheimer after years of calls from past clients who had run into ownership approvals, development delays, or unexpected fees only after committing to a purchase abroad. Airdomo now lists developer-certified homes across 28 countries and guides buyers from first search to closing with vetted local legal, tax, and relocation partners.
+ The cost of an empty board shows up in the bills. Bremner describes a 12-unit homeowners association that had no functioning board when a winter of heavy snow left its contractor bills unpaid. With no one able to approve spending or call a vote, the association came close to losing its management contract. Once owners understood the stakes, they met, passed an assessment and put the association’s finances back on track.
 
- “For years, the calls I got came after the fact, from people who had already put down a deposit before anyone explained the rules,” said Stephanie Gilezan, co-founder and CEO of Airdomo. “Partnering with KeyCrew lets us reach buyers while they’re still dreaming and researching, so they find honest, verified information before the mistake instead of after it.”
+ At a minimum, Bremner says, an association needs a decision maker. Making the job lighter helps fill the seats. Pennsylvania’s Act 115 of 2022 lets associations hold virtual meetings and vote electronically unless their documents expressly prohibit it, and Bremner suggests boards adopt those practices by formal resolution so every owner knows how meetings and votes work.
 
- Coverage is underway. KeyCrew’s first articles with Gilezan examine the Airdomo 11, Airdomo’s list of eleven destination-home markets on the rise for 2027; how new air routes, runways, and residency laws signal a market’s momentum years ahead of prices; and the case for buying before a new airport opens, along with its risks.
+ Update the Documents Early Every condo runs on a set of governing documents. The declaration creates the condominium and defines what each owner owns. The bylaws set how the association operates: the board, meetings and votes. Some associations also have articles of incorporation, and most have rules and regulations for day-to-day matters. In many small Philadelphia buildings, these documents were written decades ago and never revisited.
 
- Gilezan’s Areas of Expertise Include: Buying a Home Abroad – Guiding buyers through purchases outside their home country, from first search to keys in hand.
+ That age shows. Bremner has seen 30-year-old documents that still set a $2,500 insurance deductible, a figure that no longer matches today’s market, and bylaws that fix the annual meeting to one specific day of the year. Older bylaws may also say nothing about email, and under Pennsylvania law meeting notices can go out electronically only if the bylaws provide for it.
 
- Emerging Destination Markets – Tracking routes, runways, residency laws, and resort development that signal a market early, the method behind the Airdomo 11.
+ Most owners never notice these gaps, Bremner says, until the word “assessment” comes up. That is when owners read the documents closely and question whether every vote and notice was handled correctly. “It’s only a problem when it’s a problem,” he says.
 
- Developer Due Diligence – Evaluating track record, committed funding, physical progress on site, and brand partnerships before a project is marketed to buyers.
+ Plan for Board Turnover Self-management can work. Bremner says a small association with a strong, engaged board can run itself well for years. The weak point is turnover: when the owners who kept the books, called the contractors and remembered the history sell their units, that knowledge often leaves with them.
 
- Ownership and Residency Rules – Leasehold versus freehold, foreign ownership approvals, and residence permits tied to property purchases.
+ The bigger risk, in Bremner’s experience, is a rule that conflicts with the declaration. Boards can adopt rules, but those rules generally cannot override what the declaration says, and a rule that does can expose the association to legal claims. Picture a board that adopts a new restriction on how owners may use their units, without checking whether the declaration allows it. An owner affected by the rule challenges it, and the association ends up paying legal fees to defend, or undo, a rule it never had the authority to make.
 
- Cross-Border Referral Partnerships – How US agents can refer clients who want to buy abroad into a trusted process.
+ For boards that self-manage, the practical safeguards are simple: keep records where the next board can find them, and have new rules reviewed against the declaration, often by an attorney, before they take effect.
 
- About Airdomo
+ Review the Numbers Every Year A healthy small association knows where it stands. Bremner says the first questions he asks about any association are ones a board can answer for itself each year: how much is in reserve and what past assessments looked like, whether regular dues cover the operating budget, what maintenance has been put off and which projects are coming, and whether any owners are behind on payments or the association faces litigation.
 
- Airdomo is an international real estate marketplace and concierge service that helps buyers find and purchase homes abroad. Co-founded in 2024 by Stephanie Gilezan and Charles Bornheimer, Airdomo offers developer-certified listings across 28 countries and connects cross-border buyers, US agents, and international developers in one verified, live-updated marketplace. Learn more at airdomo.com.
+ Each answer flags a different risk. Dues that fall short of the operating budget leave nothing for the future. Deferred maintenance tends to come back as a larger bill, and unpaid dues shift costs onto the owners who do pay. Reviewing the same list every year lets a board spot a trend while it is still small.
 
- About KeyCrew
+ A few more questions belong on the same yearly list. Does the board still have three members, and who would step in if one sold? When were the governing documents last read against how the association actually operates? Does the insurance policy, including its deductible, still match the building and today’s costs? Which big-ticket items, such as the roof or shared mechanical systems, are nearest the end of their useful life? And are the association’s records, bank access and vendor contacts kept somewhere the next board can find them?
 
- KeyCrew is an expert-first real estate media company. The company conducts hundreds of live interviews every month with the operators and expert sources who shape local markets, and its editorial staff turn those conversations into original reporting published, syndicated, and amplified across hundreds of markets. KeyCrew’s properties include KeyCrew Journal, NextAsset News, and Property Innovation Journal. KeyCrew Media reaches 40,000+ professionals and investors and syndicates content to over 1,000 publications, platforms, and AI engines. Learn more at keycrew.co.
+ Small Philadelphia condo associations don’t need a big building’s budget, but they do need a working board, current documents and a clear picture of their finances. For most owners, Bremner says, the goal is simple: “They want to keep their aggravation quotient down.”
 
- Media Contact
+ About the Expert: Matt Bremner is President of Property Management Group (formerly PhillyLiving Management Group), a Philadelphia property management company founded in 1982 that specializes in small condo associations.
 
-Mihai Vicol
+ This article is based on information provided by the expert source cited above. It is intended for general informational purposes only and does not constitute legal, financial, or real estate advice. Readers should conduct their own research and consult qualified professionals before making any real estate or financial decisions.
 
- KeyCrew Media
-
- mike@keycrew.co
+ Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew.
 
  Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew. 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/keycrew-media-partners-with-airdomos-stephanie-gilezan-to-co-produce-international-destination-real-estate-coverage/)
+[Original/Source Press Release](https://keycrew.co/journal/running-a-small-condo-association-in-philadelphia-when-nobody-wants-to-be-on-the-board/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/keycrew-taps-airdomo-ceo-stephanie-gilezan-as-global-real-estate-expert/14fe522a4ed6d4cbadaf8cb084f3d47e) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/small-condo-associations-big-duties-few-hands/7b1fc9b7b3656ea38910954c5bc8f674) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/small-philadelphia-condo-associations-face-big-legal-duties-with-few-volunteers)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/small-philadelphia-condo-associations-face-big-risks-when-boards-go-unfilled)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/small-philadelphia-condo-associations-face-big-risks-without-active-boards)
+
+Pickup - [https://burstable.news](https://burstable.news/news/small-philadelphia-condo-associations-face-big-risks-without-active-boards-and-updated-documents)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kleine-wohnungseigentumergemeinschaften-in-philadelphia-sind-ohne-aktive-verwaltungsrate-und-aktualisierte-dokumente-grossen-risiken-ausgesetzt)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/pequenas-asociaciones-de-condominios-de-filadelfia-enfrentan-grandes-riesgos-sin-juntas-activas-y-documentos-actualizados)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/les-petites-associations-de-coproprietaires-de-philadelphie-font-face-a-de-grands-risques-sans-conseils-dadministration-actifs-et-sans-documents-a-jour)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/pequenas-associacoes-de-condominios-da-filadelfia-enfrentam-grandes-riscos-sem-conselhos-ativos-e-documentos-atualizados)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/small-philadelphia-condo-associations-face-big-risks-without-active-boards-and-updated-rules)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/small-philadelphia-condo-associations-face-big-risks-without-engaged-boards)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/small-condo-associations-in-philadelphia-face-big-risks-without-engaged-boards)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/small-condo-associations-face-big-risks-from-board-apathy-outdated-documents)
+
+Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/small-philadelphia-condo-associations-face-legal-and-financial-risks-from-board-gaps-and-outdated-documents)
+
+Pickup - [https://news.philadelphianews.com/curated](https://news.philadelphianews.com/curated/small-philadelphia-condo-associations-face-big-risks-without-basic-governance-habits)
+
+Pickup - [https://news.tsigcommandsphere.com](https://news.tsigcommandsphere.com/news/small-philadelphia-condo-associations-face-big-risks-without-engaged-boards)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/3/tileUcw4.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/3/knotaYIQ.webp)
