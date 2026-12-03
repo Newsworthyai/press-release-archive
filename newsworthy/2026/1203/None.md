@@ -1,61 +1,78 @@
-# Certified-PEP Announces 30% Pricing Reduction
+# Nathan Macintosh's High-Energy Comedy in Burlington This December!
 
-Certified-PEP, a U.S.-based supplier of peptides and compounds for qualified laboratory research, has announced a revised pricing structure that reduces prices by 30% across its research-use-only product portfolio, effective December 2, 2026.
+Stand-up comedian Nathan Macintosh is bringing his fast-paced, high-energy comedy to Vermont Comedy Club in Burlington for four performances on Friday, December 18, and Saturday, December 19, 2026.
 
- The company is implementing the pricing change as part of its strategy to remain competitive in the evolving U.S. research peptide market while maintaining its existing manufacturing, analytical testing and product documentation practices.
+ Hailed by Variety among the 10 Comics to Watch in 2024, Nathan Macintosh captivates with his animated delivery and sharp, humorous takes on everyday frustrations.
 
- The revised pricing structure does not involve changes to product formulations, vial contents or existing testing protocols.
+ Macintosh has appeared on The Tonight Show Starring Jimmy Fallon, Conan, and The Late Show with Stephen Colbert. The New York Times recognized his special Money Never Wakes as a 2023 YouTube standout, and his latest, Down With Tech, humorously critiques modern technology's absurdities.
 
- Maintaining Independent Testing and Transparency Certified-PEP continues to emphasize U.S. manufacturing, independent third-party testing and accessible product documentation as part of its approach to serving qualified research customers.
+ Originally from Halifax, Nova Scotia, and now based in New York City, Macintosh has developed a following through national television appearances, touring, comedy specials, and online performances viewed by millions.
 
- Vanguard Laboratory, an independent ISO/IEC 17025-accredited laboratory in Washington State, performs analytical testing on the majority of Certified-PEP's product lots. Every listed product is accompanied by a Certificate of Analysis (COA), according to the company.
+ The Burlington engagement offers audiences four opportunities to see Macintosh perform live at Vermont Comedy Club, located at 101 Main Street in downtown Burlington.
 
- Depending on the scope of testing performed, Vanguard's analytical reports may include:
+ Performance Schedule
 
- * Endotoxin testing
-* Heavy metals testing
-* Purity analysis using high-performance liquid chromatography (HPLC)
-* Peptide content analysis
-* Identity testing
-* Sterility testing
+ Friday, December 18, 2026: 6:00 p.m. and 8:30 p.m.
 
- As of November 23, 2026, Certified-PEP reported that Vanguard Laboratory's publicly accessible reporting system contained 133 certificates associated with its products.
+ Saturday, December 19, 2026: 7:00 p.m. and 9:00 p.m.
 
- How to Verify a Batch COA Certified-PEP makes analytical documentation available to qualified research customers through its online Certificate of Analysis library and Vanguard Laboratory's public reporting system.
+ Tickets are listed at $25 per show. The performances are open to all ages, with ages 18 and older recommended.
 
- Researchers can search available reports using product names, lot numbers or report identifiers and compare the information with corresponding product labeling.
+ Tickets and additional show information are available through Vermont Comedy Club:
 
- Access to batch-specific documentation allows research professionals to review the analytical information associated with individual materials and identify which tests were performed.
+ https://www-vermontcomedyclub-com.seatengine.com/shows/377218
 
- Understanding What a Certificate of Analysis Shows A Certificate of Analysis documents the results of specified analytical tests performed on a particular material or batch. The information applies to the material tested and is limited to the analytical methods and parameters identified in the report.
+ About Nathan Macintosh
 
- For example, HPLC purity analysis provides information about the relative purity of a sample under specified testing conditions. Separate content and identity tests provide additional information about the quantity and identity of the material being analyzed.
+ Nathan Macintosh is a stand-up comedian, writer, and performer originally from Halifax, Nova Scotia. He has appeared on The Tonight Show Starring Jimmy Fallon, Conan, and The Late Show with Stephen Colbert. Named one of Variety's 10 Comics to Watch in 2024, Macintosh has released comedy specials including Money Never Wakes and Down With Tech. He also writes and stars in the Canadian series Trapped and has appeared on SiriusXM and CBC Radio's The Debaters.
 
- These distinctions are important when reviewing analytical documentation, as a single purity measurement does not necessarily address every characteristic relevant to laboratory research.
-
- A COA does not establish that a research compound is safe or effective for human or veterinary use.
-
- Certified-PEP's research blog walks through each part of the report in How to Read a Peptide Certificate of Analysis.
-
- Balancing Pricing and Research Documentation Certified-PEP's revised pricing structure reflects the company's efforts to remain competitive while maintaining its emphasis on manufacturing transparency, analytical testing and accessible research documentation.
-
- The company continues to make available product and testing information through its website and independent laboratory reporting resources.
-
- About Certified-PEP Based in Rochester, Washington, Certified-PEP supplies research-use-only peptides and compounds for qualified laboratory research in the United States. The company emphasizes U.S. manufacturing, independent analytical testing, accessible Certificates of Analysis, product traceability and customer service.
-
- Research Use Only: Certified-PEP products are intended solely for in-vitro laboratory research and are not intended for human or veterinary use, consumption, clinical use, diagnosis, treatment or prevention of disease. 
+ Official website: https://nathanmacintosh.com 
 
 ---
 
-[Original/Source Press Release](https://newsworthy.ai/news/202612033237/certified-pep-announces-30percent-pricing-reduction)
+[Original/Source Press Release](https://newsworthy.ai/news/202612033235/nathan-macintoshs-high-energy-comedy-in-burlington-this-december)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/certified-pep-slashes-peptide-prices-by-30-while-maintaining-rigorous-testing/01632c4d3f7d871ca8a64c815313f196) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/nathan-macintosh-brings-high-energy-comedy-to-burlington/7002c0369f8928698a490cce9ba66942) 
 
+
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/newsworthy/nathan-macintoshs-high-energy-comedy-in-burlington-this-december)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/newsworthy/nathan-macintoshs-high-energy-comedy-in-burlington-this-december)
+
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/03/nathan-macintosh-brings-high-energy-comedy-to-burlington-for-four-shows/)
+
+Pickup - [https://advos.io/en](https://advos.io/en/nathan-macintosh-brings-four-high-energy-shows-to-burlingtons-vermont-comedy-club)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/nathan-macintosh-brings-high-energy-comedy-to-burlington-this-december)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/nathan-macintosh-brings-high-energy-comedy-to-burlington-for-four-shows)
+
+Pickup - [https://burstable.news](https://burstable.news/news/nathan-macintosh-brings-high-energy-comedy-to-vermont-comedy-club)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/nathan-macintosh-bringt-energiegeladene-comedy-ins-vermont-comedy-club)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/nathan-macintosh-lleva-su-comedia-de-alta-energia-al-vermont-comedy-club)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/nathan-macintosh-apporte-son-humour-energique-au-vermont-comedy-club)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/nathan-macintosh-traz-comedia-de-alta-energia-ao-vermont-comedy-club)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/nathan-macintosh-brings-high-energy-comedy-to-burlington-for-four-shows)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/nathan-macintosh-brings-high-energy-comedy-to-burlington-for-four-shows)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/nathan-macintosh-brings-high-energy-comedy-to-burlington-for-four-shows)
+
+Pickup - [https://fishervista.com/en](https://fishervista.com/en/nathan-macintosh-brings-high-energy-comedy-to-burlington-for-four-shows)
+
+Pickup - [https://news.halifaxdaily.com/canadian-news](https://news.halifaxdaily.com/canadian-news/halifax-born-comedian-nathan-macintosh-brings-rising-star-to-burlington-stage)
+
+Pickup - [https://news.halifaxdaily.com/les-informations](https://news.halifaxdaily.com/les-informations/lhumoriste-natif-de-halifax-nathan-macintosh-amene-sa-rising-star-sur-la-scene-de-burlington)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/3/irisuwIm.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/3/boldgYp3.webp)
