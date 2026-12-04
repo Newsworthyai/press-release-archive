@@ -1,50 +1,38 @@
-# AZIO AI Holdings (AZIO) Highlights Potential Benefits of Federal Legislation for Project Atlas
+# Wolf Popper LLP Announces Investigation on Behalf of Candel Therapeutics, Inc. Investors
 
-LOS ANGELES, CA - December 2, 2026 (NEWMEDIAWIRE) - AZIO AI Holdings (NASDAQ: AZIO) highlighted the potential implications of the Bipartisan American Affordability and Jobs Act of 2026 for its Project Atlas AI infrastructure strategy following congressional passage of the legislation. The Act establishes federal environmental review deadlines and requires data centers to pay for grid upgrades they necessitate. AZIO believes these provisions align with its behind-the-meter power model, including Atlas One in Live Oak County, Texas, which is designed to operate independently of the ERCOT grid using on-site natural gas. Federal permitting deadlines could also benefit its planned Atlas Two through Atlas Six campuses.
+NEW YORK, NY - December 2, 2026 (NEWMEDIAWIRE) - Wolf Popper LLP is investigating potential claims on behalf of purchasers of Candel Therapeutics, Inc. (Candel) common stock (NASDAQ: CADL).
 
- ![](http://newmediawire.s3.amazonaws.com/6b10697fda846f0bfdc82685_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b103088da846f0bfdc8267e_1)
 
- The company also highlighted its lunar power development ambitions and previously announced enterprise GPU cloud compute services agreement representing approximately $90.1 million in scheduled customer service fees through July 2031, with an approximately $473,000 contractual spread. AZIO noted that it has no relationship with SpaceX and has not been awarded any NASA or DARPA contracts.
+ The investigation concerns whether Candel and certain of its officers and/or directors have engaged in securities fraud or other unlawful business practices.
 
- To view the full press release, visit https://ibn.fm/sACxc
+ Candel is a clinical-stage drug company. On August 13, 2026, Candel disclosed that it planned to submit a Biologics License Application (BLA) to the FDA for its lead prostate cancer drug, aglatimagene besadenovec, in the fourth quarter of 2026.
 
- About AZIO AI Holdings Inc.
+ After the market closed on November 12, 2026, Candel announced that it had pushed back the anticipated BLA submission to mid-2027, citing assay refinement and ongoing discussions with the FDA. On that news, Candel’s stock price fell $2.19 per share to $6.20 on November 13, 2026, down 26.1% on heavy volume.
 
- AZIO AI Holdings is a technology infrastructure company focused on developing, owning, and operating artificial intelligence data centers, enterprise GPU compute infrastructure, digital power solutions and digital asset mining operations.
+ On November 30, 2026, Candel disclosed that it had received FDA meeting minutes on November 23, 2026, in which the FDA described the proposed BLA as “insufficient to support filing” due to concerns about the proportion of protocol-specified biopsies not collected during the Phase 3 clinical trial. On this news, Candel’s stock price fell $3.61 per share to $2.39 on November 20, 2026, down 60.2% on very heavy volume.
 
- The company operates an integrated AI infrastructure business encompassing AI data center development, the sale and distribution of enterprise GPU systems and server infrastructure, high-performance computing solutions, power hosting, and strategic technology investments, serving enterprise and institutional customers across domestic and international markets.
+ Investors who suffered losses trading in Candel common stock and who would like to discuss the investigation should contact Adam Savett at (212) 451-9655, or asavett@wolfpopper.com.
 
- Through this diversified AI infrastructure strategy, the company is positioned to capitalize on the rapidly expanding global demand for AI infrastructure, compute capacity, digital power and next-generation AI technologies.
+ Wolf Popper has successfully recovered billions of dollars for defrauded investors. Wolf Popper’s reputation and expertise have been repeatedly recognized by courts that have appointed the firm to major positions in securities litigation. For more information about Wolf Popper, please visit the Firm’s website at www.wolfpopper.com.
 
- Please see full terms of use and disclaimers on the InvestorBrandNetwork website applicable to all content provided by IBN, wherever published or re-published: https://IBN.ai/Disclaimer
+ May Be Considered Attorney Advertising in Certain Jurisdictions.Prior Results Do Not Guarantee a Similar Outcome.
 
- The latest news and updates relating to AZIO are available in the company’s newsroom at https://ibn.fm/AZIO
-
- Forward Looking Statements
-
- Certain statements in this article are forward-looking, as defined in the Private Securities Litigation Reform Act of 1995. These statements involve risks, uncertainties, and other factors that may cause actual results to differ materially from the information expressed or implied by these forward-looking statements and may not be indicative of future results. These forward-looking statements are subject to a number of risks and uncertainties, including, among others, various factors beyond management's control, including the risks set forth under the heading "Risk Factors" discussed under the caption "Item 1A. Risk Factors" in Part I of the Company's most recent Annual Report on Form 10-K or any updates discussed under the caption "Item 1A. Risk Factors" in Part II of the Company's Quarterly Reports on Form 10-Q and in the Company's other filings with the SEC. Undue reliance should not be placed on the forward-looking statements in this article in making an investment decision, which are based on information available to us on the date hereof. All parties undertake no duty to update this information unless required by law.
+ Wolf Popper LLPAdam Savett, Esq.570 Lexington AvenueNew York, NY 10022Tel.: (212) 451-9655Email: asavett@wolfpopper.com
 
 View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/azio-ai-holdings-azio-highlights-potential-benefits-of-federal-legislation-for-project-atlas-7091696)
+[Original/Source Press Release](https://www.newmediawire.com/news/wolf-popper-llp-announces-investigation-on-behalf-of-candel-therapeutics-inc-investors-7091686)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/azio-ai-sees-federal-legislation-boosting-project-atlas/8e0510205e4223da205c15a2787d1f28) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/wolf-popper-investigates-candel-therapeutics-for-securities-fraud/eb4712081e7a60fdddddf9e29247b56b) 
 
-
-Pickup - [https://advos.io/en](https://advos.io/en/azio-ai-holdings-sees-federal-legislation-boosting-project-atlas-data-center-strategy)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/azio-ai-holdings-sees-federal-legislation-boosting-project-atlas-data-center-strategy)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/azio-ai-holdings-touts-federal-legislation-alignment-with-project-atlas-power-strategy)
-
-Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/azio-ai-sees-federal-data-center-legislation-boosting-project-atlas-strategy)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/2/riceqvy4.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/4/chefyFsK.webp)

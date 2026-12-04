@@ -1,18 +1,16 @@
-# NetworkNewsBreaks – Nutriband Inc. (NASDAQ: NTRB) Highlights AVERSA (TM) Buprenorphine Opportunity Amid Proposed Opioid Treatment Legislation
+# MindWave Innovations Builds Enterprise Technology Pipeline as APUS Reports First Operating Revenue
 
-Nutriband (NASDAQ: NTRB) highlighted the strategic relevance of its AVERSA (TM) Buprenorphine following the introduction of the BUPE for Recovery Act, proposed U.S. legislation designed to remove supply and dispensing barriers for buprenorphine in the treatment of opioid use disorder (“OUD”). The legislation seeks to exempt buprenorphine from suspicious-order monitoring and reporting requirements that can discourage pharmacies from stocking the medication.
+* MindWave’s enterprise agreements across climate finance, sports media, and insurance are beginning to generate operating revenue.
+* APUS reported $2.89 million in third-quarter revenue and $2.0 million in operating income.
+* MindWave is expanding MindChain infrastructure while pursuing new commercial opportunities and addressing financing requirements.
 
- Nutriband is developing AVERSA Buprenorphine using its proprietary abuse-deterrent transdermal technology, designed to mitigate the potential for abuse, misuse, diversion and accidental exposure. According to a market assessment by healthcare consulting firm Health Advances, AVERSA Buprenorphine may reach estimated peak annual U.S. sales of $70 million to $130 million.
+ MindWave Innovations Inc. (NYSE American: APUS), a wholly owned subsidiary of Apimeds Pharmaceuticals US, Inc., is emerging as the operational centerpiece of its parent company’s transition toward technology infrastructure services. In its third-quarter 2026 results released recently, the company reported $2.89 million in revenue and $2.0 million in operating income, marking its first full quarter of revenue from its technology business and a significant milestone in its evolving business model (https://nnw.fm/kYL6f).
 
- To view the full press release, visit https://ibn.fm/oQ6wI
+ The transition follows the disposal of Apimeds’ former biopharmaceutical subsidiary recently, with continuing operations now centered on technology infrastructure initiatives developed through MindWave. The subsidiary has signed enterprise technology services agreements spanning climate finance infrastructure with AQUAE Holdings, sports media infrastructure with…
 
- About Nutriband Inc.
+ Read More>>
 
- We are primarily engaged in the development of a portfolio of transdermal pharmaceutical products. Our lead product under development is an abuse-deterrent fentanyl patch incorporating our AVERSA(TM) abuse-deterrent technology. AVERSA(TM) technology can be incorporated into any transdermal patch to prevent the abuse, misuse, diversion, and accidental exposure of drugs with abuse potential.
-
- The Company’s website is www.nutriband.com. Any material contained in or derived from the Company’s websites or any other website is not part of this press release.
-
- NOTE TO INVESTORS: The latest news and updates relating to NTRB are available in the company’s newsroom at https://ibn.fm/NTRB
+ NOTE TO INVESTORS: The latest news and updates relating to APUS are available in the company’s newsroom at https://nnw.fm/APUS
 
  About NetworkNewsWire
 
@@ -30,10 +28,10 @@ Nutriband (NASDAQ: NTRB) highlighted the strategic relevance of its AVERSA (TM) 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/networknewsbreaks-nutriband-inc-nasdaq-ntrb-highlights-aversa-tm-buprenorphine-opportunity-amid-proposed-opioid-treatment-legislation/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/mindwave-innovations-builds-enterprise-technology-pipeline-as-apus-reports-first-operating-revenue/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/nutriband-highlights-aversa-buprenorphine-as-bupe-act-targets-access-barriers/e9ae6737e6620235af38c0a9891c4c5d) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/mindwave-reports-first-operating-revenue-of-2-89m-in-q3-2026/c146af41301528993bce760ce566e899) 
 
  
 
@@ -41,4 +39,4 @@ Nutriband (NASDAQ: NTRB) highlighted the strategic relevance of its AVERSA (TM) 
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/4/rendPR4I.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/4/urgew1SH.webp)
