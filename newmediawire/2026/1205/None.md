@@ -1,90 +1,71 @@
-# Kaplan Fox Alerts Investors of Freedom Holding Corp. (NASDAQ: FRHC) to Possible Securities Law Violations
+# NuScale Power Corporation (SMR) Securities Fraud Class Action Lawsuit Filed; January 11, 2027, Lead Plaintiff Deadline - Kessler Topaz Meltzer &amp; Check, LLP
 
-NEW YORK, NY - December 4, 2026 (NEWMEDIAWIRE) -Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
+Did you buy SMR securities between February 27, 2026 and September 10, 2026?
 
- CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
+ Affected SMR Investor Summary
 
- ![](http://newmediawire.s3.amazonaws.com/6b136a0dda846f0bf9c825f8_1)
+ * Who: NuScale Power Corporation (NYSE: SMR)
+* What: Securities fraud class action lawsuit filed
+* Class Period: February 27, 2026 through September 10, 2026
+* Deadline to Seek Lead Plaintiff Status: January 11, 2027
+* Key Lawsuit Allegations: Material misstatements and/or omissions concerning the company’s financial prospects given its low customer commitment
+* Investor Action: Contact Kessler Topaz Meltzer & Check, LLP (www.ktmc.com) for recovery options
 
- If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ RADNOR, PA - December 5, 2026 (NEWMEDIAWIRE) - Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, informs investors that a securities fraud class action lawsuit has been filed against NuScale Power Corporation (NuScale) (NYSE: SMR) on behalf of those who purchased or acquired NuScale securities between February 27, 2026 and September 10, 2026, inclusive. The lawsuit is filed in the United States District Court for the District of Oregon and is captioned Chang v. NuScale Power Corporation, No. 26-cv-02483 (D. Or.). Investors have until January 11, 2027, to file for lead plaintiff status.
 
- On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
+ ![](http://newmediawire.s3.amazonaws.com/699f47b6da846f6040d5a1b4_1)
 
- According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
+ CONTACT KTMC TO DISCUSS YOUR LEGAL RIGHTS:If you purchased or acquired NuScale securities and have lost money on your investment, please provide your information here: https://www.ktmc.com/smr-nuscale-power-corporation-2026-class-action-lawsuit?utm_source=NewMediaWire&utm_medium=pressrelease&utm_campaign=smr&mktm=PR
 
- As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
+ You can also contact attorney Jonathan Naji, Esq. by calling (484) 270-1453 or by email at info@ktmc.com. There is no cost or obligation to speak with an attorney.
 
- On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
+ NUSCALE POWER CORPORATION CLASS ACTION LAWSUIT - COMPLAINT ALLEGATION SUMMARY:
 
- CLICK HERE TO LEARN MORE
+ NuScale is a nuclear energy company that designs and develops small module reactors (SMRs) and associated technology. The company’s “core technology” is the Light Water Nuclear Reactor NuScale Power ModuleTM (NPM).
 
- WHY CONTACT KAPLAN FOX?
+ Throughout the Class Period, NuScale represented that it had been working with only one customer, RoPower Nuclear S.A. (RoPower), a joint venture established by S.N. Nuclearelectrica S.A. (Nuclearelectrica), and one prospective customer, ETRA1 Energy, LLC (ENTRA1). NuScale touted having a non-binding agreement between ENTRA1 and the Tennessee Valley Authority (TVA) to deploy up to 6 gigawatts of power from NuScale’s SMRs.
 
- Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
+ The complaint alleges that, throughout the Class Period, Defendants made materially false and/or misleading statements, as well as failed to disclose material facts about the company’s business, operations, and prospects. Specifically, Defendants misrepresented and/or failed to disclose that: (1) NuScale’s purported “first mover” competitive advantage was overstated; (2) the company’s ability to generate revenue from either the RoPower Project or work for the TVA were overstated; and (3) as a result of the foregoing, Defendants’ statements about the company’s business, operations, and prospects were materially false and misleading and/or lacked a reasonable basis at all relevant times.
 
- Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America—the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act—$800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
+ WHY DID NUSCALE’S STOCK DROP?
 
- For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
+ On September 11, 2026, UBS downgraded NuScale from “Neutral” to “Sell,” and lowered its price target from $10 to $6. UBS noted that NuScale was losing its “first-mover” advantage in SMR technology to competitors, and lacked firm customer commitments, pointing to the stagnating progress regarding its prospects with RoPower and TVA. On this news, the price of NuScale’s stock fell $1.60 per share, or 15.67%, to close at $8.61 per share on September 11, 2026.
 
- This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
+ WHAT NUSCALE POWER CORPORATION INVESTORS CAN DO NOW:
 
- If you have any questions about this investigation, please contact:
+ 1. File to be lead plaintiff by January 11, 2027.
+2. Contact KTMC for a free case evaluation. All representation is on a contingency fee basis, there is no cost to you.
+3. Retain counsel of choice or take no action.
 
- CONTACT:
+ THE LEAD PLAINTIFF PROCESS FOR NUSCALE POWER CORPORATION INVESTORS:
 
- Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
+ NuScale investors may, no later than January 11, 2027, seek to be appointed as a lead plaintiff representative of the class through Kessler Topaz Meltzer & Check, LLP or other counsel, or may choose to do nothing and remain an absent class member. A lead plaintiff is a representative party who acts on behalf of all class members in directing the litigation. The lead plaintiff is usually the investor or small group of investors who have the largest financial interest and who are also adequate and typical of the proposed class of investors. The lead plaintiff selects counsel to represent the lead plaintiff and the class and these attorneys, if approved by the court, are lead or class counsel. Your ability to share in any recovery is not affected by the decision of whether or not to serve as a lead plaintiff.
 
- Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
+ Kessler Topaz Meltzer & Check, LLP encourages NuScale investors to contact the firm for more information.
 
- Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
+ ABOUT KESSLER TOPAZ MELTZER & CHECK, LLP (KTMC):
 
- https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/
+ Kessler Topaz Meltzer & Check, LLP (KTMC) is a leading U.S. plaintiff-side law firm focused on securities-fraud class actions and global investor protection. The firm represents individual investors as well as institutions, such as major pension funds, asset managers, and international investors. KTMC has led some of the largest recoveries in securities litigation and has been recognized by peers and the legal media with numerous accolades, including being recognized in Chambers & Partners USA 2026 as a Band 1 Top Firm in Securities and Class Actions, Legal 500’s Tier 1 Rankings for Securities and M&A Litigation, The National Law Journal’s Plaintiff’s Hot List and Trailblazers in Plaintiffs' Law, BTI Consulting Group’s Honor Roll of Most Feared Law Firms, The Legal Intelligencer’s Class Action Firm of the Year, Lawdragon’s Leading Plaintiff Financial Lawyers, and Law360’s Titans of the Plaintiffs Bar. The firm operates globally with offices in Pennsylvania and California. KTMC has recovered over $25 billion for our clients and the classes they represent. The complaint in this matter was not filed by KTMC.
+
+ CONTACT:Jonathan Naji, Esq.(484) 270-1453280 King of Prussia RoadRadnor, PA 19087info@ktmc.com
+
+ May be considered attorney advertising in certain jurisdictions. Past results do not guarantee future outcomes.
+
+ 
 
 View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-alerts-investors-of-freedom-holding-corp-nasdaq-frhc-to-possible-securities-law-violations-7091766)
+[Original/Source Press Release](https://www.newmediawire.com/news/nuscale-power-corporation-smr-securities-fraud-class-action-lawsuit-filed-january-11-2027-lead-plaintiff-deadline-kessler-topaz-meltzer-check-llp-7091767)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges/e7c16b7abbb852124a8ab701c020b9ab) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/nuscale-power-hit-with-smr-securities-fraud-class-action/c8854c8db4a90e412e0d1f5fc2c6768f) 
 
-
-Pickup - [https://advos.io/en](https://advos.io/en/sec-fraud-charges-against-freedom-holding-corp-and-ceo-timur-turlov-spark-investor-investigation)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/sec-fraud-charges-against-freedom-holding-corp-and-ceo-timur-turlov-spark-investor-investigation)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/sec-fraud-charges-against-freedom-holding-corp-trigger-25-stock-plunge-and-investor-investigation)
-
-Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/sec-fraud-charges-against-freedom-holding-corp-trigger-25-stock-plunge-and-investor-investigation)
-
-Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-untersucht-freedom-holding-corp-nach-sec-betrugsvorwurfen)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-investiga-a-freedom-holding-corp-tras-los-cargos-de-fraude-de-la-sec)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-enquete-sur-freedom-holding-corp-apres-des-accusations-de-fraude-de-la-sec)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-investiga-freedom-holding-corp-apos-acusacoes-de-fraude-da-sec)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges)
-
-Pickup - [https://news.jerseycitytribune.com/curated](https://news.jerseycitytribune.com/curated/sec-fraud-charges-against-freedom-holding-and-ceo-timur-turlov-spark-investor-investigation)
-
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/sec-fraud-charges-against-freedom-holding-and-ceo-turlov-prompt-investor-investigation)
-
-Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges)
-
-Pickup - [https://news.newwarkherald.com/curated](https://news.newwarkherald.com/curated/sec-fraud-charges-against-freedom-holding-corp-trigger-investor-investigation)
-
-Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/sec-fraud-charges-against-freedom-holding-corp-trigger-25-stock-plunge-investor-investigation)
-
-Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/sec-fraud-charges-against-freedom-holding-corp-trigger-investor-investigation)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/5/fernKOsi.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/5/bean4aRb.webp)
