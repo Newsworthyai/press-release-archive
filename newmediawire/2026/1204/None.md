@@ -1,22 +1,18 @@
-# Kaplan Fox Urges MNTN, Inc. (NYSE: MNTN) Investors to Contact the Firm Before the Deadline on January 19, 2027
+# Kaplan Fox Encourages Webull Corporation (NASDAQ: BULL) Investors to Contact the Firm Before the Lead Plaintiff Deadline on December 7, 2026
 
-NEW YORK, NY - December 4, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against MNTN, Inc. (“MNTN” or the “Company”) (NYSE: MNTN) on behalf of investors that purchased or otherwise acquired MNTN securities between August 5, 2026 and November 4, 2026 (the “Class Period”).
+NEW YORK, NY - December 4, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Webull Corporation (“Webull” or the “Company”) (NASDAQ: BULL) on behalf of investors that purchased or otherwise acquired Webull securities between April 26, 2025 and October 6, 2026 (the “Class Period”).
 
  CLICK HERE TO JOIN THE CASE
 
- If you are an investor in MNTN and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ If you are an investor in Webull and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- ![](http://newmediawire.s3.amazonaws.com/6b066c26da846f0bfdc82628_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b10aaf2da846f0bfdc8268c_1)
 
- DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than January 19, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
+ DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than December 7, 2026 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
 
- According to the complaint, on November 4, 2026, after market close, the Company issued a press release reporting third quarter 2026 revenue of $80.3 million, below the Company’s guidance of $86 million to $89 million that was given at the start of the Class Period. According to the complaint, the Company also revealed that its Board of Directors had terminated the employment of CEO Mark Douglas and COO Christopher Innes, effective December 3, 2026 and December 1, 2026, respectively.
+ According to the complaint, Webull misled investors by hiding the extent of its operations and data infrastructure tied to mainland China, falsely claiming its business and customer data were primarily U.S.-based and insulated from Chinese access.
 
- Additionally, on November 4, 2026 newly appointed CEO Tony Weisman allegedly stated “[t]he company recently made significant changes in the sales team that did not work out, most notably a new compensation structure. . . .They were implemented too quickly, resulting in sales force attrition. We lost about 40% of our experienced quota-carrying sellers, reducing our ability to bring in new business.”
-
- Following the November 4, 2026 news, MNTN stock fell $5.67 per share, or 54.67%, to close at $4.70 per share on November 5, 2026.
-
- The complaint alleges, among other things, that throughout the Class Period, Defendants made false and/or misleading statements and/or failed to disclose that (1) Defendants materially overstated MNTN’s business prospects, considering that MNTN had instituted changes that caused many experienced salespeople to leave MNTN; (2) the foregoing materially impacted MNTN’s ability to meet its previously issued guidance for 2026; and (3) as a result, Defendants’ statements about MNTN’s business, operations, and prospects were materially false and misleading and/or lacked a reasonable basis at all relevant times.
+ The truth allegedly began to be revealed on October 7, 2026 when CNBC reported that a Select Committee of the U.S. House of Representatives found that “Webull’s ownership architecture, technical workforce, technology infrastructure, cross border data routing, corporate financing, and compliance frameworks are tied in structural ways to the People’s Republic of China.” The Select Committee also reportedly found that Webull initially told the Select Committee that it had no offices or employees in China, while Webull’s mainland China subsidiary in fact employed approximately 863 employees, or 62% of Webull’s global workforce. On this news, Webull’s shares fell $1.39 per share, about 19%, to close at $5.89 per share.
 
  CLICK HERE TO LEARN MORE
 
@@ -38,21 +34,57 @@ NEW YORK, NY - December 4, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP ann
 
  Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- https://www.kaplanfox.com/case/mntn-inc-class-action/
+ https://www.kaplanfox.com/case/webull-bull-class-action/
 
 View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-urges-mntn-inc-nyse-mntn-investors-to-contact-the-firm-before-the-deadline-on-january-19-2027-7091762)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-webull-corporation-nasdaq-bull-investors-to-contact-the-firm-before-the-lead-plaintiff-deadline-on-december-7-2026-7091763)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-mntn-over-revenue-shortfall/20c4197942cc63db3048c86c420a878e) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/webull-faces-class-action-over-undisclosed-china-ties/31242b90503754e16be1c150cd7824f2) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/webull-faces-securities-class-action-over-alleged-concealment-of-china-ties-as-lead-plaintiff-deadline-nears)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/webull-class-action-alleges-concealed-china-ties-investor-lead-plaintiff-deadline-set-for-december-7-2026)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/webull-class-action-tests-whether-us-based-claims-can-withstand-congressional-scrutiny)
+
+Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/webull-class-action-spotlights-china-disclosure-risks-for-us-listed-brokerages)
+
+Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-urges-webull-investors-to-act-before-december-7-lead-plaintiff-deadline-in-securities-class-action-2)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-fordert-webull-investoren-auf-vor-der-frist-fur-den-hauptklager-am-7-dezember-in-der-wertpapier-sammelklage-zu-handeln)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-insta-a-los-inversores-de-webull-a-actuar-antes-de-la-fecha-limite-del-7-de-diciembre-para-ser-demandante-principal-en-la-demanda-colectiva-de-valores)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-exhorte-les-investisseurs-de-webull-a-agir-avant-la-date-limite-du-7-decembre-pour-devenir-demandeur-principal-dans-le-recours-collectif-en-valeurs-mobilieres)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-insta-investidores-da-webull-a-agir-antes-do-prazo-de-7-de-dezembro-para-requerente-principal-em-acao-coletiva-de-valores-mobiliarios)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/webull-class-action-alleges-concealed-china-ties-investor-deadline-nears)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/webull-class-action-alleges-concealed-china-ties-investor-lead-plaintiff-deadline-approaches)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/webull-class-action-alleges-concealed-china-ties-lead-plaintiff-deadline-set-for-december-7-2026)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-urges-webull-investors-to-act-before-december-7-lead-plaintiff-deadline-in-securities-class-action)
+
+Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/kaplan-fox-reminds-webull-investors-of-december-7-2026-lead-plaintiff-deadline-in-securities-class-action)
+
+Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-pursues-webull-class-action-over-alleged-china-disclosure-failures-as-lead-plaintiff-deadline-nears)
+
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/webull-class-action-alleges-concealed-china-ties-as-lead-plaintiff-deadline-nears)
+
+Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/webull-class-action-alleges-concealed-china-ties-investor-deadline-looms)
+
+Pickup - [https://news.yonkersdailynews.com/curated](https://news.yonkersdailynews.com/curated/webull-class-action-alleges-concealed-china-ties-investor-deadline-set-for-december-7-2026)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/4/quizoi3Q.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/4/mean6Cea.webp)
