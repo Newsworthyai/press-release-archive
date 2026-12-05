@@ -1,71 +1,72 @@
-# NuScale Power Corporation (SMR) Securities Fraud Class Action Lawsuit Filed; January 11, 2027, Lead Plaintiff Deadline - Kessler Topaz Meltzer &amp; Check, LLP
+# Kaplan Fox Has Filed a Securities Class Action Against The Boeing Company (NYSE: BA) and Encourages Investors to Contact the Firm Before February 2, 2027
 
-Did you buy SMR securities between February 27, 2026 and September 10, 2026?
+NEW YORK, NY - December 5, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against The Boeing Company (“Boeing” or the “Company”) (NYSE: BA) on behalf of investors that purchased or otherwise acquired Boeing common stock, and/or purchased or sold options in Boeing common stock between July 28, 2026 and October 26, 2026 (the “Class Period”).
 
- Affected SMR Investor Summary
+ CLICK HERE TO JOIN THE CASE
 
- * Who: NuScale Power Corporation (NYSE: SMR)
-* What: Securities fraud class action lawsuit filed
-* Class Period: February 27, 2026 through September 10, 2026
-* Deadline to Seek Lead Plaintiff Status: January 11, 2027
-* Key Lawsuit Allegations: Material misstatements and/or omissions concerning the company’s financial prospects given its low customer commitment
-* Investor Action: Contact Kessler Topaz Meltzer & Check, LLP (www.ktmc.com) for recovery options
+ If you are an investor in Boeing and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox attorneys Frederic S. Fox at ffox@kaplanfox.com or (212) 329-8566, or Donald R. Hall at dhall@kaplanfox.com or (212) 329-8559.
 
- RADNOR, PA - December 5, 2026 (NEWMEDIAWIRE) - Kessler Topaz Meltzer & Check, LLP (www.ktmc.com), a nationally recognized securities litigation law firm, informs investors that a securities fraud class action lawsuit has been filed against NuScale Power Corporation (NuScale) (NYSE: SMR) on behalf of those who purchased or acquired NuScale securities between February 27, 2026 and September 10, 2026, inclusive. The lawsuit is filed in the United States District Court for the District of Oregon and is captioned Chang v. NuScale Power Corporation, No. 26-cv-02483 (D. Or.). Investors have until January 11, 2027, to file for lead plaintiff status.
+ ![](http://newmediawire.s3.amazonaws.com/6b137818da846f0bfdc826b8_1)
 
- ![](http://newmediawire.s3.amazonaws.com/699f47b6da846f6040d5a1b4_1)
+ DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than February 2, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
 
- CONTACT KTMC TO DISCUSS YOUR LEGAL RIGHTS:If you purchased or acquired NuScale securities and have lost money on your investment, please provide your information here: https://www.ktmc.com/smr-nuscale-power-corporation-2026-class-action-lawsuit?utm_source=NewMediaWire&utm_medium=pressrelease&utm_campaign=smr&mktm=PR
+ The Complaint alleges that throughout the Class Period the Defendants told investors that key insights into its manufacturing process confirmed that the Company could ramp its 737 production to 47 airplanes per month from 42, and that it “remain[ed] on track to deliver 500 airplanes this year.” In fact, the Complaint alleges, the ramp from 42 to 47 aircraft per month was constrained by known production issues at Boeing’s own factories and Defendants knew, or recklessly disregarded, that Boeing could not reach stable production of 47 per month in 2026 or produce and deliver 500 737 aircraft in 2026.
 
- You can also contact attorney Jonathan Naji, Esq. by calling (484) 270-1453 or by email at info@ktmc.com. There is no cost or obligation to speak with an attorney.
+ The Complaint further alleges that on September 16, 2026, at the Morgan Stanley Laguna Conference, Defendant Robert Kelly Ortberg, Boeing’s President and Chief Executive Officer, admitted that Boeing was “not stable yet at 47 a month” and that “[t]he area we’re constrained right now is in our wings production.” On this news, the price of Boeing common stock fell $7.73 per share, or approximately 3.7%, to close at $201.96 per share on September 16, 2026.
 
- NUSCALE POWER CORPORATION CLASS ACTION LAWSUIT - COMPLAINT ALLEGATION SUMMARY:
+ The Complaint further alleges that on October 27, 2026, Boeing disclosed that the Company “now expect[s] to stabilize in 2027” and had decided to delay 737 production rate increases. On the earnings call that day, Defendant Jesus “Jay” Malave, Boeing’s Executive Vice President and Chief Financial Officer, acknowledged that Boeing would “come in shy of the 500 delivery target.” On this news, the price of Boeing common stock fell $20.13 per share, or approximately 10.7%, to close at $168.18 per share on October 27, 2026.
 
- NuScale is a nuclear energy company that designs and develops small module reactors (SMRs) and associated technology. The company’s “core technology” is the Light Water Nuclear Reactor NuScale Power ModuleTM (NPM).
+ WHY CONTACT KAPLAN FOX?
 
- Throughout the Class Period, NuScale represented that it had been working with only one customer, RoPower Nuclear S.A. (RoPower), a joint venture established by S.N. Nuclearelectrica S.A. (Nuclearelectrica), and one prospective customer, ETRA1 Energy, LLC (ENTRA1). NuScale touted having a non-binding agreement between ENTRA1 and the Tennessee Valley Authority (TVA) to deploy up to 6 gigawatts of power from NuScale’s SMRs.
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
 
- The complaint alleges that, throughout the Class Period, Defendants made materially false and/or misleading statements, as well as failed to disclose material facts about the company’s business, operations, and prospects. Specifically, Defendants misrepresented and/or failed to disclose that: (1) NuScale’s purported “first mover” competitive advantage was overstated; (2) the company’s ability to generate revenue from either the RoPower Project or work for the TVA were overstated; and (3) as a result of the foregoing, Defendants’ statements about the company’s business, operations, and prospects were materially false and misleading and/or lacked a reasonable basis at all relevant times.
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
 
- WHY DID NUSCALE’S STOCK DROP?
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
 
- On September 11, 2026, UBS downgraded NuScale from “Neutral” to “Sell,” and lowered its price target from $10 to $6. UBS noted that NuScale was losing its “first-mover” advantage in SMR technology to competitors, and lacked firm customer commitments, pointing to the stagnating progress regarding its prospects with RoPower and TVA. On this news, the price of NuScale’s stock fell $1.60 per share, or 15.67%, to close at $8.61 per share on September 11, 2026.
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
- WHAT NUSCALE POWER CORPORATION INVESTORS CAN DO NOW:
+ If you have any questions about this Notice, your rights, or your interests, please contact:
 
- 1. File to be lead plaintiff by January 11, 2027.
-2. Contact KTMC for a free case evaluation. All representation is on a contingency fee basis, there is no cost to you.
-3. Retain counsel of choice or take no action.
+ CONTACT:
 
- THE LEAD PLAINTIFF PROCESS FOR NUSCALE POWER CORPORATION INVESTORS:
+ Frederic S. FoxKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8566ffox@kaplanfox.com
 
- NuScale investors may, no later than January 11, 2027, seek to be appointed as a lead plaintiff representative of the class through Kessler Topaz Meltzer & Check, LLP or other counsel, or may choose to do nothing and remain an absent class member. A lead plaintiff is a representative party who acts on behalf of all class members in directing the litigation. The lead plaintiff is usually the investor or small group of investors who have the largest financial interest and who are also adequate and typical of the proposed class of investors. The lead plaintiff selects counsel to represent the lead plaintiff and the class and these attorneys, if approved by the court, are lead or class counsel. Your ability to share in any recovery is not affected by the decision of whether or not to serve as a lead plaintiff.
+ Donald R. HallKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8559dhall@kaplanfox.com
 
- Kessler Topaz Meltzer & Check, LLP encourages NuScale investors to contact the firm for more information.
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- ABOUT KESSLER TOPAZ MELTZER & CHECK, LLP (KTMC):
-
- Kessler Topaz Meltzer & Check, LLP (KTMC) is a leading U.S. plaintiff-side law firm focused on securities-fraud class actions and global investor protection. The firm represents individual investors as well as institutions, such as major pension funds, asset managers, and international investors. KTMC has led some of the largest recoveries in securities litigation and has been recognized by peers and the legal media with numerous accolades, including being recognized in Chambers & Partners USA 2026 as a Band 1 Top Firm in Securities and Class Actions, Legal 500’s Tier 1 Rankings for Securities and M&A Litigation, The National Law Journal’s Plaintiff’s Hot List and Trailblazers in Plaintiffs' Law, BTI Consulting Group’s Honor Roll of Most Feared Law Firms, The Legal Intelligencer’s Class Action Firm of the Year, Lawdragon’s Leading Plaintiff Financial Lawyers, and Law360’s Titans of the Plaintiffs Bar. The firm operates globally with offices in Pennsylvania and California. KTMC has recovered over $25 billion for our clients and the classes they represent. The complaint in this matter was not filed by KTMC.
-
- CONTACT:Jonathan Naji, Esq.(484) 270-1453280 King of Prussia RoadRadnor, PA 19087info@ktmc.com
-
- May be considered attorney advertising in certain jurisdictions. Past results do not guarantee future outcomes.
-
- 
+ https://www.kaplanfox.com/case/boeing-ba-class-action/
 
 View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/nuscale-power-corporation-smr-securities-fraud-class-action-lawsuit-filed-january-11-2027-lead-plaintiff-deadline-kessler-topaz-meltzer-check-llp-7091767)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-has-filed-a-securities-class-action-against-the-boeing-company-nyse-ba-and-encourages-investors-to-contact-the-firm-before-february-2-2027-7091768)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/nuscale-power-hit-with-smr-securities-fraud-class-action/c8854c8db4a90e412e0d1f5fc2c6768f) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/boeing-hit-with-securities-class-action-over-737-production-claims/5afc16a4efbd8b9a26e6f2c78f473fa0) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/boeing-faces-securities-class-action-over-737-production-claims-2)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/boeing-faces-securities-class-action-over-737-production-claims-2)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/boeing-faces-securities-class-action-over-737-production-claims-2)
+
+Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/boeing-securities-class-action-tests-whether-production-forecasts-were-misleading)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-files-securities-class-action-against-boeing-over-737-production-claims-2)
+
+Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/boeing-faces-securities-class-action-over-737-production-claims-as-investor-lead-plaintiff-deadline-nears)
+
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/boeing-faces-securities-class-action-over-737-production-claims-2)
+
+Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/boeing-faces-securities-class-action-over-737-production-claims)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/5/bean4aRb.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/5/talleMTP.webp)
