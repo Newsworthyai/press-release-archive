@@ -1,42 +1,70 @@
-# MindWave Innovations Builds Enterprise Technology Pipeline as APUS Reports First Operating Revenue
+# RockBreaks – Powermax Minerals Inc. (CSE: PMAX) (OTCQB: PWMXF) Builds Rare Earth Portfolio as Governments Seek Supply Chain Resilience
 
-* MindWave’s enterprise agreements across climate finance, sports media, and insurance are beginning to generate operating revenue.
-* APUS reported $2.89 million in third-quarter revenue and $2.0 million in operating income.
-* MindWave is expanding MindChain infrastructure while pursuing new commercial opportunities and addressing financing requirements.
+Disseminated on behalf of Powermax Minerals Inc. and may include paid advertising.
 
- MindWave Innovations Inc. (NYSE American: APUS), a wholly owned subsidiary of Apimeds Pharmaceuticals US, Inc., is emerging as the operational centerpiece of its parent company’s transition toward technology infrastructure services. In its third-quarter 2026 results released recently, the company reported $2.89 million in revenue and $2.0 million in operating income, marking its first full quarter of revenue from its technology business and a significant milestone in its evolving business model (https://nnw.fm/kYL6f).
+ Powermax Minerals (CSE: PMAX) (OTCQB: PWMXF) is positioning itself to capitalize on growing global demand for rare earth elements (“REEs”) and increasing efforts to diversify North American supply chains away from China’s dominant mining and processing industry. REEs are essential components in a wide range of technologies, including electric vehicles, batteries, wind turbines, consumer electronics, and defense applications. Powermax is building its exploration portfolio through its 100%-owned Ogden Bear Lodge project in Wyoming, which borders the Bear Lodge Critical Rare Earth Project, as well as options to acquire additional REE properties in Ontario and British Columbia. The company recently completed its 2026 field exploration program at its Cameron project in British Columbia, collecting 250 samples for laboratory analysis, with results pending. It has also identified priority exploration targets at its Hopkins project and conducted geophysical surveys and field exploration at properties in Ontario. With growing demand for REEs and increased government emphasis on supply chain resilience, Powermax is seeking to advance its portfolio of prospective properties and establish a position in the North American rare earth sector.
 
- The transition follows the disposal of Apimeds’ former biopharmaceutical subsidiary recently, with continuing operations now centered on technology infrastructure initiatives developed through MindWave. The subsidiary has signed enterprise technology services agreements spanning climate finance infrastructure with AQUAE Holdings, sports media infrastructure with…
+ To view the full article, visit https://ibn.fm/KptTA
 
- Read More>>
+ About Powermax Minerals Inc.
 
- NOTE TO INVESTORS: The latest news and updates relating to APUS are available in the company’s newsroom at https://nnw.fm/APUS
+ Powermax Minerals is a Canadian mineral exploration company focused on rare earth element projects in North America.
 
- About NetworkNewsWire
+ NOTE TO INVESTORS: The latest news and updates relating to PWMXF are available in the company’s newsroom at https://ibn.fm/PWMXF
 
- NetworkNewsWire (“NNW”) is a specialized communications platform with a focus on financial news and content distribution for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, NNW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, NNW brings its clients unparalleled recognition and brand awareness. NNW is where breaking news, insightful content and actionable information converge.
+ About Rocks & Stocks
 
- To receive SMS text alerts from NetworkNewsWire, text “STOCKS” to 888-902-4192 (U.S. Mobile Phones Only)
+ Rocks & Stocks (“R&S”) is a specialized communications platform delivering deep insights into the mining industry. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, R&S is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, R&S brings its clients unparalleled recognition and brand awareness.
 
- For more information, please visit https://www.NetworkNewsWire.com
+ R&S is where breaking news, insightful content and actionable information converge.
 
- Please see full terms of use and disclaimers on the NetworkNewsWire website applicable to all content provided by NNW, wherever published or re-published: https://www.NetworkNewsWire.com/Disclaimer
+ To receive SMS alerts from Rocks & Stocks, text “Rocks” to 888-902-4192 (U.S. Mobile Phones Only)
 
- NetworkNewsWireAustin, Texaswww.NetworkNewsWire.com512.354.7000 OfficeEditor@NetworkNewsWire.com
+ For more information, please visit https://RocksAndStocks.news
 
- NetworkNewsWire is powered by IBN 
+ Please see full terms of use and disclaimers on the Rocks & Stocks website applicable to all content provided by R&S, wherever published or re-published: https://RocksAndStocks.news/Disclaimer
+
+ Rocks & StocksAustin, TexasRocksAndStocks.news512.354.7000 OfficeEditor@RocksAndStocks.news
+
+ Rocks & Stocks is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/mindwave-innovations-builds-enterprise-technology-pipeline-as-apus-reports-first-operating-revenue/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/rns/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/mindwave-reports-first-operating-revenue-of-2-89m-in-q3-2026/c146af41301528993bce760ce566e899) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/powermax-minerals-advances-rare-earth-projects-amid-growing-demand/81325a448be13ed8ca8adad1f28e3d09) 
 
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/rockbreaks-powermax-minerals-inc-cse-pmax-otcqb-pwmxf-builds-rare-earth-portfolio-as-governments-seek-supply-chain-resilience)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/4/urgew1SH.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/4/fine3jxU.webp)

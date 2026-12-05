@@ -1,18 +1,22 @@
-# Kaplan Fox Encourages Investors of Montauk Renewables, Inc. (NASDAQ: MNTK) to Contact the Firm Before Lead Plaintiff Deadline on January 25, 2027
+# Kaplan Fox Urges MNTN, Inc. (NYSE: MNTN) Investors to Contact the Firm Before the Deadline on January 19, 2027
 
-NEW YORK, NY - December 3, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Montauk Renewables, Inc. (“Montauk” or the “Company”) (NASDAQ: MNTK) on behalf of investors that purchased or otherwise acquired Montauk securities between August 5, 2026 and November 9, 2026 (the “Class Period”).
+NEW YORK, NY - December 4, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against MNTN, Inc. (“MNTN” or the “Company”) (NYSE: MNTN) on behalf of investors that purchased or otherwise acquired MNTN securities between August 5, 2026 and November 4, 2026 (the “Class Period”).
 
  CLICK HERE TO JOIN THE CASE
 
- If you are an investor in Montauk and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ If you are an investor in MNTN and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- ![](http://newmediawire.s3.amazonaws.com/6b10a9f3da846f0bfcc825fe_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b066c26da846f0bfdc82628_1)
 
- DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than January 25, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
+ DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than January 19, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
 
- At the start of the Class Period, the Company stated “[i]n July 2026, we began generating power for sale from our Turkey, North Carolina facility.” According to the complaint this statement and others were false and misleading or failed to disclose that (1) the Turkey, North Carolina facility was only producing “nominal” levels; (2) electrical switchgear and feedstock collection were not the only factors limiting commercial production at that facility; (3) additional factors affected the volume of feedstock conveyed to reactors and the frequency of maintenance intervals; and (4) addressing such limitations required significant capital.
+ According to the complaint, on November 4, 2026, after market close, the Company issued a press release reporting third quarter 2026 revenue of $80.3 million, below the Company’s guidance of $86 million to $89 million that was given at the start of the Class Period. According to the complaint, the Company also revealed that its Board of Directors had terminated the employment of CEO Mark Douglas and COO Christopher Innes, effective December 3, 2026 and December 1, 2026, respectively.
 
- According to the complaint, on November 10, 2026, before the market opened, Montauk disclosed it is unable to timely file its upcoming 10-Q “as a result of ongoing negotiations with the lender under the Company’s New Senior Credit Facility Agreement.” The complaint alleges that the Company further explained that “[i]n October 2026, the Company experienced difficulty in meeting certain engineering review and operational requirements in placing its Turkey, North Carolina facility in service, which has impacted its ability to draw down additional debt under its New Senior Credit Facility.” On this news, the Company’s share price fell $1.59, or 57.2%, to close at $1.19 per share on November 10, 2026, on unusually heavy trading volume.
+ Additionally, on November 4, 2026 newly appointed CEO Tony Weisman allegedly stated “[t]he company recently made significant changes in the sales team that did not work out, most notably a new compensation structure. . . .They were implemented too quickly, resulting in sales force attrition. We lost about 40% of our experienced quota-carrying sellers, reducing our ability to bring in new business.”
+
+ Following the November 4, 2026 news, MNTN stock fell $5.67 per share, or 54.67%, to close at $4.70 per share on November 5, 2026.
+
+ The complaint alleges, among other things, that throughout the Class Period, Defendants made false and/or misleading statements and/or failed to disclose that (1) Defendants materially overstated MNTN’s business prospects, considering that MNTN had instituted changes that caused many experienced salespeople to leave MNTN; (2) the foregoing materially impacted MNTN’s ability to meet its previously issued guidance for 2026; and (3) as a result, Defendants’ statements about MNTN’s business, operations, and prospects were materially false and misleading and/or lacked a reasonable basis at all relevant times.
 
  CLICK HERE TO LEARN MORE
 
@@ -34,14 +38,16 @@ NEW YORK, NY - December 3, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP ann
 
  Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- https://www.kaplanfox.com/case/montauk-renewables-mntk-class-action/ 
+ https://www.kaplanfox.com/case/mntn-inc-class-action/
+
+View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-investors-of-montauk-renewables-inc-nasdaq-mntk-to-contact-the-firm-before-lead-plaintiff-deadline-on-january-25-2027-7091744)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-urges-mntn-inc-nyse-mntn-investors-to-contact-the-firm-before-the-deadline-on-january-19-2027-7091762)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-montauk-renewables-mntk/033e78aa8199b406e9ab6eeff09f74dc) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-mntn-over-revenue-shortfall/20c4197942cc63db3048c86c420a878e) 
 
  
 
@@ -49,4 +55,4 @@ NEW YORK, NY - December 3, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP ann
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/4/lineszMj.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/4/quizoi3Q.webp)
