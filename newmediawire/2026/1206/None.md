@@ -1,4 +1,4 @@
-# Kaplan Fox Files Securities Class Action Against The Boeing Company (NYSE: BA); Lead Plaintiff Deadline is February 2, 2027
+# Kaplan Fox Filed a Securities Class Action Against The Boeing Company (NYSE: BA) on Behalf of Investors - Deadline is February 2, 2027
 
 NEW YORK, NY - December 6, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against The Boeing Company (“Boeing” or the “Company”) (NYSE: BA) on behalf of investors that purchased or otherwise acquired Boeing common stock, and/or purchased or sold options in Boeing common stock between July 28, 2026 and October 26, 2026 (the “Class Period”).
 
@@ -40,10 +40,10 @@ View the original release on www.newmediawire.com
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-files-securities-class-action-against-the-boeing-company-nyse-ba-lead-plaintiff-deadline-is-february-2-2027-7091770)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-filed-a-securities-class-action-against-the-boeing-company-nyse-ba-on-behalf-of-investors-deadline-is-february-2-2027-7091772)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/boeing-faces-securities-class-action-over-737-production-claims/5604baf1e345a77e57b11f8c9a7a26f7) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/boeing-sued-over-737-production-claims-investors-have-until-feb-2/99def6b582ad766a233b40ad4ae575ad) 
 
  
 
@@ -51,4 +51,4 @@ View the original release on www.newmediawire.com
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/6/mossYx8L.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/6/pineYPzl.webp)
