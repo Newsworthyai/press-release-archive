@@ -1,0 +1,18 @@
+# Cloudcraft Previews Sleep Support and Recovery Drink Built for Shift Workers
+
+COVINA, CA, December 06, 2026 /24-7PressRelease/ -- Cloudcraft™ today announced plans to introduce its first powdered sleep support and recovery drink, built for the realities of shift work.† The brand is targeting a first-quarter 2027 launch.  Poor recovery can affect every facet of life, including health and performance. A nationally representative U.S. study found that more than three in five night-shift workers reported sleeping less than seven hours on workdays.¹ A separate review of 27 studies linked sleep problems to a 62% higher risk of workplace injury.² Research has also shown that repeated sleep restriction can progressively impair attention and cognitive performance, with participants largely unaware of their increasing impairment.³ When shift work affects recovery, your body suffers—which can make it difficult to be at your best for the ones you love.  "As a firefighter and a dad, I know that getting through a shift and having enough left for your family are two very different things," said Kevin Fritz, co-founder of Cloudcraft. "Interrupted sleep, physical demands, and accumulated stress all take a toll. Recovery is a multidimensional challenge, and that experience inspired our family to develop Cloudcraft."  Cloudcraft grew from firsthand experience balancing the demands of shift work and family life. Its founders have backgrounds in firefighting, paramedicine, healthcare, and biomedical engineering. Cloudcraft is designed for first responders, healthcare professionals, shift workers, and anyone desiring a holistic approach to recovery.  The powdered dietary supplement brings five primary areas of support together in one drink: sleep, healthy stress response, hydration, physical recovery, and cognitive recovery.† Formulated without added melatonin or caffeine, Cloudcraft combines amino acids, minerals, vitamins, phospholipids, and botanical ingredients. Key ingredients include glycine, taurine, myo-inositol, tart cherry, L-theanine, and magnesium.  Raspberry Hibiscus will be the initial Cloudcraft flavor offering, at 30 servings per canister. It offers a straightforward, repeatable wind-down routine that is easy to incorporate into any schedule.  "Recovery matters beyond the next shift," Fritz said. "It's also about having more to give to the people waiting for you at home. That's why we created Cloudcraft."  Cloudcraft is preparing for its initial production run and will be available for purchase in 2027. Updates and exclusive launch discounts are available for those who join the free Founder's List at https://cloudcraftdrink.com. Additional brand updates are available on Instagram at @cloudcraft.drink.  References 1. Yong et al. Occup Environ Med. 2017. doi:10.1136/oemed-2016-103638. 2. Uehli et al. Sleep Med Rev. 2014. doi:10.1016/j.smrv.2013.01.004. 3. Van Dongen et al. Sleep. 2003. doi:10.1093/sleep/26.2.117.  † These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure, or prevent any disease. 
+
+---
+
+[Original/Source Press Release](https://www.24-7pressrelease.com/press-release/541096/cloudcraft-previews-sleep-support-and-recovery-drink-built-for-shift-workers)
+                    
+
+[Newsramp.com TLDR](https://newsramp.com/curated-news/cloudcraft-to-launch-powdered-sleep-recovery-drink-for-shift-workers-in-2027/bd973e6b18d3533a19fb039090bf9824) 
+
+ 
+
+ 
+
+
+
+![Blockchain Registration](https://cdn.newsramp.app/24-7PressRelease/qrcode/2612/6/calmX2l5.webp)
