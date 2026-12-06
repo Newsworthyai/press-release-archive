@@ -1,34 +1,42 @@
-# Atlanta Attorney Darren M. Tobin Named to 2027 Georgia Super Lawyers List for Sixth Consecutive Year
+# Factory-Direct Tomato Paste Manufacturer Zasavor Expands OEM and Private-Label Supply
 
-Tobin Injury Law proudly announces its founder, Darren M. Tobin, a leading Atlanta personal injury and wrongful death attorney, is on the 2027 Georgia Super Lawyers list. This marks his sixth consecutive selection, from 2022 through 2027, following seven consecutive years on the Georgia Rising Stars list from 2015 through 2021. Jed Silver and Campbell Walker were also nominated as a Super Lawyer and Rising Star.
+Zasavor, the B2B tomato products brand powered by AHCOF, is highlighting its factory-direct supply of tomato paste, tomato sauce and ketchup for global importers, distributors, food-service operators and private-label brands. The company provides flexible OEM/ODM and private-label solutions tailored to regional markets, packaging formats and flavor profiles.
 
- Super Lawyers makes its annual selections through a process combining nominations by fellow attorneys, independent research and peer evaluations. Candidates are assessed on 12 measures of professional achievement and recognition within the legal community.
+ Customizable Products and Packaging Solutions Zasavor supplies tomato paste across a range of concentrations, including 22–24%, 24–26% and 28–30% Brix, with both cold-break and hot-break processing available.
 
- Tobin founded Tobin Injury Law in 2019 after building a career in litigation. He earned his undergraduate degree magna cum laude from the University of Georgia and graduated from its law school in 2008, the same year he was admitted to practice in Georgia.
+ Its product portfolio also includes tomato sauce and ketchup in cans, aseptic bags and drums, sachets, pouches, jars, bottles and bulk dispensers, supporting retail, food-service and industrial applications.
 
- His trial experience includes a $100 million federal jury verdict in a civil rights case in 2022 and a $22.7 million wrongful death settlement in 2023 involving a fatal tractor-trailer collision. While past results demonstrate our capability, they do not guarantee similar outcomes in future cases.
+ Buyers can customize Brix, color, viscosity, flavor, packaging and labeling to match local preferences and market requirements.
 
- Darren Tobin is going on his 3rd year being ranked as Georgia’s Top 100 lawyers.
+ Production, Sourcing and Quality Control The company's production base is located in the Chizhou Economic and Technological Development Zone, Anhui, China, covering 60 mu (approximately 4 hectares) with a planned construction area of 28,000 square meters.
 
- Outside the courtroom, Tobin advances legal education by presenting on trial advocacy, jury selection, and medical evidence. His firm emphasizes direct client communication, individualized attention and preparation for trial.
+ Raw tomatoes are sourced from Xinjiang and Inner Mongolia, regions known for high-sugar, non-GMO tomatoes. Zasavor works with certified production partners and applies food-safety and quality-control processes aligned with international standards, supporting consistent color, viscosity and year-round supply.
 
- About Tobin Injury Law
+ Global Reach and Factory-Direct Supply Zasavor exports to more than 86 countries across Africa, the Middle East, Latin America, Asia and beyond. Its factory-direct model is designed to reduce intermediary costs for B2B buyers, while its OEM/ODM team supports sampling, packaging development and repeat orders for importers, distributors and private-label customers.
 
- Tobin Injury Law is an Atlanta-based personal injury law firm representing individuals and families across Georgia in matters involving serious injuries, wrongful death, truck and car crashes, premises liability and nursing home neglect. Learn more at www.tobininjurylaw.com.
+ For wholesale pricing, samples and OEM/ODM cooperation, buyers can contact Zasavor at Email Contact or visit www.zasavorpure.com.
 
- Media contact: Tobin Injury Law | 404-587-8423 | Email Contact 
+ About Zasavor Zasavor is a B2B tomato products brand powered by AHCOF, specializing in tomato paste, tomato sauce and ketchup for global importers, distributors and private-label buyers. Backed by AHCOF NEOCHAINS FOOD TECHNOLOGY Co., Ltd., the brand offers customized Brix, packaging and private-label solutions from its production base in Anhui, China, and serves markets in more than 86 countries.
+
+ Media Contact
+
+ ZasavorEmail: Email ContactPhone: +86 13570974873Website: www.zasavorpure.comAddress: 25th Floor, Building No. 1, AHCOF Center, No. 986 Huayuan Avenue, Baohe District, Hefei, Anhui, China 
 
 ---
 
-[Original/Source Press Release](https://newsworthy.ai/news/202612053242/atlanta-attorney-darren-m-tobin-named-to-2027-georgia-super-lawyers-list-for-sixth-consecutive-year)
+[Original/Source Press Release](https://newsworthy.ai/news/202612053250/factory-direct-tomato-paste-manufacturer-zasavor-expands-oem-and-private-label-supply)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/tobin-injury-law-founder-darren-m-tobin-named-to-2027-georgia-super-lawyers-list/6d8666866f996fd4f21ab0174e051338) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/zasavor-offers-factory-direct-tomato-products-to-global-b2b-buyers/3afdb8a54247cbce974951c3c4d567f0) 
 
+
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/newsworthy/factory-direct-tomato-paste-manufacturer-zasavor-expands-oem-and-private-label-supply)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/newsworthy/factory-direct-tomato-paste-manufacturer-zasavor-expands-oem-and-private-label-supply)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/5/camcv4UG.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/5/tintC2dm.webp)
