@@ -1,22 +1,20 @@
-# Kaplan Fox is Investigating Freedom Holding Corp. (NASDAQ: FRHC) for Potential Securities Law Violations
+# Kaplan Fox Files Securities Class Action Against The Boeing Company (NYSE: BA); Lead Plaintiff Deadline is February 2, 2027
 
-NEW YORK, NY - December 5, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
+NEW YORK, NY - December 6, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against The Boeing Company (“Boeing” or the “Company”) (NYSE: BA) on behalf of investors that purchased or otherwise acquired Boeing common stock, and/or purchased or sold options in Boeing common stock between July 28, 2026 and October 26, 2026 (the “Class Period”).
 
- CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
+ CLICK HERE TO JOIN THE CASE
 
- If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ If you are an investor in Boeing and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox attorneys Frederic S. Fox at ffox@kaplanfox.com or (212) 329-8566, or Donald R. Hall at dhall@kaplanfox.com or (212) 329-8559.
 
- ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
+ ![](https://newmediawire.s3.amazonaws.com/6b13634cda846f0bfbc825f0_1_1796436426119_5z6lf6)
 
- On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
+ DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than February 2, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
 
- According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
+ The Complaint alleges that throughout the Class Period the Defendants told investors that key insights into its manufacturing process confirmed that the Company could ramp its 737 production to 47 airplanes per month from 42, and that it “remain[ed] on track to deliver 500 airplanes this year.” In fact, the Complaint alleges, the ramp from 42 to 47 aircraft per month was constrained by known production issues at Boeing’s own factories and Defendants knew, or recklessly disregarded, that Boeing could not reach stable production of 47 per month in 2026 or produce and deliver 500 737 aircraft in 2026.
 
- As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
+ The Complaint further alleges that on September 16, 2026, at the Morgan Stanley Laguna Conference, Defendant Robert Kelly Ortberg, Boeing’s President and Chief Executive Officer, admitted that Boeing was “not stable yet at 47 a month” and that “[t]he area we’re constrained right now is in our wings production.” On this news, the price of Boeing common stock fell $7.73 per share, or approximately 3.7%, to close at $201.96 per share on September 16, 2026.
 
- On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
-
- CLICK HERE TO LEARN MORE
+ The Complaint further alleges that on October 27, 2026, Boeing disclosed that the Company “now expect[s] to stabilize in 2027” and had decided to delay 737 production rate increases. On the earnings call that day, Defendant Jesus “Jay” Malave, Boeing’s Executive Vice President and Chief Financial Officer, acknowledged that Boeing would “come in shy of the 500 delivery target.” On this news, the price of Boeing common stock fell $20.13 per share, or approximately 10.7%, to close at $168.18 per share on October 27, 2026.
 
  WHY CONTACT KAPLAN FOX?
 
@@ -28,71 +26,29 @@ NEW YORK, NY - December 5, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is 
 
  This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
- If you have any questions about this investigation, please contact:
+ If you have any questions about this Notice, your rights, or your interests, please contact:
 
- CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
+ CONTACT:Frederic S. FoxKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8566ffox@kaplanfox.com
 
- Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
+ Donald R. HallKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8559dhall@kaplanfox.com
 
  Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/
+ https://www.kaplanfox.com/case/boeing-ba-class-action/
 
 View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-is-investigating-freedom-holding-corp-nasdaq-frhc-for-potential-securities-law-violations-7091769)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-files-securities-class-action-against-the-boeing-company-nyse-ba-lead-plaintiff-deadline-is-february-2-2027-7091770)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-frhc-for-securities-fraud/7ecffd5797f6bd26aa10c3dc7d4e5afc) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/boeing-faces-securities-class-action-over-737-production-claims/5604baf1e345a77e57b11f8c9a7a26f7) 
 
-
-Pickup - [https://advos.io/en](https://advos.io/en/sec-fraud-charges-against-freedom-holding-and-ceo-timur-turlov-spark-securities-investigation)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/sec-fraud-charges-against-freedom-holding-and-ceo-timur-turlov-trigger-investor-investigation)
-
-Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/kaplan-fox-investigation-of-freedom-holding-corp-follows-sec-fraud-charges-and-25-stock-drop)
-
-Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges-2)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-untersucht-freedom-holding-corp-nach-sec-betrugsvorwurfen-2)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-investiga-a-freedom-holding-corp-tras-cargos-de-fraude-de-la-sec)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-enquete-sur-freedom-holding-corp-apres-des-accusations-de-fraude-de-la-sec-2)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-investiga-a-freedom-holding-corp-apos-acusacoes-de-fraude-da-sec)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/sec-fraud-charges-against-freedom-holding-corp-trigger-kaplan-fox-investigation)
-
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/sec-fraud-charges-against-freedom-holding-corp-trigger-securities-investigation)
-
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/sec-fraud-charges-against-freedom-holding-corp-trigger-kaplan-fox-securities-investigation)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges-2)
-
-Pickup - [https://news.jerseycitytribune.com/curated](https://news.jerseycitytribune.com/curated/kaplan-fox-investigation-of-freedom-holding-corp-follows-sec-fraud-charges)
-
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/kaplan-fox-investigates-freedom-holding-corp-after-sec-charges-ceo-timur-turlov-with-fraud)
-
-Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges-2)
-
-Pickup - [https://news.newwarkherald.com/curated](https://news.newwarkherald.com/curated/sec-fraud-charges-against-freedom-holding-corp-trigger-securities-investigation-and-25-stock-plunge)
-
-Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/sec-fraud-charges-against-freedom-holding-and-ceo-timur-turlov-trigger-investor-investigation)
-
-Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges)
-
-Pickup - [https://news.tsigcommandsphere.com](https://news.tsigcommandsphere.com/news/sec-fraud-charges-against-freedom-holding-corp-trigger-securities-investigation)
-
-Pickup - [https://news.yonkersdailynews.com/curated](https://news.yonkersdailynews.com/curated/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges-and-25-stock-plunge)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/6/ovalFE9r.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/6/mossYx8L.webp)
