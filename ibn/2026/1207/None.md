@@ -1,35 +1,31 @@
-# InvestorNewsBreaks – Greenland Mines Ltd (NASDAQ: GRML; FSE: HK6) Highlights AnorTech Refractory Cement Development Milestone
+# Anthropic Claims it Cracked Encryption Thought to Be Quantum-Proof
 
-Greenland Mines (NASDAQ: GRML; FSE: HK6) announced that AnorTech Inc. (TSXV: ANOR) (OTCQB: ANORF), in which Greenland Mines holds a 19.9% equity interest, achieved a technological milestone in developing what AnorTech describes as CO₂-free refractory cement using anorthosite from its Gronne Bjerg project in Greenland. Laboratory testing conducted by the Danish Technological Institute (“DTI”) demonstrated that the material retained its structural integrity following five hours of exposure to temperatures of 1,100°C. AnorTech is now pursuing product certification in a global refractory cement market projected by Future Market Insights to reach US$37.7 billion by 2034.
+Artificial intelligence company Anthropic claims that it has developed a technique to break encryption designed to be nearly impossible for future quantum computers to crack. Encryption is the technology that scrambles bank details, private messages, and government secrets so that only the intended recipient can read them.
 
- Greenland Mines also highlighted the potential applications of AnorTech’s anorthosite in lunar construction, including its successful use in robotic 3D printing of a landing pad design under a European Space Agency program. AnorTech is advancing multiple technologies toward potential commercialization, including alumina production, carbon capture catalysts, advanced cement formulations and thermal energy storage applications.
+ Whether the two announcements appearing on the same day was a coincidence, neither company said. You can be sure that other major tech companies, such as D-Wave Quantum Inc. (NASDAQ: QBTS), will be watching this developing story involving…
 
- To view the full press release, visit: https://ibn.fm/ztngF
+ Read More>>
 
- About Greenland Mines Ltd
+ About TinyGems
 
- Greenland Mines Ltd is a Nasdaq-listed resource development and mining company focused on the development of the Skaergaard Project in southeast Greenland and the Sarfartoq neodymium-praseodymium rare earths project in southwest Greenland. The Company’s strategy is centered on building a multi-asset platform with exposure to rare earth magnet materials, precious metals and select midstream processing opportunities, while advancing its assets and broader North Atlantic Critical Metals Corridor vision linking Greenland resources with allied downstream jurisdictions and industrial infrastructure.
+ TinyGems is a specialized communications platform with a focus on innovative small-cap and mid-cap companies with bright futures and huge potential. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, TinyGems is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, TinyGems brings its clients unparalleled recognition and brand awareness. TinyGems is where breaking news, insightful content and actionable information converge.
 
- NOTE TO INVESTORS: The latest news and updates relating to GRML are available in the company’s newsroom at https:/ibn.fm/GRML
+ To receive SMS alerts from TinyGems, text “Gems” to 888-902-4192 (U.S. Mobile Phones Only)
 
- About InvestorWire
+ For more information, please visit https://www.TinyGems.com
 
- InvestorWire (“IW”) is a specialized communications platform with a focus on advanced wire-grade press release syndication for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, IW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, IW brings its clients unparalleled recognition and brand awareness. IW is where breaking news, insightful content and actionable information converge.
+ Please see full terms of use and disclaimers on the TinyGems website applicable to all content provided by TinyGems, wherever published or re-published: https://www.TinyGems.com/Disclaimer
 
- For more information, please visit https://www.InvestorWire.com
+ TinyGemsAustin, Texaswww.TinyGems.com512.354.7000 OfficeEditor@TinyGems.com
 
- Please see full terms of use and disclaimers on the InvestorWire website applicable to all content provided by IW, wherever published or re-published: https://www.InvestorWire.com/Disclaimer
-
- InvestorWireAustin, Texaswww.InvestorWire.com512.354.7000 OfficeEditor@InvestorWire.com
-
- InvestorWire is powered by IBN 
+ TinyGems is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/iw/investornewsbreaks-greenland-mines-ltd-nasdaq-grml-fse-hk6-highlights-anortech-refractory-cement-development-milestone/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/tg/anthropic-claims-it-cracked-encryption-thought-to-be-quantum-proof/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/greenland-mines-anortech-hits-co2-free-cement-milestone/e9f717e0092a6a8a4eef975c073cbf7b) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/anthropic-claims-it-cracked-quantum-proof-encryption/ee61348bcdb70aeeab1c43f8ad0e3d4b) 
 
  
 
@@ -37,4 +33,4 @@ Greenland Mines (NASDAQ: GRML; FSE: HK6) announced that AnorTech Inc. (TSXV: ANO
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/7/calmdHsV.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/7/quip8fRe.webp)
