@@ -1,24 +1,34 @@
-# Why New Construction Keeps Selling in a Stalled Market
+# Why Your HOA’s Records Should Belong to the Home, Not the Board
 
-For most of the past two years, much of the housing market has felt stuck. Homeowners who locked in low mortgage rates have little reason to sell, resale listings have thinned, and existing-home sales have slowed to some of their weakest levels in years. Yet one corner of the market has kept moving: newly built homes.
+Imagine buying a home and, a few months later, receiving a violation notice about its paint color. You didn’t choose the color. The previous owner did. Whether that paint was approved, rejected, or never submitted for review is a question the association should be able to answer in minutes. In many communities, the answer depends on who still remembers.
 
- The reason comes down to a reversal that surprises many buyers. For a long stretch, a brand-new home carried a clear price premium over a comparable resale. That gap has narrowed, and in some cases flipped, as builders work harder than resale sellers to close a deal in a slow market.
+ That scenario points to one of the quieter challenges in a self-managed homeowners association: what happens to a community’s records when the volunteers who kept them move on. January is when it matters most, as annual meetings wrap up and new board members take their seats.
 
- Part of the draw is what a new home includes before anything is negotiated. Current building standards mean better-insulated windows, more efficient water heaters, and systems that can hold down utility costs at a time when energy is not cheap. A first-year warranty covers the kind of early surprise that can blindside a resale buyer.
+ Board members who have served for a few years carry a great deal in their heads. They know which vendors are reliable, what the community pays for landscaping, why a fence request was denied two years ago, and where the insurance policy is filed. Very little of it tends to be written down in one place.
 
- Bill Gaul, CEO of Builders Update and chair of the RESO Data Dictionary New Construction Subcommittee, has spent 18 years working in new-construction data and sees the shift up close. “For the first time in a long while, new construction can be less expensive than resale,” he says. He points to the quiet cost of an older home: “You don’t want to spend every penny buying the house and then have the water heater blow a week later.”
+ Because board service is unpaid, most communities don’t require departing members to train their replacements. Asking more of volunteers is a careful balance, since too many requirements can mean fewer people willing to serve. That makes the handover itself the moment that counts.
 
- The Affordability Flip The flip is driven less by sticker prices than by what builders are willing to do to help a buyer afford the monthly payment. Faced with a cooler market, many builders are offering incentives a private seller usually cannot match, from allowances toward upgrades to help with financing. A resale seller, by contrast, is often holding out for a number rather than competing for the sale.
+ Knowledge on the Way Out Clayton Thompson, Co-founder and CEO of HOA Start, a software platform for self-managed homeowners associations, describes the issue as knowledge transfer. Volunteers build up institutional knowledge over years of service, and unless it lives somewhere other than their memory, it leaves when they do.
 
- That dynamic does not mean new homes are flying off the shelf. Gaul is candid that buyers everywhere have felt the squeeze. The point, he says, is narrower: new construction can offer incentives that a resale rarely does, and in a hesitant market those incentives are enough to keep deals moving.
+ His framing is simple. “The board is the temporary steward of the community’s information, not the owner of it,” Thompson said.
 
- Value Beyond the Price There is also the matter of what a buyer takes on. A resale can come with deferred maintenance that surfaces after closing, from a roof nearing the end of its life to aging mechanicals, each one a negotiation or a bill. A new home shifts that risk, since builders would rather build it right once than send crews back for repairs.
+ History That Stays With the Home Thompson uses the painted house example from earlier to show why records should follow the property rather than the person. Say a home in the community is painted bright orange, and the board asks the owner about it. The owner bought the house a few months ago and has no idea how the color got approved, or whether it ever was.
 
- For buyers weighing the two, Gaul suggests doing the full math rather than comparing sticker prices alone. A lower resale price can give back its savings in near-term repairs and higher energy costs, while a new home folds much of that into the purchase. “It’s your house, built the way you want it, not someone else’s house that you’re fitting into,” he says.
+ With a good system of record, the board doesn’t have to rely on memory. It can look up the property’s history and see who asked for the color change, whether a previous architectural committee approved it, and when the work was done. That gives everyone a clear answer, and it means the new owner isn’t held responsible for a decision made before they arrived.
 
- Where Buyers Go Next None of this makes new construction the right answer for everyone, and an established neighborhood with mature trees has its own appeal. But in a market where many buyers are waiting for conditions to improve, the combination of competitive pricing, lower running costs, and fewer unknowns has kept new homes in motion while much of the rest of the market waits. For buyers who assumed new construction was out of reach, it may be worth a second look.
+ The Handover File Thompson’s guidance for an outgoing treasurer or president starts with the money. The new board should receive financial statements, reconciled bank accounts, the approved budget, any reserve studies, and the logins needed to access the association’s bank accounts.
 
- About the Expert: Bill Gaul is CEO of Builders Update and chair of the RESO Data Dictionary New Construction Subcommittee, specializing in new construction data and MLS interoperability. Builders Update is a national provider of new construction inventory data for builders, MLSs, brokers, and real estate agents. Learn more at www.buildersupdate.com.
+ The governing documents come next, including the covenants, bylaws, and CC&Rs, along with meeting minutes so the incoming board can see how past decisions were made. Vendor contracts, insurance policies, and legal documents complete the core records.
+
+ Finally, the handover should cover anything still in motion. That means outstanding maintenance projects and pending architectural requests, so nothing a homeowner is waiting on gets lost between one board and the next.
+
+ A centralized system of record, such as dedicated HOA management software, makes those records far easier to keep current year round, rather than assembling them in a rush every December.
+
+ The First 30 Days For new board members, Thompson’s advice starts with reading. The covenants and bylaws describe the vision the developer had for the community and what is and isn’t allowed, which gives a new member the footing to answer homeowner requests with confidence. The financial statements come next, so the new member understands how much money the board is responsible for.
+
+ Communities that treat their records as something the board holds in trust, rather than something it owns, give every incoming board a complete picture from its first day, no matter who served before.
+
+ About the Expert: Clayton Thompson is Co-founder and CEO of HOA Start, a software and services platform for self-managed homeowners associations. Learn more at hoastart.com.
 
  This article is based on information provided by the expert source cited above. It is intended for general informational purposes only and does not constitute legal, financial, or real estate advice. Readers should conduct their own research and consult qualified professionals before making any real estate or financial decisions.
 
@@ -26,10 +36,10 @@ For most of the past two years, much of the housing market has felt stuck. Homeo
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/why-new-construction-keeps-selling-in-a-stalled-market/)
+[Original/Source Press Release](https://keycrew.co/journal/why-your-hoas-records-should-belong-to-the-home-not-the-board/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/new-homes-now-cost-less-than-resale-in-shifting-market/326bc1b2fd0a92aebbcfe17bfda695eb) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/hoa-boards-lose-knowledge-when-volunteers-leave/1d274e847fe1ef31571ac215c80d1675) 
 
  
 
@@ -37,4 +47,4 @@ For most of the past two years, much of the housing market has felt stuck. Homeo
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/7/fernXqJ_.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/7/pinehw_d.webp)
