@@ -1,68 +1,42 @@
-# Avanti Green Eco Cleaning Wins Two Gold and One Silver Best of Las Vegas Awards
+# Pure Flix Familia Expands Children’s Programming with Bilingual Animated Series MariVi the Master Navigator, Featuring the Voice of Carlos Ponce
 
-![](https://www.noticiasnewswire.com/wp-content/uploads/2026/12/Logo-1.jpg)
+NEW YORK, NY — December 7, 2026 — (NOTICIAS NEWSWIRE) — Pure Flix Familia, Great American Media’s Latino-focused streaming destination, is expanding its children’s programming with the launch of the animated series MariVi the Master Navigator. The series, featuring the voice of internationally recognized actor and singer Carlos Ponce, is now streaming on Pure Flix Familia.
 
- LAS VEGAS, NV — December 7, 2026 — (NOTICIAS NEWSWIRE) — Avanti Green Eco Cleaning, a locally founded residential and commercial cleaning company, has won three honors in the Las Vegas Review-Journal’s 2026 Best of Las Vegas awards, chosen by community vote. The awards come as the company marks 15 years serving Southern Nevada.
+ The addition is part of Pure Flix Familia’s broader strategy to become a destination for wholesome children’s entertainment that celebrates Hispanic culture, language and family values. The goal is to offer entertainment that brings families together and reinforces positive values, programming parents can feel good about sharing with their children. It also helps families stay connected to their Hispanic heritage and keep Spanish alive at home.
 
- Avanti Green received:
+ Created by Maria Twena, MariVi the Master Navigator is based on her children’s book series. The animated series follows the adventures of a young Hispanic girl growing up between two languages and two cultures.
 
- – Gold, Commercial Cleaning – Gold, Flooring & Carpet – Silver, Home Cleaning Services
+ The series highlights experiences that are relatable to many Latino families living in the United States, including navigating a new culture, bilingual households, children serving as translators for their parents and maintaining a connection to their cultural roots.
 
- “When I founded Avanti Green in 2011, I wanted to provide exceptional cleaning while making more responsible choices for people and the environment,” said Claudia Meneses, founder and CEO of Avanti Green Eco Cleaning. “Fifteen years later, these awards reflect the dedication of our employees and the trust of our customers. Because they were decided by public vote, this recognition belongs to our whole team and to the community that has supported us.”
+ “As the daughter of Cuban immigrants, I created MariVi the Master Navigator to give children and families an opportunity to see themselves, their traditions and their journeys reflected on screen,” said Maria Twena, CEO of MariVi & Company, LLC. “Pure Flix Familia is the perfect partner for MariVi, given our shared commitment to wholesome, uplifting entertainment that celebrates family, instills positive values and brings generations together. We’re thrilled to introduce MariVi and her family to even more households, celebrating what makes us unique while reminding us of how much we have in common.”
 
- A Milestone Year
+ Through humor, relatable family situations and meaningful storytelling, the series celebrates cultural identity, family relationships, resilience and belonging, and offers Hispanic children an opportunity to see themselves, their families and their experiences represented on screen.
 
- In 2026, Avanti Green earned Green Seal certification, an independent standard for environmentally responsible cleaning. The company now has about 60 employees.
+ Internationally recognized actor, singer and Pure Flix Familia brand ambassador, Carlos Ponce, voices MariVi’s father, Papá. The series marks the first Pure Flix Familia programming to feature Ponce himself.
 
- Avanti Green is also developing its own AI-powered platform for scheduling, route optimization and workforce management, drawing on 15 years of firsthand industry experience. The initiative gained momentum after the company won first place in the 2025 Nevada Small Business Development Center AI Pitch Competition, sponsored by Amazon Web Services (AWS) and PREDICTif Solutions, earning $35,000 in engineering services to support its development.
+ “I was drawn to MariVi the Master Navigator because it tells a story that millions of families live every day but rarely see authentically reflected in children’s entertainment. MariVi celebrates the beauty of belonging to two cultures, the importance of family and the traditions that connect generations. Giving voice to Papá reminds children that their heritage is not something they have to choose between, but something they can proudly embrace,” said Ponce.
 
- In August, Avanti Green opened a new office in Las Vegas. Congresswoman Dina Titus attended the ribbon cutting, along with representatives from the offices of Congresswoman Susie Lee, Sen. Jacky Rosen and Gov. Joe Lombardo, and Lita Stein of the Vegas Chamber.
+ MariVi joins Pure Flix Familia’s existing children’s programming, which includes Animales Increíbles and Philo y Sophie, with more titles to come in January as the service continues to grow its children’s content library.
 
- Gov. Lombardo also recognized Meneses as a Hispanic Trailblazer for her business leadership and contributions to Southern Nevada.
+ MariVi the Master Navigator is available now on Pure Flix Familia. For more information, visit www.pureflixfamilia.com.
 
- About Avanti Green Eco Cleaning Founded in 2011, Avanti Green Eco Cleaning is a women-owned, Green Seal-certified cleaning company serving Las Vegas and Henderson. It offers residential cleaning, commercial janitorial and day porter services, and specialty services including carpet cleaning, window cleaning, pressure washing, and floor stripping, waxing and care. Learn more at www.avantigreen.com.
+ About Great American Media Great American Media is the leader in faith and family entertainment, and one of the fastest-growing entertainment networks on television. Great American Media is home to a portfolio of entertainment brands that celebrate faith, family, and country, including Great American Family, the flagship linear network featuring original Christmas movies, rom-coms, and beloved series; Great American Pure Flix, the leading faith and family streaming service; Great American Faith & Living, the unscripted companion network; and GFam+, an app that lets viewers watch anytime, anywhere. Great American Media, established in June 2021 by Bill Abbott and a group of US-based family offices, is available via cable, streaming on Pure Flix and YouTube TV, and on the GFam+ app.
 
- CONTACT: Mónica Taher 702.886.9898 monica@avantigreen.com 
+ About Pure Flix Familia Pure Flix Familia is Great American Media’s Latino-focused streaming destination for culturally relevant entertainment centered on family and faith. Created around a Total Latino Market strategy, the platform is designed to serve Spanish-dominant, bilingual and English-dominant audiences through movies, series, original microdramas and curated programming that families can confidently enjoy together.
+
+ CONTACT: Taylor Bryant or Debbie Davis 512-537-1414 media@crosswindpr.com 
 
 ---
 
-[Original/Source Press Release](https://www.noticiasnewswire.com/avanti-green-eco-cleaning-wins/)
+[Original/Source Press Release](https://www.noticiasnewswire.com/pure-flix-familia-expands-programming/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/avanti-green-wins-three-best-of-las-vegas-awards/b1872f4f82458c8b9b214d7023576c8e) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/pure-flix-familia-launches-marivi-with-carlos-ponce/9412f6b41cedce6ba16194cf19a46ae5) 
 
-
-Pickup - [https://advos.io/en](https://advos.io/en/avanti-green-eco-cleaning-wins-two-gold-and-one-silver-in-las-vegas-best-of-las-vegas-awards)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/avanti-green-eco-cleaning-sweeps-best-of-las-vegas-awards-as-it-marks-15-years)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/avanti-green-eco-cleaning-wins-three-best-of-las-vegas-awards-marking-15-years-of-growth-and-innovation)
-
-Pickup - [https://burstable.news](https://burstable.news/news/avanti-green-eco-cleaning-wins-two-gold-one-silver-in-best-of-las-vegas-awards)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/avanti-green-eco-cleaning-gewinnt-zwei-gold-und-einmal-silber-bei-den-best-of-las-vegas-awards)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/avanti-green-eco-cleaning-gana-dos-oros-y-una-plata-en-los-premios-best-of-las-vegas)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/avanti-green-eco-cleaning-remporte-deux-medailles-dor-et-une-dargent-aux-best-of-las-vegas-awards)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/avanti-green-eco-cleaning-conquista-dois-ouros-e-uma-prata-no-premio-best-of-las-vegas)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/avanti-greens-best-of-las-vegas-wins-highlight-15-year-milestone-and-ai-ambitions)
-
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/avanti-green-eco-cleaning-wins-three-best-of-las-vegas-awards-marking-15-years-of-sustainable-growth)
-
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/avanti-green-eco-cleaning-wins-three-best-of-las-vegas-awards-marking-15-years-of-community-trust)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/avanti-green-eco-cleaning-wins-two-gold-one-silver-in-best-of-las-vegas-awards)
-
-Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/avanti-greens-best-of-las-vegas-wins-signal-consumer-demand-for-eco-friendly-cleaning)
-
-Pickup - [https://news.tsigcommandsphere.com](https://news.tsigcommandsphere.com/news/avanti-green-eco-cleaning-wins-three-best-of-las-vegas-awards-marking-15-years-of-community-trust)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/noticias-newswire/qrcode/2612/7/jadehPZR.webp)
+![Blockchain Registration](https://cdn.newsramp.app/noticias-newswire/qrcode/2612/7/minteFPI.webp)

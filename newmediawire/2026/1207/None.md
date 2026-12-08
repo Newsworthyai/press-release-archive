@@ -1,37 +1,51 @@
-# SS Innovations International (SSII) Founder Traces Surgical Robotics Strategy on From Startup to Stock Exchange Podcast
+# Kaplan Fox Encourages Triller Group Inc. (NASDAQ: ILLR, ILLRW) Investors to Contact the Firm Before the Deadline on December 14, 2026
 
-Company founder and CEO Dr. Sudhir Srivastava says his experience as a cardiac surgeon shaped SS Innovations’ focus on expanding access to robotic-assisted surgery.
+NEW YORK, NY - December 7, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Triller Group Inc. (“Triller” or the “Company”) (NASDAQ: ILLR, ILLRW) on behalf of investors that purchased or otherwise acquired Triller securities between October 16, 2024 and December 29, 2025 (the “Class Period”).
 
- * The company developed its SSi Mantra platform to serve multiple surgical specialties, including cardiac procedures, rather than concentrating on a single discipline.
-* Srivastava says the Mantra 3 system reached commercial availability after five months of development, reflecting the company’s effort to build its technology with a comparatively lean cost structure.
-* Product features include an open-face surgeon console, a 32-inch 4K 3D display and control of five robotic arms from the surgeon’s console.
-* SS Innovations reports approximately 250 installed systems, with about 230 in India and 20 in overseas markets, according to Srivastava’s podcast remarks.
-* The company is pursuing U.S. FDA clearance and European CE certification as it seeks to expand beyond its established Indian market.
+ CLICK HERE TO JOIN THE CASE
 
- LOS ANGELES, CA - December 7, 2026 (NEWMEDIAWIRE) - SS Innovations International (NASDAQ: SSII), a developer of innovative surgical robotic technologies, is seeking to expand the reach of surgical robotics beyond major hospitals, Chairman and CEO Dr. Sudhir Srivastava outlined in a recent episode of From Startup to Stock Exchange, hosted by Seth Farbman (https://ibn.fm/gsWRM). The discussion traced the company’s development from a surgeon-led technology venture into a publicly traded medical robotics business, with affordability, clinical capability and international expansion at the center of its approach.
+ If you are an investor in Triller and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- ![](http://newmediawire.s3.amazonaws.com/6b16fe75da846f0bfdc826cb_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b10ad8cda846f0bfbc825ee_1)
 
- During the podcast, Srivastava described the company as both a surgical robotics developer and a broader digital platform business. Its principal offering, the SSi Mantra system, is designed for soft-tissue surgery across multiple specialties, including…
+ DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than December 14, 2026 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
 
- Read More
+ According to the complaint, on October 15, 2024, Triller, formerly known as AGBA Group Holding Limited, completed a merger, including the purported acquisition of Bare Knuckle Fighting Championship (“BKFC”).
 
- Please see full terms of use and disclaimers on the InvestorBrandNetwork website applicable to all content provided by IBN, wherever published or re-published: https://IBN.ai/Disclaimer
+ The complaint alleges that throughout the Class Period, Defendants made false and/or misleading statements and/or failed to disclose that (i) Triller’s control over and consolidation of BKFC was tenuous, overstated, and/or non-existent; (ii) Triller could not timely file one or more of its periodic financial reports with the SEC as required by the NASDAQ’s listing requirements, in part, because of accounting issues related to the foregoing; (iii) as a result of all the foregoing, Triller was at an increased risk of being delisted from the NASDAQ; and (iv) accordingly, Triller’s disclosure controls and procedures were deficient, the full scope and severity of issues with its financial controls were understated, and the overall benefits of the Merger were overstated.
 
- The latest news and updates relating to SSII are available in the company’s newsroom at https://ibn.fm/SSII
+ The truth allegedly began to emerge on March 31, 2025 when Triller filed a Form NT 10-K, disclosing its inability to timely file its annual report on Form 10-K for the quarter and year ended December 31, 2024. On this news, the price of Triller stock fell $1.40 per share, or 17.95%, to close at $6.40 per share on April 1, 2025.
 
- Forward Looking Statements
+ Then, on December 30, 2025, according to the complaint, Triller issued a press release confirming the suspension of trading on the Nasdaq Stock Market and delisting of the Company’s securities stemming from the Company not having been able to file two periodic reports by a December 24, 2025 deadline. Further, the Company’s press release attributed the filing delay “to one remaining technical matter involving the consolidation of accounts for a U.S.-based operation within Triller Group [i.e., BKFC].”
 
- Certain statements in this article are forward-looking, as defined in the Private Securities Litigation Reform Act of 1995. These statements involve risks, uncertainties, and other factors that may cause actual results to differ materially from the information expressed or implied by these forward-looking statements and may not be indicative of future results. These forward-looking statements are subject to a number of risks and uncertainties, including, among others, various factors beyond management's control, including the risks set forth under the heading "Risk Factors" discussed under the caption "Item 1A. Risk Factors" in Part I of the Company's most recent Annual Report on Form 10-K or any updates discussed under the caption "Item 1A. Risk Factors" in Part II of the Company's Quarterly Reports on Form 10-Q and in the Company's other filings with the SEC. Undue reliance should not be placed on the forward-looking statements in this article in making an investment decision, which are based on information available to us on the date hereof. All parties undertake no duty to update this information unless required by law.
+ CLICK HERE TO LEARN MORE
 
-View the original release on www.newmediawire.com 
+ WHY CONTACT KAPLAN FOX?
+
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
+
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
+
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
+
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
+
+ If you have any questions about this Notice, your rights, or your interests, please contact:
+
+ CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
+
+ Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
+
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
+
+ https://www.kaplanfox.com/case/triller-group-illr-class-action/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/ss-innovations-international-ssii-founder-traces-surgical-robotics-strategy-on-from-startup-to-stock-exchange-podcast-7091783)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-triller-group-inc-nasdaq-illr-illrw-investors-to-contact-the-firm-before-the-deadline-on-december-14-2026-7091803)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/ss-innovations-ceo-dr-sudhir-srivastava-outlines-affordable-surgical-robotics-strategy/7472e59d3665ec5acc0e3faaf17fb8f3) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/triller-group-faces-class-action-over-bkfc-merger-disclosures/5f89a0ce987fe39b55809c00c547687c) 
 
  
 
@@ -39,4 +53,4 @@ View the original release on www.newmediawire.com
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/7/maskO0Xo.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/7/mailG_JR.webp)
