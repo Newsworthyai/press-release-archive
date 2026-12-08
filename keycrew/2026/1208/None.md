@@ -1,70 +1,64 @@
-# Between Tulum and Playa del Carmen, Three Soliman Bay Beachfront Homes Go to Auction
+# Landings and Rensselaer Polytechnic Institute Partner to Develop Pioneering Vertiport
 
-A reef keeps the water calm and a guarded gate keeps the shoreline quiet. In January, three furnished homes on the bay, sleeping from 12 to 24 guests, sell at no-reserve auction.
+Partnership brings RPI’s research and engineering strength to advanced air mobility, creating a test bed for one of the fastest-moving fields in transportation
 
- By late morning at Soliman Bay, the paddleboards are already back on the sand. The water stays shallow and clear out to the reef, so a swim, a snorkel, or a paddle along the shore takes no planning and no boat. That kind of easy access to calm Caribbean water is uncommon on a coast lined with resort towers, and in January three beachfront homes on this bay go to auction together.
+ TROY, N.Y., December 8, 2026 – Landings, a North American vertiport infrastructure company, and Rensselaer Polytechnic Institute (RPI) today announced a partnership to develop a vertiport at the Rensselaer Technology Park. Vertiports serve as takeoff and landing hubs for electric aircraft and drones. The facility is expected to make RPI among the first universities in the nation with a functioning vertiport, expanding opportunities for research, workforce development, and community connectivity across New York’s Capital Region.
 
- “You can snorkel, paddleboard, kayak, spend all day on the water, go back and eat lunch,” says Matt Rollins, Chief Marketing Officer and Partner at DeCaro Auctions. DeCaro Auctions is offering Hacienda Caracol, Sueño del Mar, and Casa Corazon as the Soliman Bay Collection, with bidding open from January 13 to January 20, 2027. The auctions carry no reserve, so each home sells to the highest bidder, and buyers can bid on a single home or on all three.
+ As nations around the world race to develop electric aircraft and drones, the partnership positions RPI to help keep the United States at the forefront of advanced air mobility. While states including Florida and Ohio have established dedicated test beds for the industry, New York does not yet have one. The RPI site is designed to help fill that gap, serving as both a working vertiport and a research facility.
 
- The three properties share one stretch of shore but offer different ways to live on it: a 24-guest estate, a 12-guest villa, and a compound of three separate bungalows. Each comes furnished, and each has previously operated as a vacation rental, according to DeCaro Auctions.
+ The vertiport will function as a highly instrumented facility, providing real-world applications for integration into RPI coursework and future research. Advanced air mobility draws on nearly every field in which RPI excels, from aerospace engineering, materials science, operations research and logistics to the high-performance and quantum computing needed to manage complex airspace and flight operations.
 
- The Bay Behind the Gate Soliman Bay’s appeal starts with the reef. The bay sits on the Riviera Maya, the Caribbean coast of Mexico’s Quintana Roo state, just north of Tulum, and a reef offshore breaks the open sea before it reaches the beach. The result is shallow, gentle water where, as Rollins puts it, “you’re not worrying about giant crushing waves.”
+ “RPI has always stood at the forefront of the technologies that shape how society moves,” said Lisa Wright, founder and CEO of Landings. “From the Erie Canal to the Brooklyn Bridge to the race to the Moon, this university has helped shape how America connects, and that rich engineering legacy continues today.
 
- Conditions change considerably from one bay to the next along this coast, Rollins notes, and in his view a protected shoreline like this one is rare. “You go out in the water five feet and you’re swimming with beautiful fish,” he says. Reef fish and the occasional ray share the shallows with swimmers a few feet from the sand.
+ Together, we are building the foundation for what comes next in transportation, and we are proud to do it right here in the Capital Region.”
 
- Access to the bay is controlled as well. A single main road serves this part of the coast, and the entrance to Soliman Bay passes through a gate where guards manage entry around the clock. Standalone villas make up most of the low-density community, and Rollins says the emphasis has long been on preserving the bay rather than building it up. “This isn’t a resort with hundreds, even thousands of people all trying to go down to the same beach,” he says.
+ “The Institute is uniquely positioned to solve problems that will positively change the world,” said RPI President Martin A. Schmidt ’81, Ph.D. “This partnership creates an opportunity for our campus community and partners to engage with an emerging area of transportation technology while helping build the expertise and workforce needed to support its future development.”
 
- Three Homes, One Shoreline Casa Corazon, which Rollins calls “a waterfront compound,” sits on the largest lot of the three and divides its space among three self-contained bungalows. Together they hold six bedrooms and six full bathrooms and sleep up to 14, with open-plan rooms, rustic finishes, and private terraces. A shared pool, hammocks shaded by mature palms, and outdoor dining and barbecue areas tie the bungalows together, and the compound has been booked both as a whole and one bungalow at a time. Kayaks and snorkeling equipment wait at the edge of its white-sand beach.
+ In addition to its research mission, and as aircraft receive FAA approval, the vertiport is designed to serve the surrounding community. Early activity is expected to focus on testing, research, demonstrations, and training, with future potential for medical transport, emergency response and time-sensitive freight. Landings and RPI will work with local healthcare providers, businesses and organizations to identify practical uses, including the building blocks of a regional healthcare transport network, and aim to bring demonstration days to the site so residents can see the technology firsthand.
 
- Sueño del Mar, described by Rollins as “a beachfront villa,” is a single Mediterranean-style house built in 2007. Its six bedrooms, six full bathrooms, and powder room sleep up to 12, and classic arches and columns frame its light-filled interiors. A private pool and a panoramic rooftop lounge look over the bay, and the beach in front leads into shallow water with coral reef snorkeling from shore. Kayaks and paddleboards come with the property.
+ The presence of a vertiport in the Rensselaer Technology Park also has the potential to prepare students and the regional workforce for jobs that are only beginning to take shape. Building, operating, and maintaining electric aviation infrastructure demands new skills, and Landings intends to work with RPI and other institutions in the Capital District to explore opportunities for academic, research, and workforce development partnerships.
 
- Hacienda Caracol, “a grand estate” in Rollins’s words, is the largest home in the collection. Built in 2006, the Mediterranean-style residence has 10 bedrooms, 10 full bathrooms, and a powder room, with arched openings, columns, and open-air rooms throughout, and two private casitas offer separate guest quarters. The estate sleeps up to 24. Its private pool, sun terraces, and panoramic rooftop face the water across more than 80 feet of beach frontage, close enough to the reef for snorkeling straight from shore.
+ The Rensselaer Technology Park site is planned as one node in a growing Hudson Valley network of vertiports. The two organizations have entered into an agreement for a site within RPI’s 126-acre technology park; design and feasibility work is underway. While a final timeline has not yet been established, development is expected to occur in phases, with Landings and RPI working closely with local officials, community members and regional stakeholders as the project moves through the approval process.
 
- Tulum and Playa del Carmen Nearby The bay’s quiet sits close to two of the Riviera Maya’s best-known towns. Tulum is about 15 minutes south and Playa del Carmen about 40 minutes north, both with restaurants, shopping, and nightlife, and the Xel-Há park and the region’s cenotes, the freshwater sinkholes found across the Yucatán Peninsula, lie nearby. Cancún International Airport is roughly 90 minutes away, and Tulum International Airport, open since December 2023, is about an hour’s drive.
+ About LandingsLandings builds landing and charging vertiport infrastructure for electric aviation across rural North America. With a planned network of 2,000+ locations, Landings is laying the groundwork for Advanced Air Mobility to reach critical mass at scale, connecting rural and regional communities, supporting economic development, and expanding access to essential services. Learn more at landings.co.
 
- That mix of seclusion and access shapes how the bay gets used. Some owners live there year-round, while others come for a few days, a few weeks, or a season, and many of the larger homes rent by the week to groups. A full day on the water can still end with dinner in town.
+ About Rensselaer Polytechnic InstituteFounded in 1824, Rensselaer Polytechnic Institute is the oldest technological research university in the United States. Located in Troy, New York, RPI is home to world-class programs in engineering, science, architecture, and management. The university’s 126-acre technology park supports a vibrant ecosystem of industry partnerships, applied research and emerging technology development. Learn more at rpi.edu.
 
- Whichever home a buyer chooses, the draw is the bay itself. Rollins says it has become a repeat destination for international travelers, and he sums up why in one line: “It feels like you have Mexico all to yourself.”
+ Media Contacts:Jessica VenturaRensselaer Polytechnic Instituteventuj2@rpi.edu
 
- About the Expert: Matthew Rollins is Chief Marketing Officer and a Partner at DeCaro Auctions, a luxury real estate auction house founded more than four decades ago that works alongside local agents to sell high-end homes in the United States and internationally.
-
- This article is based on information provided by the expert source cited above. It is intended for general informational purposes only and does not constitute legal, financial, or real estate advice. Readers should conduct their own research and consult qualified professionals before making any real estate or financial decisions.
-
- Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew.
+ Heather HookKeyCrew Mediaheather@keycrew.co
 
  Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew. 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/between-tulum-and-playa-del-carmen-three-soliman-bay-beachfront-homes-go-to-auction/)
+[Original/Source Press Release](https://keycrew.co/journal/landings-and-rensselaer-polytechnic-institute-partner-to-develop-pioneering-vertiport/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/no-reserve-auction-3-soliman-bay-beachfront-homes/366fcba28f292c60392c8cbfb6ff54f7) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/rpi-and-landings-to-build-university-vertiport-in-new-york/8fc58268609a7df3f584674ca4f40da2) 
 
 
-Pickup - [https://advos.io/en](https://advos.io/en/three-soliman-bay-beachfront-homes-to-sell-at-no-reserve-auction-in-january)
+Pickup - [https://advos.io/en](https://advos.io/en/landings-and-rpi-partner-to-build-pioneering-vertiport-at-rensselaer-technology-park)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/no-reserve-auction-of-three-soliman-bay-beachfront-homes-signals-rare-opportunity-on-mexicos-riviera-maya)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/landings-and-rpi-partner-to-build-university-vertiport-closing-new-yorks-advanced-air-mobility-gap)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/three-soliman-bay-beachfront-homes-set-for-no-reserve-auction-in-january)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/landings-and-rpi-partner-to-build-one-of-the-nations-first-university-vertiports)
 
-Pickup - [https://burstable.news](https://burstable.news/news/three-soliman-bay-beachfront-homes-to-auction-no-reserve-in-january)
+Pickup - [https://news.boerne.dev/texas-technology-news](https://news.boerne.dev/texas-technology-news/landings-and-rpi-partner-to-build-vertiport-positioning-new-york-in-advanced-air-mobility-race)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/drei-strandhauser-an-der-soliman-bay-werden-im-januar-ohne-mindestgebot-versteigert)
+Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/rpi-and-landings-partner-to-build-new-yorks-first-vertiport-a-test-bed-for-advanced-air-mobility)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/tres-casas-frente-al-mar-en-soliman-bay-se-subastaran-sin-precio-de-reserva-en-enero)
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/landings-and-rpi-partner-to-develop-pioneering-vertiport-at-rensselaer-technology-park)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/trois-maisons-en-bord-de-mer-a-soliman-bay-aux-encheres-sans-prix-de-reserve-en-janvier)
+Pickup - [https://news.encinolabs.com/texas-technology-news](https://news.encinolabs.com/texas-technology-news/rpi-and-landings-partner-to-build-vertiport-positioning-new-york-in-advanced-air-mobility-race)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/tres-casas-a-beira-mar-em-soliman-bay-vao-a-leilao-sem-preco-de-reserva-em-janeiro)
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/landings-and-rpi-to-build-vertiport-positioning-new-york-in-advanced-air-mobility-race)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/no-reserve-auction-of-three-soliman-bay-beachfront-homes-tests-demand-for-protected-riviera-maya-shoreline)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/soliman-bay-collection-three-beachfront-homes-to-auction-no-reserve-in-january-2027)
+Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/landings-and-rpi-partner-to-build-university-vertiport-fill-new-yorks-advanced-air-mobility-gap)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/8/fine94bz.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/8/ellaNPnR.webp)
