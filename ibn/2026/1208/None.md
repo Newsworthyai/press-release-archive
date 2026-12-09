@@ -1,42 +1,66 @@
-# PsychedelicNewsBreaks – Silo Pharma Inc. (NASDAQ: SILO) Secures New U.S. Patent Covering Therapeutic Methods for Lead PTSD Drug Candidate
+# Germany Trials Hydrogen-Powered Tractors on Farms
 
-Silo Pharma (NASDAQ: SILO) announced that the U.S. Patent and Trademark Office (“USPTO”) has issued a new patent covering therapeutic methods related to SPC-15, its lead intranasal drug candidate targeting post-traumatic stress disorder (“PTSD”). U.S. Patent No. 12,827,992 strengthens Silo’s intellectual property position in the prevention and management of stress-induced psychiatric disorders. The issuance follows a notice of allowance announced in September 2026 and complements a corresponding Japanese patent granted earlier this year.
+Germany is exploring hydrogen-powered tractors as an alternative to conventional diesel machinery, in an effort to reduce emissions from agricultural activities. The initiative, dubbed H2tofielddrive, aims to establish whether hydrogen fuel-cell technology can provide a practical, sustainable and efficient power source for everyday farming operations.
 
- The new patent builds on recent intellectual property advances for SPC-15, including a USPTO notice of allowance for a complementary application covering the prophylactic efficacy of serotonin 4 receptor agonists against stress. Silo’s SPC-15 intellectual property portfolio is licensed from Columbia University under a global development and commercialization agreement, supporting continued development and potential future commercialization of the drug candidate.
+ With entities like MAX Power Mining Corp. (CSE: MAXX) (OTC: MAXXF) (FSE: 89N) working to commercialize natural hydrogen that is…
 
- To view the full press release, visit https://ibn.fm/m7s0r
+ Read More>>
 
- About Silo Pharma, Inc.
+ About MiningNewsWire
 
- Silo Pharma is a diversified developmental-stage biopharmaceutical and cryptocurrency treasury company. Its therapeutic focus is on addressing underserved conditions, including stress-induced psychiatric disorders, chronic pain, and central nervous system (CNS) diseases. The Company’s portfolio includes innovative programs such as SPC-15 for PTSD, SP-26 for fibromyalgia and chronic pain, and preclinical assets targeting Alzheimer’s disease and multiple sclerosis. Silo’s research is conducted in collaboration with leading universities and laboratories. silopharma.com
+ MiningNewsWire (“MNW”) is a specialized communications platform with a focus on developments and opportunities in the Global Mining and Resources sectors. It is one of 70+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, MNW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, MNW brings its clients unparalleled recognition and brand awareness.
 
- NOTE TO INVESTORS: The latest news and updates relating to SILO are available in the company’s newsroom at https://ibn.fm/SILO
+ MNW is where breaking news, insightful content and actionable information converge.
 
- About PsychedelicNewsWire
+ To receive SMS alerts from MiningNewsWire, text “BigHole” to 888-902-4192 (U.S. Mobile Phones Only)
 
- PsychedelicNewsWire (“PNW”) is a specialized communications platform with a focus on all aspects of psychedelics and the latest developments and advances in the psychedelics sector. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, PNW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, PNW brings its clients unparalleled recognition and brand awareness. PNW is where breaking news, insightful content and actionable information converge.
+ For more information, please visit https://www.MiningNewsWire.com
 
- To receive SMS alerts from PsychedelicNewsWire, text “Groovy” to 888-902-4192 (U.S. Mobile Phones Only)
+ Please see full terms of use and disclaimers on the MiningNewsWire website applicable to all content provided by MNW, wherever published or republished: https://www.MiningNewsWire.com/Disclaimer
 
- For more information, please visit https://www.PsychedelicNewsWire.com
+ MiningNewsWireLos Angeles, CAwww.MiningNewsWire.com310.299.1717 OfficeEditor@MiningNewsWire.com
 
- Please see full terms of use and disclaimers on the PsychedelicNewsWire website applicable to all content provided by PNW, wherever published or re-published: https://www.PsychedelicNewsWire.com/Disclaimer
-
- PsychedelicNewsWireAustin, Texaswww.PsychedelicNewsWire.com512.354.7000 OfficeEditor@PsychedelicNewsWire.com
-
- PsychedelicNewsWire is powered by IBN 
+ MiningNewsWire is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/pnw/psychedelicnewsbreaks-silo-pharma-inc-nasdaq-silo-secures-new-u-s-patent-covering-therapeutic-methods-for-lead-ptsd-drug-candidate/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/mnw/germany-trials-hydrogen-powered-tractors-on-farms/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/silo-pharma-secures-u-s-patent-for-ptsd-drug-spc-15/a7589e6aff76db53fa9a54fcb22ba5ae) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/germany-trials-hydrogen-powered-tractors-to-cut-farm-emissions/0463dbfefd918d56ffe70e66944bbbce) 
 
+
+Pickup - [https://x.com](https://twitter.com/i/status/2130421138626908419)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/germany-trials-hydrogen-powered-tractors-on-farms)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/8/fondscNW.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/8/bean7zXH.webp)

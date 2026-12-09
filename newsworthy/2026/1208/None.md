@@ -1,84 +1,50 @@
-# Wolfson Group: Healthy Habits Shouldn't Wait Until January
+# Paul O'Brien and Monica Michael Smith Release 'Entrepreneurial Intelligence,' Paul's Second Book
 
+Austin-based startup economist Paul O'Brien and founder therapist Monica Michael Smith have released Entrepreneurial Intelligence: Understanding Entrepreneurs, the Qualities That Set Them Apart, and the Places That Make or Break Them, O'Brien's second book, written with Smith. The book was independently published on Nov. 29, 2026, and is available in paperback and on Kindle. O'Brien, who appeared on The Building Texas Show at SXSW 2026 to talk about his first book, Startup Ecosystems, writes that he felt this one more while writing than the first.
 
-As millions of consumers prepare for the holiday season and begin thinking about their New Year's resolutions, Wolfson Group, a Scotland-based international consumer wellness company, is encouraging a different approach: start building healthier habits now rather than waiting until January.
+ "Entrepreneurial Intelligence is a book about people, which makes it a book about the kid I was, the founders I've sat across from for most of my career, and the father who shaped me long before anyone else had the chance," O'Brien wrote in a Dec. 3 post on his Substack.
 
- Between holiday celebrations, travel, family commitments and year-end professional responsibilities, December can be one of the most challenging months for maintaining consistent wellness routines. However, it also presents an opportunity to establish practical habits that can carry into the new year.
+ The book argues that the world misdefines the word "entrepreneur." Its foreword traces the problem back to Jean-Baptiste Say, the French economist who gave the word its economic meaning two centuries ago and defined the entrepreneur by function, as the person who moves resources from lower productivity to higher productivity and bears the risk of the move. The foreword argues that later thinking folded that function into the ownership of capital, and that the person Say described "is a kind of mind, one that spots unrealized value and moves toward it before the evidence feels comfortable."
 
- The Centers for Disease Control and Prevention (CDC) encourages consumers to maintain physical activity, make balanced nutritional choices and establish healthy holiday traditions.
+ The foreword, by O'Brien and Smith, opens with a twelve-year-old being told to sit still. "People are born entrepreneurial, and then the world goes to work on them," the authors write.
 
- "The holidays should be a time of celebration, not a period when people feel they have to choose between enjoying themselves and prioritizing their health," said the Founder of Wolfson Group. "We believe wellness is about consistency rather than perfection. Small, manageable choices made throughout December can help establish a positive foundation for the year ahead."
+ O'Brien makes the stakes personal in the book's Amazon description. "The twelve-year-old told to sit still and stop asking questions grows into the adult labeled difficult or reckless, and too often decides something is wrong with them," he writes. "Nothing is wrong with them. They are wired differently, and most of the systems built to support them were designed for someone else."
 
- Four Areas of Wellness to Prioritize This Holiday Season Wolfson Group's portfolio of consumer wellness brands reflects a multidimensional approach to everyday health. As consumers navigate the holiday season, the company highlights four areas worth prioritizing:
+ The book introduces Entrepreneurial Emotional Intelligence, which the authors describe as the capacity of an entrepreneurially wired person to understand their own wiring and put it to productive use, whether or not they ever start a company. At its core is Smith's EmpowerMe model, which moves through four phases: See Yourself, Be Yourself, See Others, and Be With Others. O'Brien calls the model "the spine of the book."
 
- * Digestive Wellness: Changes in eating habits, travel and daily schedules can disrupt established routines. Maintaining a varied diet, staying hydrated and prioritizing digestive wellness are practical considerations. Wolfson Group's YourBiology brand focuses on women's gut health and everyday digestive wellbeing.
-* Cognitive Wellness: Holiday planning, social commitments and year-end workloads can place additional demands on people's attention. Prioritizing quality sleep, taking regular breaks and managing daily responsibilities can help maintain a balanced routine. Wolfson Group's NooCube brand serves the cognitive wellness category.
-* Balanced Weight Management: Enjoying seasonal meals and maintaining personal wellness goals do not have to be mutually exclusive. Moderation, regular physical activity and realistic expectations can help consumers maintain sustainable habits. Wolfson Group's PhenQ brand serves consumers interested in non-prescription weight management.
-* Men's Wellbeing: The holiday season offers an opportunity for men to reflect on their overall health and prioritize exercise, nutrition, rest and personal wellbeing. Wolfson Group's TestoPrime brand focuses on the men's wellness category.
+ According to the book's Amazon description, Entrepreneurial Intelligence applies that understanding at four levels: the economy, the ecosystem, the venture and the individual. It draws on research across more than 21,000 entrepreneurs. The description says the book cites Austin producing billion-dollar startups at roughly ten times Houston's rate per resident, under the same state law and tax code.
 
- From New Year's Resolutions to Year-Round Habits Rather than viewing January as a time to compensate for December, Wolfson Group encourages consumers to approach the transition into the new year as a continuation of positive habits.
+ The authors wrote the book for entrepreneurially wired people and for everyone responsible for them, including investors, employers, clinicians and policymakers. The Amazon description also names economic developers and educators among its readers. Reviewer Tej Dhawan, co-founder of Plains Angels, describes the thesis this way: "…entrepreneurship is a psychological state of mind misunderstood by modern society and trained out of a population born for entrepreneurship."
 
- Taking a daily walk, maintaining a consistent sleep schedule, drinking enough water and making time for personal wellbeing are simple steps that can become part of a sustainable lifestyle.
+ Before the first chapter, the book opens with a dedication: "To our fathers, whose lives, lessons, and legacies continue to shape who we are." O'Brien writes that his first book was dedicated to his kids and that this one "goes to fathers first, mine and Monica's." He adds, "Book three is in the works, and the dedication page is yours."
 
- "Health and wellbeing are not seasonal commitments," the Founder added. "Our portfolio reflects the understanding that wellness encompasses many interconnected aspects of everyday life. As we head into 2027, we encourage consumers to focus less on short-term resolutions and more on building routines they can realistically maintain throughout the year."
+ O'Brien's first book, Startup Ecosystems: Understanding Why Startups Thrive and Ecosystems Fail, came out in 2026. The Building Texas Show covered its launch live from SXSW in Austin, as a release from host Justin McKenzie reported on April 11, 2026. That conversation, "The Secret Metric That Predicts Startup Success | Startup Economist at SXSW," is on YouTube.
 
- Expanding Access to Consumer Wellness in 2027 Wolfson Group enters the new year following continued expansion of its U.S. retail presence, including the introduction of PhenQ, TestoPrime and YourBiology to OneLavi.com, complementing the company's established presence on Amazon.
+ Entrepreneurial Intelligence is available now in paperback and on Kindle on Amazon. "If you were ever the kid told to sit still, this book is for you," O'Brien writes. "If you lead, fund, teach or build communities around people like that, it's for you too."
 
- As Wolfson Group looks ahead to 2027, the company remains focused on expanding consumer access to its wellness portfolio, developing its brands and promoting greater awareness of the role everyday habits play in long-term wellbeing.
+ About Paul O'Brien
 
- About [Wolfson Group](https://wolfsongroup.co.uk/pages/about-us) Wolfson Group is an international consumer wellness company focused on building science-led brands that help people live healthier lives. Its portfolio spans weight management, cognitive health, gut health, men's wellness, beauty and healthy ageing, serving millions of consumers worldwide through direct-to-consumer, marketplace and retail channels.
+ Paul O'Brien is a startup economist, author and ecosystem builder based in Austin, Texas. He is the managing director of Startup Economist, where he advises cities, regions, states and investors on why some places grow founders and others lose them. His work spans startup ecosystem consulting, venture capital advisory and public policy. He runs Texas Startups and is a Silicon Valley veteran, with an early career at Yahoo! and HP. He is also the author of Startup Ecosystems: Understanding Why Startups Thrive and Ecosystems Fail (2026).
 
- Wolfson Group's portfolio includes the established wellness brands PhenQ, TestoPrime, NooCube and YourBiology, spanning categories such as weight management, cognitive wellness, gut health and men's wellbeing. The brands are currently available to U.S. consumers through Amazon while the company pursues broader retail opportunities nationwide. 
+ About Monica Michael Smith
+
+ Monica Michael Smith is a founder therapist and the author of Entrepreneurial Emotional Intelligence. She runs EmpowerMe Coaching and Counseling and created EmpowerMe Therapy. She built the emotional intelligence curriculum at the Chesapeake School of Business at Oklahoma Wesleyan University and works with founders in incubators and accelerators.
+
+ About The Building Texas Show
+
+ The Building Texas Show, hosted by Justin McKenzie, tells the stories of the founders, community leaders and projects shaping Texas, from economic development and small business to conservation and education. New episodes publish weekly on YouTube and all major podcast platforms, with highlights on Facebook, Instagram and LinkedIn at @thebuildingtexasshow. Watch, listen and subscribe at www.buildingtexasshow.com and https://www.youtube.com/@thebuildingtexasshow. 
 
 ---
 
-[Original/Source Press Release](https://newsworthy.ai/news/202612083265/wolfson-group-healthy-habits-shouldnt-wait-until-january)
+[Original/Source Press Release](https://newsworthy.ai/news/202612083259/paul-obrien-and-monica-michael-smith-release-entrepreneurial-intelligence-pauls-second-book)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/wolfson-group-start-healthy-habits-now-not-just-for-new-year-s/da5a4561ccf14f446b1b3012a97599e7) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/paul-o-brien-s-new-book-redefines-what-it-means-to-be-an-entrepreneur/585ca54f20ec53dd4d40846070edd99f) 
 
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://advos.io/en](https://advos.io/en/wolfson-group-urges-consumers-to-build-healthy-habits-before-january)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/wolfson-group-urges-consumers-to-start-healthy-habits-before-january)
-
-Pickup - [https://lametrowire.com](https://lametrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/wolfson-group-urges-consumers-to-start-healthy-habits-before-january)
-
-Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://biohacker.news](https://biohacker.news/news/wolfson-group-urges-holiday-wellness-habits-not-january-resolutions)
-
-Pickup - [https://health.in-focus.news/health-news](https://health.in-focus.news/health-news/wolfson-group-urges-holiday-wellness-habits-not-january-resolutions)
-
-Pickup - [https://nutrition.in-focus.news/nutrition-news](https://nutrition.in-focus.news/nutrition-news/wolfson-group-urges-holiday-wellness-habits-not-just-new-years-resolutions)
-
-Pickup - [https://sametrowire.com](https://sametrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
-
-Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/newsworthy/wolfson-group-healthy-habits-shouldnt-wait-until-january)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/8/camc0xvc.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/8/knot9ceK.webp)

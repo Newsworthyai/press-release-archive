@@ -1,53 +1,50 @@
-# Kaplan Fox Continues to Alert Investors of a Securities Class Action Deadline on January 25, 2027 Against Medline Inc. (NASDAQ: MDLN)
+# PWO Group Strengthens Long-term Financing Base With New Syndicated Loan of EUR 150m
 
-NEW YORK, NY - December 8, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Medline Inc. (“Medline” or the “Company”) (NASDAQ: MDLN) on behalf of investors that purchased or otherwise acquired Medline Class A common stock between December 16, 2025 and August 4, 2026 (the “Class Period”).
+* EUR 150m syndicated loan successfully refinanced
+* 5-year term provides planning certainty
+* Strong consortium of 6 financing partners
+* Financial flexibility to expand market position and strengthen competitiveness
 
- CLICK HERE TO JOIN THE CASE
+ OBERKIRCH, GERMANY - December 8, 2026 (NEWMEDIAWIRE) - The PWO Group has successfully completed the refinancing of its existing syndicated loan. The new syndicated loan has a volume of EUR 150m and a term of 5 years. This provides the PWO Group with long-term planning certainty while also giving it comprehensive financial flexibility for its further strategic development.
 
- If you are an investor in Medline and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ “The successful conclusion of the new 5-year syndicated loan agreement sends a strong signal of our financing partners’ confidence in the PWO Group and our capabilities. Especially in such a challenging market environment, this long-term financing structure provides planning certainty while also offering the flexibility needed for the Group’s further strategic development,” explains Jochen Lischer, Chief Financial Officer of PWO AG.
 
- ![](http://newmediawire.s3.amazonaws.com/6b0f3a3fda846f0bfdc82674_1)
+ With this long-term financing structure, the PWO Group is laying another foundation for the consistent implementation of its strategic direction. Its powertrain agnostic and sustainable business model, international presence and long-term focus on the megatrends of the mobility industry form the basis for the Group’s sustainable and successful development.
 
- DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than January 25, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
+ PWO AGThe Executive Board
 
- According to the complaint, throughout the Class Period, Defendants assured investors that Medline’s quality systems were effective, including in the offering documents for the Company’s December 2025 initial public offering (“IPO”), which stated that Medline’s quality control team’s “expertise ensures that every product bearing the Medline brand meets both our rigorous quality standards and our customers’ expectations.” Further, the complaint alleges that after quality problems began to surface publicly, Defendants doubled down, telling investors that the Company’s “recalls today are immaterial to our financials,” that there was “nothing systemic at all” about the findings of the U.S. Food and Drug Administration (“FDA”), and that quality remediation was “not going to be material to our numbers.”
+ Contact:Lukas DaucherGroup Investor Relations Manager & Financial ReportingPhone: +49 7802 84 – 282Email: lukas.daucher@pwo-group.com
 
- The truth allegedly began to emerge on June 2, 2026, when the FDA published a warning letter dated May 28, 2026 (the “May 2026 Warning Letter”) concerning one of the Company’s manufacturing facilities summarizing “significant violations of Current Good Manufacturing Practice (CGMP) regulations for finished pharmaceuticals,” and found that Medline’s drug products were adulterated.
+ PWO AGIndustriestraBe 877704 Oberkirchpwo-group.com
 
- On this news, the price of Medline stock fell $2.56 per share, or 7.2%, to close at $33.19 per share on June 2, 2026.
+ PWO Group: Pushing boundaries in lightweight metal solutions100+ million components per year | 3,300 employees | 10 global locations | Over 100 years of experience
 
- According to the complaint, the May 2026 Warning Letter only partially revealed the truth. Subsequently, on August 5, 2026, Medline announced its second quarter 2026 financial results and hosted a conference call with investors and analysts (the “Q2 2026 Earnings Call”). The complaint alleges that Medline announced that it was lowering its full-year 2026 Adjusted EBITDA outlook to $3.3 billion to $3.4 billion, from $3.5 billion to $3.6 billion, a reduction of $200 million, or approximately 5.6%, at the midpoint. Defendant Drazin further disclosed that internal factors, “including operational investment, quality remediation efforts and softness in retail,” accounted for approximately 75% of the reduction in Adjusted EBITDA guidance, and that roughly half of the incremental earnings impact from the factors driving the reduction “is more permanent and will become part of our future cost base.”
+ The PWO Group is a global partner to the mobility industry. We are shaping the mobility of the future with our powertrain agnostic and sustainable business model.
 
- On this news, Medline’s stock fell $7.53 per share, or approximately 17.9%, over two consecutive trading sessions, to close at $34.51 per share on August 6, 2026.
+ As technology leaders in climate-friendly lightweight construction, high-precision forming and related joining technologies, we engineer and manufacture a wide range of complex metal components and systems at the cutting edge of technological possibility.
 
- CLICK HERE TO LEARN MORE
+ Our solutions combine cost-effectiveness with sustainability. We are at the forefront of the 3 megatrends in the mobility industry: electrification, safety and comfort. Our solutions are integral to almost every passenger car worldwide. With our innovative engineering expertise and “local-for-local” production sites, we ensure customer proximity and highest quality. We deliver efficiently, flexibly and reliably worldwide.
 
- WHY CONTACT KAPLAN FOX?
+ As a value-oriented employer with family-like structures, we offer a meaningful environment for personal growth. Responsibility and transparency guide our corporate leadership, and are strategically anchored in our guiding principle: People. Planet. Progress.
 
- Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
+ More at: pwo-group.com
 
- Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
+ 
 
- For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
+ 
 
- This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
+ 
 
- If you have any questions about this Notice, your rights, or your interests, please contact:
+ 
 
- CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
-
- Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
-
- Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
-
- https://www.kaplanfox.com/case/medline-inc-class-action-alert-learn-more-now/ 
+View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-continues-to-alert-investors-of-a-securities-class-action-deadline-on-january-25-2027-against-medline-inc-nasdaq-mdln-7091815)
+[Original/Source Press Release](https://www.newmediawire.com/news/pwo-group-strengthens-long-term-financing-base-with-new-syndicated-loan-of-eur-150m-7091833)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-medline-over-quality-claims/0dc063997502081eaedfbf7c97238faf) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/pwo-group-secures-eur-150m-syndicated-loan-for-5-years/bca2e95997d5777b537d8b3f5741e3ba) 
 
  
 
@@ -55,4 +52,4 @@ NEW YORK, NY - December 8, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP ann
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/8/deepS2Mw.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/8/neon9nvS.webp)
