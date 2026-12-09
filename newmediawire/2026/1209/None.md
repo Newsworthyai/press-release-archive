@@ -1,89 +1,44 @@
-# Biotech, Medical Technology and Healthcare Companies Present Live at the December 10 Life Sciences Virtual Investor Forum
+# BOXABL (BXBL) Expands Workforce Housing Pipeline as Strategic Partnerships and Factory-Built Platform Move Forward
 
-Audience Q&A on Oncology, Obesity, Liver and Cardiovascular Disease, Cannabinoid-Based Medicine, Lung Imaging and Hearing Loss
+* The company is now advancing a workforce housing project with Sage Memorial Hospital in Arizona, where the first phase includes 15 Studio Casitas, with delivery expected over roughly 60 days.
+* The hospital project adds to BOXABL’s applications across residential and hospitality developments, plus disaster-relief housing, as the company expands beyond individual home sales.
+* A major purchase agreement with LC Vegas Acquisitions covers up to 1,500 homes over three years.
+* BOXABL recently launched an initiative for mergers, acquisitions, and partnerships, seeking capabilities across the housing supply chain, from manufacturing and logistics to land development and financing.
+* Larger connectable and stackable configurations are under development, expanding beyond the company’s basic 361-square-foot Casita module.
+* Recent leadership appointments in finance and accounting support BOXABL’s transition into a publicly-traded company.
 
- Registered Investors Can Request One-on-One Meetings With Management
+ LOS ANGELES, CA - December 9, 2026 (NEWMEDIAWIRE) - BOXABL (NASDAQ: BXBL), an innovative technology company transforming the housing market with its modular building systems, is supplying units for a workforce housing project, with Sage Memorial Hospital in Ganado, Arizona, breaking ground on a development featuring the company’s Studio Casitas.
 
- NEW YORK, NY - December 9, 2026 (NEWMEDIAWIRE) - B2i Digital, Inc. invites investors to the Life Sciences Virtual Investor Forum on Thursday, December 10, 2026. The forum is a B2i Digital Featured Conference hosted by Virtual Investor Conferences.
+ ![](http://newmediawire.s3.amazonaws.com/6b19947bda846f0bfbc825fd_1)
 
- ![](http://newmediawire.s3.amazonaws.com/6b196ac4da846f0bfdc826eb_1)
+ The hospital held a groundbreaking ceremony on October 14, 2026, for the project, which is intended to provide housing for clinical and support staff. According to BOXABL, the first phase includes 15 Studio Casitas, with deliveries expected over approximately 60 days. The company anticipates that the first phase will be completed by year-end and that additional units may…
 
- As the Official Marketing Partner, B2i Digital brings the event and every presenting company to 1,200+ news, broadcast, and trade outlets with a 330 million+ monthly audience, and a community of 1.7 million+ investors and market participants.
+ Read More
 
- Event details and presenting company profiles: https://b2idigital.com/otc-markets-dec-10th-life-sciences-virtual-investor-forum-b2i-featured-conference
+ Cautionary Note Regarding the Business Combination and Capital Structure. BOXABL Inc. became a publicly traded company through a business combination with FG Merger II Corp., a special purpose acquisition company, completed in July 2026, with the shares beginning trading on the Nasdaq Stock Market under the symbol BXBL on July 20, 2026. Companies that become public through special purpose acquisition transactions may be subject to risks including share price volatility, dilution, limited operating history as a public company, and redemption-related capital reductions. In July 2026 the Company filed a universal mixed shelf registration statement that would permit it to offer up to $500,000,000 of securities over time; any such issuance would be dilutive to existing holders. References to capital raised since inception and to the number of investors are as disclosed by the Company. Readers should review the Company’s filings with the U.S. Securities and Exchange Commission at www.sec.gov, including its periodic reports, in full.
 
- Register at https://www.virtualinvestorconferences.com/wcc/eh/4814904/category/151102/december-10-life-sciences-virtual-investor-forum
+ Cautionary Note Regarding Forward-Looking Statements. This publication contains “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, including projections of market opportunity and market share, estimates of customer adoption, projections of development and commercialization costs and timelines, expectations regarding the Company’s ability to execute its business model, the deployment of the Casita, the development and potential production of the Baby Box and of stackable and connectable modules, the pursuit of additional state regulatory approvals, expectations concerning relationships with customers, developers, strategic partners, suppliers, governments and regulatory bodies, and the potential for future projects. Such statements are generally identified by words such as “plan”, “project”, “will”, “estimate”, “intend”, “expect”, “believe”, “target”, “continue”, “could”, “may”, “might”, “possible”, “potential” or “predict”. You are cautioned that such statements are subject to a multitude of risks and uncertainties that could cause actual circumstances, events, or results to differ materially, including manufacturing, supply chain, permitting, regulatory, financing, dilution, listing, competitive and market risks, and other risks identified in the Company’s filings with the Securities and Exchange Commission. Do not place undue reliance on such statements. The forward-looking statements in this publication are made as of the date above and IBN undertakes no obligation to update them.
 
- Request a virtual meeting with management at https://app.axleaccess.com/public/events/a6796d9e-132f-4804-85a3-6c202c5cef63?token=db80b51a-94bc-42af-b388-a7242cf7ca37
+ Full Disclaimer. NetworkNewsWire (“NNW”) is a division of InvestorBrandNetwork (“IBN”), a multifaceted financial news and publishing company. IBN has been compensated for advertising and digital media services for BOXABL Inc. This publication is for informational purposes only and is not, and should not be construed as, a research report, investment advice, or a recommendation to buy or sell any security. The information contained herein is believed to be reliable but no guarantee can be made as to its accuracy or completeness. Neither IBN nor NNW is registered as an investment adviser or broker-dealer. Readers should review BOXABL Inc.’s filings with the U.S. Securities and Exchange Commission and consult with a licensed financial advisor before making any investment decision. Please see the full terms of use and disclaimers applicable to all content provided by IBN, wherever published or re-published, at https://IBN.fm/Disclaimer.
 
- Meeting slots are added as the companies confirm their availability.
+ Please see full terms of use and disclaimers on the InvestorBrandNetwork website applicable to all content provided by IBN, wherever published or re-published: https://IBN.ai/Disclaimer
 
- Each company presents live for 30 minutes and takes audience questions. Replays will be available on the B2i Digital and OTC Markets YouTube channels.
+ The latest news and updates relating to BXBL are available in the company’s newsroom at https://ibn.fm/BXBL
 
- “I'm not a scientist, although I did get A's in high school biology. However, you don't need to be one to invest in life sciences. I ask every CEO the same 3 questions. What does it treat? How far along is it? And how do you finance getting to the next result? Then, for fun, I may push them on how they get all the way to market. No one really has a perfect answer at every stage, but I want to know they've thought it through. On Thursday, use the Q&A for the quick questions. Save the hard ones for a one-on-one. That's what those meetings are for,” said David Shapiro, Chief Executive Officer of B2i Digital, Inc.
+ IBN has been compensated for media services related to BOXABL Inc. (Nasdaq: BXBL). Readers should review the full disclaimer below before making any investment decisions.
 
- Presenting Companies as of December 8, 2026 (subject to change):
+ Forward Looking Statements
 
- Thursday, December 10
+ Certain statements in this article are forward-looking, as defined in the Private Securities Litigation Reform Act of 1995. These statements involve risks, uncertainties, and other factors that may cause actual results to differ materially from the information expressed or implied by these forward-looking statements and may not be indicative of future results. These forward-looking statements are subject to a number of risks and uncertainties, including, among others, various factors beyond management's control, including the risks set forth under the heading "Risk Factors" discussed under the caption "Item 1A. Risk Factors" in Part I of the Company's most recent Annual Report on Form 10-K or any updates discussed under the caption "Item 1A. Risk Factors" in Part II of the Company's Quarterly Reports on Form 10-Q and in the Company's other filings with the SEC. Undue reliance should not be placed on the forward-looking statements in this article in making an investment decision, which are based on information available to us on the date hereof. All parties undertake no duty to update this information unless required by law.
 
- 10:00 AM ET: 4DMedical Limited10:30 AM ET: Avicanna Inc.11:00 AM ET: MetaVia Inc. 11:30 AM ET: Phio Pharmaceuticals Corp., a B2i Digital Featured Company12:00 PM ET: Apptly Health Technologies Corp. 1:00 PM ET: CytoDyn Inc.1:30 PM ET: Sigyn Therapeutics, Inc. 2:00 PM ET: Envoy Medical, Inc.
-
- About the presenting companies:
-
- Phio Pharmaceuticals Corp., a B2i Digital Featured Company, is a clinical-stage biotechnology company developing a gene-silencing candidate for skin cancer.
-
- Avicanna Inc. is a Canadian biopharmaceutical company with cannabinoid-based medical products sold in Canada and a pharmaceutical pipeline.
-
- MetaVia Inc. is a clinical-stage biotechnology company developing treatments for obesity and MASH, a liver disease.
-
- Apptly Health Technologies Corp. operates Apptly Health, formerly known as UberDoc, a direct-pay healthcare marketplace that connects patients directly with board-certified specialists.
-
- 4DMedical Limited is an Australian medical technology company with FDA-cleared lung imaging technology that converts sequences of X-ray images into four-dimensional data.
-
- CytoDyn Inc. is a clinical-stage oncology company developing leronlimab, an antibody for cancer.
-
- Sigyn Therapeutics, Inc. is developing CardioDialysis, a blood purification technology to treat cardiovascular disease.
-
- Envoy Medical, Inc. makes fully implanted devices for hearing loss, including one sold in the U.S. since 2010 and one that is still investigational.
-
- Throughout the year, Virtual Investor Conferences feature public companies from exchanges worldwide, including NYSE, Nasdaq, TSX, TSXV, CSE, ASX, LSE, and the OTC Markets. Virtual Investor Conferences is an OTC Markets Group Inc. property.
-
- About B2i Digital, Inc.
-
- B2i Digital, Inc. partners with conferences, public companies, and capital markets advisors through its Featured Conference, Featured Company, and Featured Expert programs. Its B2i Digital Media Network (https://b2idigital.com/media-network) spans 1,200+ news, broadcast, and trade outlets with a 330 million+ combined monthly audience, plus 1.7 million+ followers, 88,000 capital market participants on its email lists, and a rolodex of 260,000+ capital markets contacts. That reach gets clients seen; its conferences put them in the room with investors. The Capital Markets Matchmaker℠ takes every story from Marketing to Meetings℠. B2i Digital is headquartered in New York City.
-
- Public companies can share their news with investors through the B2i Digital Media Network: https://b2idigital.com/media-network
-
- Discover more Featured Companies, Featured Experts, and upcoming Featured Conferences at b2idigital.com.
-
- B2i Digital Contact Information
-
- David ShapiroChief Executive OfficerB2i Digital, Inc.https://b2idigital.com212.579.4844 Officedavid@b2idigital.comhttps://www.linkedin.com/in/davidshapironyc
-
- B2i Digital Social Media
-
- https://www.linkedin.com/company/b2i-digitalhttps://x.com/b2idigitalhttps://www.facebook.com/b2idigitalhttps://www.instagram.com/b2i_digitalhttps://www.youtube.com/@b2idigitalhttps://www.tiktok.com/@b2idigitalhttps://stocktwits.com/B2iDigitalhttps://www.reddit.com/user/b2idigital/https://www.pinterest.com/b2idigitalhttps://www.threads.net/@davidshapironyc
-
- About Virtual Investor Conferences
-
- Virtual Investor Conferences is the proprietary investor conference series that provides an interactive forum for publicly traded companies to meet directly with investors online. VIC offers companies efficient access to a broad investor audience through live presentations, Q&A sessions, and one-on-one meetings. Investors benefit from direct access to executive management teams and the ability to view presentations live or on demand.
-
- Virtual Investor Conferences Contact Information
-
- OTC Markets Group Inc.Virtual Investor Conferenceswww.virtualinvestorconferences.com info@virtualinvestorconferences.com
-
- Disclosure & Disclaimer
-
- B2i Digital, Inc. is the Official Marketing Partner of the Life Sciences Virtual Investor Forum. B2i Digital, Inc. is not an affiliate of Virtual Investor Conferences and is not authorized to represent or act on behalf of Virtual Investor Conferences, in any capacity. Virtual Investor Conferences has not reviewed and approved the content contained on the b2idigital.com website. Phio Pharmaceuticals Corp. is a B2i Digital Featured Company. Content related to any specific company referenced in this release was provided by that company, approved by that company, or obtained from publicly available sources. B2i Digital, Inc. has not independently verified the accuracy or completeness of such information, and no representation or warranty, express or implied, is made as to its accuracy.
-
- This content is provided for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to buy any security, nor should it be relied upon as the basis for any investment decision. B2i Digital, Inc. is not a registered broker-dealer, investment adviser, or financial adviser, and nothing herein should be construed as investment, legal, tax, or accounting advice. Readers should consult their own advisers and conduct their own due diligence before making any investment decision. 
+View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/biotech-medical-technology-and-healthcare-companies-present-live-at-the-december-10-life-sciences-virtual-investor-forum-7091841)
+[Original/Source Press Release](https://www.newmediawire.com/news/boxabl-bxbl-expands-workforce-housing-pipeline-as-strategic-partnerships-and-factory-built-platform-move-forward-7091842)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/b2i-digital-hosts-life-sciences-virtual-investor-forum-dec-10/82561ac11bc22ca3ab733cd461f5307e) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/boxabl-supplies-studio-casitas-for-arizona-hospital-workforce-housing/3d042fc1afa0c920b213fc829e5163a8) 
 
  
 
@@ -91,4 +46,4 @@ Audience Q&A on Oncology, Obesity, Liver and Cardiovascular Disease, Cannabinoid
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/9/yarntpQQ.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/9/jokeFZyi.webp)

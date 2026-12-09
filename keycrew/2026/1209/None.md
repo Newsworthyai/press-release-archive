@@ -1,54 +1,60 @@
-# The Next Stage of AI in Real Estate Is Less About Writing Listings and More About Running the Work Behind Them
+# Oncospark Launches CredParency to Bring Healthcare Credentialing Into the AI Era
 
-For most real estate agents, adopting AI has meant a faster listing description, a polished social media caption, or a quicker reply to an email. Those uses save minutes. A smaller number of practices are using AI differently: as a connected system that handles the research, documentation, and assembly behind every transaction, so the agent can spend more of the day with clients.
+New platform will roll out across nearly 100 credentialing clients, simplifying administrative work and bringing greater visibility to provider enrollment
 
- Chuck Silverston, Principal of The Chuck Silverston Team and Senior Vice President at Gibson Sotheby’s International Realty, works in that second group. He has practiced in Greater Boston for more than 20 years, receives about 95% of his business by referral, and is a Buffini & Company certified mentor who trains other agents. He recently served on two industry panels on AI in real estate. His framing is consistent: “We use AI alongside us as a teammate, not a tool. Nothing we do with AI stands between us and the client.”
+ SOUTHLAKE, Texas, Dec 9th – Oncospark today announced the launch of CredParency, an AI-enabled credentialing platform designed to simplify how healthcare organizations manage provider credentialing and payer enrollment. The platform will be introduced across Oncospark’s existing base of nearly 100 credentialing clients.
 
- From Walkthrough to Presentation The difference shows up in how the tools connect. When Silverston walks through a seller’s home for the first time, he asks permission to record the meeting on a Plaud note-taking device. He photographs each item he recommends the seller address, such as a cracked wall or a patch of yard that needs crushed stone. The device ties his notes to the photos, and ChatGPT turns them into a punch list the seller receives after the visit.
+ Credentialing remains a persistent administrative challenge for healthcare organizations. Repeated requests for the same information, disconnected spreadsheets, manual follow-ups and limited visibility into application status can slow provider onboarding and delay revenue. CredParency is designed to bring these activities into a centralized workflow, combining intelligent automation with Oncospark’s credentialing expertise.
 
- “I don’t need clients to take notes because I’m doing that for them,” he says, “so they can really lock in with me.”
+ “For too long, credentialing has been stuck in the 20th century, with teams chasing documents, reentering the same information and tracking progress in spreadsheets,” said Manish Jain, Chief Strategy Officer of OncoSpark. “CredParency brings credentialing into the AI era. Our goal is to take the repetitive work off people’s desks, make the next step clear and give practices confidence that their providers are moving toward enrollment.”
 
- His notes from every conversation with the seller then go into NotebookLM, a Google research tool, which assembles a listing presentation he reviews with the seller in person. He also prepares a net sheet, an estimate of what the seller is likely to take home after costs, so the conversation about price is grounded in real numbers.
+ CredParency is designed to help credentialing teams:
 
- Two Valuations, Not One Pricing is where the system is most distinctive. Silverston prepares one price analysis by hand and runs a second through a valuation model he built and continues to refine in ChatGPT. He doesn’t treat either as the answer. Where the two disagree, the gap tells him where to look more closely, often at local factors that data misses, such as which side of a major road a house sits on or what sits next door.
+ * Simplify information collection: Organize provider information and supporting documents while reducing repetitive data entry.
+* Identify gaps earlier: Use AI-assisted review to flag missing information and documentation that needs attention.
+* Keep work moving: Automate routine reminders and task routing so outstanding items receive timely follow-up.
+* Stay ahead of renewals: Track expiration dates and upcoming recredentialing requirements.
+* See progress clearly: Bring application status, outstanding items and ownership into a shared view.
 
- Skills, Not Prompts Most agents use AI one request at a time. Silverston has trained ChatGPT on repeatable tasks he calls skills: drafting offers, preparing documents for e-signature, pulling property documents from the multiple listing service, and organizing files. For condominium transactions, it retrieves the condo documents from the registry of deeds and files them for the team. It also handles reverse prospecting, which means contacting agents whose buyers match a new listing.
+ The rollout will build on Oncospark’s established credentialing operations, pairing technology with experienced specialists who manage payer requirements and resolve exceptions.
 
- “All the stuff that was busy work, I’ve now taught it to do,” he says. He estimates the time saved at about four hours a day.
+ “We are building CredParency around the work our teams and clients handle every day,” Jain added. “Success means fewer administrative touches, clearer accountability and less time spent wondering where an application stands. That gives healthcare organizations more time to focus on getting providers ready to care for patients.”
 
- The Approval Line As AI tools grow more capable, they increasingly offer to take the next step on their own. Silverston’s systems don’t act without his approval. When a property turned up a state environmental issue, AI pulled the relevant records and local conservation guidelines into a 17-page dossier, then offered to email the agencies directly. He stopped it and handled the next steps himself.
+ About Oncospark
 
- The same line applies to decisions. “AI can advise and guide, but it can’t decide,” he says. His role, as he sees it, is to lay out the options and give honest advice. The final call belongs to the client.
-
- What Changes Next As AI becomes standard across the industry, the differences between agents are likely to show less in whether they use AI and more in how deeply it is built into their work, and in where the recovered time goes. For a referral-based practice, that time goes back into the relationships that produce the next referral.
-
- “ChatGPT can read a 60-page document and help me distill it,” Silverston says. “But it can’t read the room.”
-
- About the Expert: Chuck Silverston is Principal of The Chuck Silverston Team and Senior Vice President at Gibson Sotheby’s International Realty in Boston, Massachusetts, operating through chuckteam.com. A Certified Full-Service Professional with more than 20 years of residential real estate experience, he and his team work primarily by referral, serving buyers, sellers, and investors across Greater Boston.
-
- This article is based on information provided by the expert source cited above. It is intended for general informational purposes only and does not constitute legal, financial, or real estate advice. Readers should conduct their own research and consult qualified professionals before making any real estate or financial decisions.
+ Oncospark provides technology-enabled revenue cycle management and healthcare administrative services to organizations across medical specialties and care settings. Its services include medical billing, coding, charge entry, payment posting, accounts receivable, denial management, audits, consulting, credentialing and prior authorization. Combining experienced teams with AI-enabled technology, Oncospark helps healthcare organizations simplify operations and strengthen financial performance. Learn more at oncospark.com.
 
  Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew. 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/the-next-stage-of-ai-in-real-estate-is-less-about-writing-listings-and-more-about-running-the-work-behind-them/)
+[Original/Source Press Release](https://keycrew.co/journal/oncospark-launches-credparency-to-bring-healthcare-credentialing-into-the-ai-era/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/chuck-silverston-uses-ai-as-a-teammate-not-a-tool-in-real-estate/750711f66a065becc77f896a58df0a7f) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/oncospark-launches-ai-credentialing-platform-credparency/8e5d55d7412688d2773f32a784b31a49) 
 
 
-Pickup - [https://advos.io/en](https://advos.io/en/real-estate-agents-shift-ai-from-listing-descriptions-to-transaction-workflows)
+Pickup - [https://advos.io/en](https://advos.io/en/oncospark-launches-credparency-to-bring-healthcare-credentialing-into-the-ai-era)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/ai-in-real-estate-moves-beyond-listings-to-transaction-workflows)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/oncospark-launches-ai-credentialing-platform-credparency-for-nearly-100-clients)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/ai-in-real-estate-moves-beyond-listings-to-transaction-workflows)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/oncosparks-credparency-brings-ai-to-healthcare-credentialing)
 
-Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/how-one-boston-agent-uses-ai-as-a-teammate-not-a-tool)
+Pickup - [https://buildingtexasshow.com](https://buildingtexasshow.com/news/oncospark-launches-credparency-to-bring-healthcare-credentialing-into-the-ai-era)
+
+Pickup - [https://news.buildingtexasshow.com/noticias](https://news.buildingtexasshow.com/noticias/oncospark-lanza-credparency-para-llevar-la-acreditacion-de-profesionales-de-la-salud-a-la-era-de-la-ia)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/oncospark-launches-credparency-ai-platform-to-overhaul-healthcare-credentialing)
+
+Pickup - [https://health.in-focus.news/health-news](https://health.in-focus.news/health-news/oncospark-launches-ai-credentialing-platform-credparency-for-nearly-100-clients)
+
+Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/oncospark-launches-ai-enabled-credentialing-platform-credparency-to-streamline-provider-enrollment)
+
+Pickup - [https://news.tsigcommandsphere.com](https://news.tsigcommandsphere.com/news/oncospark-launches-credparency-to-streamline-healthcare-credentialing-with-ai)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/9/cornJEAR.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/9/echopaRc.webp)

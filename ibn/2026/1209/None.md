@@ -1,20 +1,14 @@
-# NetworkNewsBreaks – SuperQ Quantum Computing Inc. (CSE: QBTQ) (OTCQB: QBTQF) (FSE: 25X) CEO Discusses Hybrid Quantum Computing Strategy on The TechMediaWire Podcast
+# NetworkNewsBreaks – Xtreme One Entertainment Inc. (XONI) Builds MMA Platform with Expanding Events, Media Reach and Sports Portfolio
 
-This article has been disseminated on behalf of SuperQ Quantum Computing Inc. and may include paid advertising.
+Xtreme One (OTC: XONI) is building a diversified live sports and entertainment platform centered on professional mixed martial arts through its XFC Global and BORROKA MMA businesses. The company combines an established fight brand, more than 60 professional MMA events, and a content library spanning thousands of hours with reported distribution relationships reaching more than 780 million households through 36 broadcasters worldwide. Its acquisition of BORROKA added Las Vegas-based event infrastructure, personnel, fighter development resources, and promotional partnerships as Xtreme One works toward a targeted 12-event XFC schedule in 2027. The company aims to expand opportunities for emerging male and female fighters while generating revenue through live events, media rights, broadcasting, sponsorships, and content licensing. Beyond MMA, Xtreme One is exploring additional sports and entertainment opportunities, including a proposed acquisition of the 7on7 Association, which would expand its portfolio into youth football. With experienced leadership across sports, media, marketing, and entertainment, the company is pursuing a strategy of acquiring and developing sports properties while expanding its audience, commercial partnerships, and intellectual property.
 
- SuperQ Quantum (CSE: QBTQ) (OTCQB: QBTQF) (FSE: 25X) founder, chairman and CEO Dr. Muhammad Ali Khan was featured on the latest episode of The TechMediaWire Podcast, released by IBN. Speaking with host Stuart Smith, Khan discussed the company’s approach to integrating quantum and classical computing technologies to deliver practical business outcomes, highlighting four core business pillars: intelligence, optimization, security and sensing.
+ To view the full article, visit https://nnw.fm/lVV2g
 
- Khan outlined the capabilities of ChatQLM(TM) for complex organizational decision-making, SuperPQC(TM) for automating post-quantum cryptography migration and Super Edge(TM) for combining quantum and classical sensing technologies. He also highlighted recent milestones, including a successful demonstration of Super Edge during a live U.S. military exercise and expanded consumer access to quantum computing, while discussing plans to unveil and deploy Super Nova(TM) hybrid quantum computing hardware in 2027.
+ About Xtreme One Entertainment Inc.
 
- To view the full press release, visit: https://nnw.fm/ywrNH
+ Xtreme One is a diversified holding company focused on media, entertainment, live sports, and event marketing. Through its wholly owned subsidiary, XFC Global, Inc., the company licenses the brands and IP of Xtreme Fighting Championships, which has delivered more than 60 professional MMA events across the U.S. and Latin America since 2006. Since acquiring XFC in 2023, Xtreme One has produced over a dozen nationally televised MMA events, reaching millions of fans. Along BORROKA MMA, which it has now acquired, the two promotions have hosted a combined 16 events in 24 months across the U.S. and internationally, with multiple athletes going on to compete and shine on Dana White’s Contender Series and the UFC. For more information, visit XtremeOne.com or XFC.Global. Please visit XFC.global for updates and information. XFC is on Facebook at Facebook.com/OfficialXFC, Instagram at @XFCfight, X (formerly Twitter) at @XFCfight, and YouTube at @XFCFight.
 
- About SuperQ Quantum Computing Inc.
-
- SuperQ Quantum Computing Inc. (CSE: QBTQ) (FSE: 25X) (OTCQB: QBTQF) is building the operating system, Super OS, to unify quantum and supercomputing for data center and enterprise deployment. This OS will run on SuperQ’s in-development Super Nova hybrid quantum computers and third-party hardware. The Company’s already commercialized Super platform enables enterprises, government and research institutions to autonomously solve complex optimization and cybersecurity challenges by combining quantum and high-performance computing. We are also putting quantum computing in the palm of consumers’ hands through ChatQLM – the world’s first consumer application powered by hybrid quantum and supercomputing.
-
- SuperQ Quantum is headquartered in Canada with a growing international presence, particularly in the US, Middle East and Asia, strategically establishing Super Hubs in key regions. Through the Super platform, Super OS, Super Nova and ChatQLM, we are taking quantum computing utility and quantum security beyond boardroom meetings to production grade solutions.
-
- NOTE TO INVESTORS: The latest news and updates relating to QBTQF are available in the company’s newsroom at https://nnw.fm/QBTQF
+ NOTE TO INVESTORS: The latest news and updates relating to XONIare available in the company’s newsroom at https://nnw.fm/XONI
 
  About NetworkNewsWire
 
@@ -32,10 +26,10 @@ This article has been disseminated on behalf of SuperQ Quantum Computing Inc. an
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/networknewsbreaks-superq-quantum-computing-inc-cse-qbtq-otcqb-qbtqf-fse-25x-ceo-discusses-hybrid-quantum-computing-strategy-on-the-techmediawire-podcast/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/networknewsbreaks-xtreme-one-entertainment-inc-xoni-builds-mma-platform-with-expanding-events-media-reach-and-sports-portfolio/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/superq-ceo-unveils-hybrid-quantum-strategy-on-techmediawire-podcast/54d7109e8489c8b35293c5ba0b72d72e) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/xtreme-one-builds-mma-powerhouse-with-xfc-and-borroka/d9fa06f0d18a13f4b28955cc7558dff0) 
 
  
 
@@ -43,4 +37,4 @@ This article has been disseminated on behalf of SuperQ Quantum Computing Inc. an
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/9/gainbM75.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/9/cooloCvZ.webp)
