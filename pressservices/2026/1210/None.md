@@ -1,50 +1,52 @@
-# Eterium Travel Lists 20+ Medellin Day Excursions Across Antioquia
+# Dorfman Orthodontic Group Explains Adult Clear Aligner Care
 
-Eterium Travel Publishes Catalog of 20+ Day Trips from Medellin With Transport, Guide and Meals
+How Adults in Southampton PA Receive Clear Aligner Treatment at an Orthodontic Practice
 
- Medellín, Colombia - December 10, 2026 / Eterium Travel /
+ Southampton, United States - December 10, 2026 / Dorfman Orthodontic Group /
 
- Eterium Travel, a tour agency in Medellin, has expanded its catalog to include more than 20 day trips from Medellin covering destinations across the Antioquia department. Each package bundles round-trip transportation, a local guide, and meals into a single booking.
+ Dorfman Orthodontic Group in Southampton, Pennsylvania offers clear aligner treatment for adults seeking orthodontic care. The practice's adult-treatment information explains how custom-made, removable trays can address crowding, spacing and certain bite concerns, while allowing patients to remove the aligners for meals and oral hygiene.
 
-A Full Catalog of Day Excursions from MedellinThe expanded collection spans a broad range of landscapes and cultural sites within the region. Among the featured routes is the Guatape and Piedra del Peñol tour, which brings travelers to the massive granite monolith and the colorfully decorated lakeside town of Guatape. The Hacienda Napoles day trip from Medellin visits the former estate in the Magdalena Medio subregion, now operating as a wildlife and theme park open to the public.
+Adults considering treatment can review the practice's clear aligners for adults in Southampton, PA and discuss their individual concerns at a consultation. An examination helps determine whether clear aligners are suitable or whether another treatment approach should be considered.
 
-Other excursions in Antioquia include a cacao tour in Amalfi, where participants observe cacao cultivation and processing in the northeastern part of the department, and the Jardin Antioquia tour, which takes visitors to a well-preserved colonial coffee town in the southwest. The Santa Fe de Antioquia tour explores one of the oldest cities in Colombia, recognized for its colonial architecture and cobblestone streets.
+What an Adult Consultation InvolvesThe practice describes a consultation that includes an examination, a discussion of the patient's goals and a digital scan. Three-dimensional treatment planning is used to map the proposed tooth movements. Patients can ask how their dental history, current oral health and treatment preferences affect the recommendation.
 
-The catalog also features the Colombian Santorini tour, a route to a hillside municipality in Antioquia noted for its painted building facades and panoramic views. The Betania Machu Picchu Antioqueno tour includes a stop at an elevated site that locals have compared to the Peruvian landmark for its terrain and character. The Cisneros Antioquia tour focuses on the railroad heritage of this northeastern Andean municipality, while the Concepcion and Alejandria tour combines two rural municipalities known for their natural surroundings into a single itinerary.
+Good oral health is part of that assessment. The practice notes that active gum disease or untreated cavities should be addressed before starting clear aligner treatment and that it can help coordinate care with the patient's general dentist when needed.
 
-What Each Tour IncludesEach of the one-day tours from Medellin offered by Eterium Travel is structured to handle the core logistics of travel within the department. Transportation from Medellin, a local guide, and at least one meal are included in every excursion, so travelers do not need to coordinate separately with multiple providers. The format is intended to serve both domestic tourists and international visitors looking for organized tourist plans near Medellin without the demands of independent travel planning.
+Daily Wear and Follow-Up CareClear aligners move teeth through a planned series of trays. The practice gives patients a wear schedule, explains how to care for the aligners and arranges periodic appointments to monitor progress. Consistent wear and attendance at follow-up visits are part of carrying out the treatment plan.
 
-Reaching Destinations Across AntioquiaThe range of destinations reflects the geographic and cultural diversity of Antioquia, a department that includes highland coffee towns, lowland nature reserves, colonial urban centers, and mountainous rural communities. By structuring these routes as tours from Medellin with transportation included, Eterium Travel addresses a practical challenge for visitors who want to explore things to do near Medellin but lack access to private vehicles or familiarity with regional road conditions.
+Because the trays are removable, adults can take them out to eat, brush and floss. Patients should follow the care instructions provided by their orthodontic team and raise questions if the aligners do not fit as expected or their routine changes.
 
-"Our goal with this catalog was to make it possible for anyone arriving in Medellin to reach the full breadth of Antioquia in a single day, with everything coordinated," said a representative of Eterium Travel. "These are destinations that deserve more visitors, and we wanted to lower the barriers to getting there."
+The practice also discusses retention after active treatment. Retainers help maintain the new tooth positions, and the team can explain the recommended approach during care. More information about adult clear aligner treatment is available on the practice website.
 
-The complete list of day excursions from Medellin is available through Eterium Travel's excursions page, where travelers can review individual itineraries and confirm availability.
+About Dorfman Orthodontic GroupDorfman Orthodontic Group provides orthodontic care at offices in Southampton and Bensalem, Pennsylvania. Adults can contact the practice to discuss their treatment options and arrange a consultation.
 
-About Eterium TravelEterium Travel is a Medellin-based tour operator offering guided excursions in Antioquia and surrounding regions. The company provides one-day tours from Medellin with transportation, guide services, and meals included, covering destinations throughout the department for individual travelers and groups.
+ [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/L9kiQPeCRv0NH0lIumvRxx97eUnawxV4LWkEaxdQ.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/ld9bEW0p0nS76qogms6UiGUzchYqQluUw9GePQGT.jpg) [](https://www.dog-ortho.com/) Contact Information:
 
-Learn more at Eterium Travel
-
- [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/E34qCQLfdQXIwlaJmTpFekAQDbOa8w2OB076YQRs.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/dFW1dpc4oI27y47bKdsdsk6T14G8UsyiCu85BZFx.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/nop2f0J7lGFWoJJdvlKudWhCwdTde1bBNpkr9Ldw.jpg) [](https://www.eteriumtravel.com) Contact Information:
-
- Eterium Travel
+ Dorfman Orthodontic Group
 
  
 
-Cll 4C # 79B - 55.  Medellín, Antioquia 050023Colombia
+345 Knowles Ave Suite 7  Southampton, PA 18966United States
 
- David Arango +57 317 7139244 https://www.eteriumtravel.com 
+ Lori Schwartz 12153577003 https://www.dog-ortho.com/ 
 
 ---
 
-[Original/Source Press Release](https://mediawiretoday.com/eterium-travel-lists-20-medellin-day-excursions-across-antioquia-457513)
+[Original/Source Press Release](https://mediawiretoday.com/dorfman-orthodontic-group-explains-adult-clear-aligner-care-457558)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/eterium-travel-launches-20-all-inclusive-day-trips-from-medellin/6aefb42f0dcdc9e4445eaee1a0727b4f) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/southampton-orthodontist-offers-clear-aligners-for-adults/f76bf8853d4bccdb375ff1854e98ece3) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/dorfman-orthodontic-group-highlights-adult-clear-aligner-care-in-southampton-pa)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/dorfman-orthodontic-group-highlights-clear-aligner-care-for-adults-in-southampton-pa)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/dorfman-orthodontic-group-highlights-adult-clear-aligner-care-in-southampton-pa)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/10/jadeTVlp.webp)
+![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/10/kissYmK5.webp)
