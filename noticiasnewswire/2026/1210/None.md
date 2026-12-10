@@ -1,71 +1,53 @@
-# CBNK and MGLD Shareholders: Amparo Law Firm PLLC Is Investigating Whether Two Pending Sales Deliver the Best Value for Shareholders
+# Lotto.com Offers New Customers Free Ticket to Commemorate Back-to-Back Jersey Cash 5 Jackpot Wins
 
-NEW YORK, NY — December 10, 2026 — (NOTICIAS NEWSWIRE) — Attorney Advertising Amparo Law Firm PLLC, through its Amparo Investor Rights practice, is investigating whether the announced prices are the best prices shareholders of Capital Bancorp, Inc. (Nasdaq: CBNK) and The Marygold Companies, Inc. (NYSE American: MGLD) could obtain, whether the boards ran sale processes designed to get them, and whether shareholders may have claims for additional value. We are also investigating whether the proxy statements give you every fact Section 14(a) requires so you can judge those prices before you vote.
+JERSEY CITY, NJ — December 10, 2026 — (NOTICIAS NEWSWIRE) — Lotto.com, the nation’s first online lottery platform to digitally deliver draw games and scratch tickets, is celebrating two New Jersey players who won back-to-back Jersey Cash 5 jackpots worth a combined $474,000.
 
- CBNK shareholders: click here to learn more about your rights and options at no cost or obligation.
+ Behind the two jackpot wins are two New Jersey players with very different stories, but one thing in common: the excitement of discovering a life-changing prize. From the moment they realized they ordered winning tickets, both winners experienced the kind of unforgettable moment that lottery players dream about.
 
- MGLD shareholders: click here to learn more about your rights and options at no cost or obligation.
+ “At Lotto.com, we’re focused on making the lottery more accessible so that more people can enjoy the experience in a way that’s simple, convenient and secure,” said Thomas Metzger, CEO of Lotto.com. “Wins like these are a powerful reminder of why that mission matters. Behind every jackpot is a real person with a unique story, and we’re proud to help create more opportunities for players across New Jersey to participate and experience these exciting moments.”
 
- The deals at a glance
+ $324,000 Jersey Cash 5 Jackpot Winner
 
- Company Buyer Price per share Premium (company-stated)Capital Bancorp Peoples Bancorp Inc. 1.11 shares of Peoples common stock for each share of Capital common stock Not statedThe Marygold Companies Flower AcquireCo, LLC, through funds managed by Madison Dearborn Partners, a private equity investment firm based in Chicago. $2.00 per share in cash. 100% over MGLD’s closing share price on September 24, 2026. (company-stated) CAPITAL BANCORP, INC. (NASDAQ: CBNK)
+ Blady S. matched all five numbers in the November 14th Jersey Cash 5 drawing to win the $324,000 jackpot. When he first shared the news with his wife, she thought he was simply showing her the current jackpot amount, unaware that he was, in fact, the winner of the jackpot. Once she understood what he was telling her, the excitement quickly set in.
 
- Peoples Bancorp Inc. has agreed to acquire Capital Bancorp for 1.11 shares of Peoples common stock for each share of Capital common stock, an implied value of $43.75 per share based on Peoples’ 20-day volume-weighted average closing price of $39.41 per share as of September 29, 2026, and the company gives the deal value as valued at approximately $728.1 million. Because the price is paid in stock, what you receive depends on Peoples Bancorp’s share price at closing.
+ When discussing their plans for the winnings, the couple said they look forward to paying off debt while also setting aside some money to have some fun. They were excited to join the ranks of some of Lotto.com’s notable Jersey Cash 5 winners, and hope to one day get a larger win than Lotto.com’s largest Jersey Cash 5 Win.
 
- CBNK shareholders: tell us about your shares in our 2-minute form
+ $150,000 Jersey Cash 5 Jackpot Winner
 
- THE MARYGOLD COMPANIES, INC. (NYSE AMERICAN: MGLD)
+ Just one day later, Jeff F., matched all five numbers in the November 15th Jersey Cash 5 drawing to win the $150,000 jackpot.
 
- Flower AcquireCo, LLC, through funds managed by Madison Dearborn Partners, a private equity investment firm based in Chicago. has agreed to acquire The Marygold Companies for $2.00 per share in cash., which the company states is a premium of 100% over MGLD’s closing share price on September 24, 2026. A premium over a recent trading price does not by itself show that this is the best price. Certain stockholders of MGLD, including Nicholas Gerber, who collectively beneficially own approximately 75% of MGLD’s outstanding shares, have entered into voting and support agreements to vote their shares in favor of the transaction, subject to customary exceptions. The MGLD Board voted unanimously to approve the transaction.
+ Jeff described himself as “not traditionally” lucky, so the win was initially difficult to process. In fact, he was initially skeptical of the authenticity of his ticket. His wife, who joined him when he picked up the ticket, recalled her first reaction was “This can’t be right.”
 
- MGLD shareholders: tell us about your shares in our 2-minute form
+ The couple then asked a tech savvy family member to use AI to confirm the legitimacy of Lotto.com. After some days of research, Jeff and his wife came to the Lotto.com headquarters, and that is when the reality of their win finally hit them. When discussing what led up to the win, Jeff expressed he was a firm believer in playing the same numbers consistently and sees his win as the strategy paying off. The couple stated they plan to use their winnings for home renovation, as well as to fund their love for cruises.
 
- What we are investigating, for each company
+ The back-to-back jackpot wins highlight the excitement of Jersey Cash 5 and the growing number of Lotto.com customers who are experiencing winning moments through the platform. Since the platform launched in New Jersey, Lotto.com players have obtained over $5.5 million in winnings from Jersey Cash 5 alone!
 
- – The price. Whether each announced price is the best price shareholders could obtain, and whether shareholders may have claims for additional value.
+ Since its launch in 1970, the New Jersey Lottery has contributed more than $35.7 billion to the State, aiding valuable programs and services including the Teachers’ Pension and Annuity Fund, Public Employees’ Retirement System, and the Police and Firemen’s Retirement System.
 
- – The sale process. How each board ran its sale process and whether it looked for other buyers.
+ Whether it’s a first-time player or a longtime lottery enthusiast, Lotto.com continues to provide eligible customers with a secure, convenient way to participate in their favorite lottery games while ensuring every ticket purchase is backed by official state lottery tickets.
 
- – The stock component. For CBNK: how the stock shareholders would receive is valued, and whether the exchange ratio reflects what their shares are worth.
+ To extend the luck felt from these back-to-back wins, Lotto.com is offering New Jersey customers a free Jersey Cash 5 ticket using code “Jersey5” (Only Applicable in New Jersey, New Customers Only- Service fees applied. Expires 12/31/26 11:59 pm ES. See Lotto.com for additional offer terms and details).
 
- – The advisors. The financial advisors’ fees and any ties they have to the buyers.
+ Lotto.com currently operates in 12 jurisdictions including Arizona, Arkansas, Colorado, Maine, Massachusetts, Minnesota, Nebraska, New Jersey, New York, Ohio, Oregon, and Puerto Rico with expansion plans on the horizon.
 
- – The disclosures. Whether each proxy statement gives you every fact Section 14(a) requires so you can judge that price before you vote.
+ For more information on Lotto.com, or to begin ordering official state lottery tickets “Winever,” visit www.lotto.com.
 
- Why timing matters
+ You must be 18 or older in New Jersey to play the lottery. If you or someone you know has a gambling problem, help is available. Call 1-800-GAMBLER.
 
- Shareholders usually have the most options before a deal goes to a vote. The shareholder vote has not yet been scheduled for CBNK and MGLD.
+ About Lotto.com Inc. Headquartered in Jersey City, New Jersey, Lotto.com is the first digital platform for ordering official state lottery draw and scratch games on both mobile and web based platforms. As a lottery courier enabling player participation in the U.S. State Lotteries, Lotto.com helps lotteries across the country contribute incremental funds to state-run programs across education, parks, emergency responders, veterans’ health and other important services.
 
- Talk to us about your shares
+ Lotto.com is the only Better Business Bureau A+ Accredited lottery courier service and is certified by Gaming Laboratories International (GLI) and the National Council on Problem Gambling (NCPG), underscoring its commitment to security, compliance, and responsible gaming.
 
- CBNK: Visit your company’s case page MGLD: Visit your company’s case page or call (888) 577-7817
+ Lotto.com has over 4 million customers and has created 13 millionaires via state-run games, including the largest Lotto.com Scratch Tickets ticket win in history – $3 million to a customer in Colorado. In June 2023, Lotto.com introduced the Lotto.com Scratch Tickets, which are currently available in Arizona, Colorado, Massachusetts, Nebraska, Ohio, and Oregon. Lotto.com is currently available in Arizona, Arkansas, Colorado, Maine, Massachusetts, Minnesota, Nebraska, New Jersey, New York, Ohio, Oregon, and Puerto Rico with plans to expand to additional states in the near future.
 
- No cost to speak with us. We speak English and Spanish. You do not need to buy or sell shares to contact us.
-
- Questions shareholders ask
-
- Does it cost anything? Amparo Investor Rights handles shareholder matters on a contingency basis. You pay no fees or costs unless there is a recovery.
-
- Is contacting you confidential? We keep your communications with us confidential. Contacting the firm does not create an attorney-client relationship.
-
- What happens next? An attorney reviews your information and follows up with you.
-
- About the Attorney The practice is led by Bob Amirian, Esq., Founding Partner and Managing Attorney of Amparo Law Firm. A graduate of Georgetown University Law Center and a summa cum laude graduate of UCLA, he served as a law clerk to Chief Judge Sharon Prost of the U.S. Court of Appeals for the Federal Circuit and practiced at Venable LLP.
-
- About Amparo Investor Rights: Amparo Investor Rights is the securities practice of Amparo Law Firm PLLC, a New York law firm that represents investors in shareholder investigations, merger disclosure claims and securities litigation.
-
- Attorney Advertising. Prior results do not guarantee a similar outcome. Contacting the firm does not create an attorney-client relationship. Responsible attorney: Bob Amirian, Esq., Amparo Law Firm PLLC, 40 Wall Street, 28th Floor, New York, NY 10005, (888) 577-7817. Bob Amirian is admitted to practice law in New York, California, Texas and the District of Columbia.
-
- Attachment CBNK, MGLD shareholder investigation
-
- CONTACT: Amparo Investor Rights 888-577-7817 intake@amparolawfirm.com 
+ CONTACT: Havas Formula lotto@havasformula.com 
 
 ---
 
-[Original/Source Press Release](https://www.noticiasnewswire.com/cbnk-and-mgld-shareholders/)
+[Original/Source Press Release](https://www.noticiasnewswire.com/lotto-com-offers-new-customers-free-ticket/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/amparo-law-firm-investigates-cbnk-and-mgld-merger-deals/6005a58b9145fda6337078df52e4d1cf) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/lotto-com-celebrates-back-to-back-jersey-cash-5-jackpots-totaling-474k/fd0550bebea294cb631b1649244fe3ad) 
 
  
 
@@ -73,4 +55,4 @@ NEW YORK, NY — December 10, 2026 — (NOTICIAS NEWSWIRE) — Attorney Advertis
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/noticias-newswire/qrcode/2612/10/veiluicb.webp)
+![Blockchain Registration](https://cdn.newsramp.app/noticias-newswire/qrcode/2612/10/larkPoQY.webp)
