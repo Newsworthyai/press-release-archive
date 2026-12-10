@@ -1,44 +1,51 @@
-# BOXABL (BXBL) Expands Workforce Housing Pipeline as Strategic Partnerships and Factory-Built Platform Move Forward
+# Kaplan Fox is Investigating Potential Securities Law Violations Against Freedom Holding Corp. (NASDAQ: FRHC)
 
-* The company is now advancing a workforce housing project with Sage Memorial Hospital in Arizona, where the first phase includes 15 Studio Casitas, with delivery expected over roughly 60 days.
-* The hospital project adds to BOXABL’s applications across residential and hospitality developments, plus disaster-relief housing, as the company expands beyond individual home sales.
-* A major purchase agreement with LC Vegas Acquisitions covers up to 1,500 homes over three years.
-* BOXABL recently launched an initiative for mergers, acquisitions, and partnerships, seeking capabilities across the housing supply chain, from manufacturing and logistics to land development and financing.
-* Larger connectable and stackable configurations are under development, expanding beyond the company’s basic 361-square-foot Casita module.
-* Recent leadership appointments in finance and accounting support BOXABL’s transition into a publicly-traded company.
+NEW YORK, NY - December 9, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
 
- LOS ANGELES, CA - December 9, 2026 (NEWMEDIAWIRE) - BOXABL (NASDAQ: BXBL), an innovative technology company transforming the housing market with its modular building systems, is supplying units for a workforce housing project, with Sage Memorial Hospital in Ganado, Arizona, breaking ground on a development featuring the company’s Studio Casitas.
+ CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
 
- ![](http://newmediawire.s3.amazonaws.com/6b19947bda846f0bfbc825fd_1)
+ If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- The hospital held a groundbreaking ceremony on October 14, 2026, for the project, which is intended to provide housing for clinical and support staff. According to BOXABL, the first phase includes 15 Studio Casitas, with deliveries expected over approximately 60 days. The company anticipates that the first phase will be completed by year-end and that additional units may…
+ ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
 
- Read More
+ On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
 
- Cautionary Note Regarding the Business Combination and Capital Structure. BOXABL Inc. became a publicly traded company through a business combination with FG Merger II Corp., a special purpose acquisition company, completed in July 2026, with the shares beginning trading on the Nasdaq Stock Market under the symbol BXBL on July 20, 2026. Companies that become public through special purpose acquisition transactions may be subject to risks including share price volatility, dilution, limited operating history as a public company, and redemption-related capital reductions. In July 2026 the Company filed a universal mixed shelf registration statement that would permit it to offer up to $500,000,000 of securities over time; any such issuance would be dilutive to existing holders. References to capital raised since inception and to the number of investors are as disclosed by the Company. Readers should review the Company’s filings with the U.S. Securities and Exchange Commission at www.sec.gov, including its periodic reports, in full.
+ According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
 
- Cautionary Note Regarding Forward-Looking Statements. This publication contains “forward-looking statements” within the meaning of Section 27A of the Securities Act of 1933, as amended, and Section 21E of the Securities Exchange Act of 1934, as amended, including projections of market opportunity and market share, estimates of customer adoption, projections of development and commercialization costs and timelines, expectations regarding the Company’s ability to execute its business model, the deployment of the Casita, the development and potential production of the Baby Box and of stackable and connectable modules, the pursuit of additional state regulatory approvals, expectations concerning relationships with customers, developers, strategic partners, suppliers, governments and regulatory bodies, and the potential for future projects. Such statements are generally identified by words such as “plan”, “project”, “will”, “estimate”, “intend”, “expect”, “believe”, “target”, “continue”, “could”, “may”, “might”, “possible”, “potential” or “predict”. You are cautioned that such statements are subject to a multitude of risks and uncertainties that could cause actual circumstances, events, or results to differ materially, including manufacturing, supply chain, permitting, regulatory, financing, dilution, listing, competitive and market risks, and other risks identified in the Company’s filings with the Securities and Exchange Commission. Do not place undue reliance on such statements. The forward-looking statements in this publication are made as of the date above and IBN undertakes no obligation to update them.
+ As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
 
- Full Disclaimer. NetworkNewsWire (“NNW”) is a division of InvestorBrandNetwork (“IBN”), a multifaceted financial news and publishing company. IBN has been compensated for advertising and digital media services for BOXABL Inc. This publication is for informational purposes only and is not, and should not be construed as, a research report, investment advice, or a recommendation to buy or sell any security. The information contained herein is believed to be reliable but no guarantee can be made as to its accuracy or completeness. Neither IBN nor NNW is registered as an investment adviser or broker-dealer. Readers should review BOXABL Inc.’s filings with the U.S. Securities and Exchange Commission and consult with a licensed financial advisor before making any investment decision. Please see the full terms of use and disclaimers applicable to all content provided by IBN, wherever published or re-published, at https://IBN.fm/Disclaimer.
+ On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
 
- Please see full terms of use and disclaimers on the InvestorBrandNetwork website applicable to all content provided by IBN, wherever published or re-published: https://IBN.ai/Disclaimer
+ CLICK HERE TO LEARN MORE
 
- The latest news and updates relating to BXBL are available in the company’s newsroom at https://ibn.fm/BXBL
+ WHY CONTACT KAPLAN FOX?
 
- IBN has been compensated for media services related to BOXABL Inc. (Nasdaq: BXBL). Readers should review the full disclaimer below before making any investment decisions.
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
 
- Forward Looking Statements
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
 
- Certain statements in this article are forward-looking, as defined in the Private Securities Litigation Reform Act of 1995. These statements involve risks, uncertainties, and other factors that may cause actual results to differ materially from the information expressed or implied by these forward-looking statements and may not be indicative of future results. These forward-looking statements are subject to a number of risks and uncertainties, including, among others, various factors beyond management's control, including the risks set forth under the heading "Risk Factors" discussed under the caption "Item 1A. Risk Factors" in Part I of the Company's most recent Annual Report on Form 10-K or any updates discussed under the caption "Item 1A. Risk Factors" in Part II of the Company's Quarterly Reports on Form 10-Q and in the Company's other filings with the SEC. Undue reliance should not be placed on the forward-looking statements in this article in making an investment decision, which are based on information available to us on the date hereof. All parties undertake no duty to update this information unless required by law.
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
+
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
+
+ If you have any questions about this investigation, please contact:
+
+ CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
+
+ Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
+
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
+
+ https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/
 
 View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/boxabl-bxbl-expands-workforce-housing-pipeline-as-strategic-partnerships-and-factory-built-platform-move-forward-7091842)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-is-investigating-potential-securities-law-violations-against-freedom-holding-corp-nasdaq-frhc-7091858)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/boxabl-supplies-studio-casitas-for-arizona-hospital-workforce-housing/3d042fc1afa0c920b213fc829e5163a8) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges/c72a3a32329698de8f074fa519b061c1) 
 
  
 
@@ -46,4 +53,4 @@ View the original release on www.newmediawire.com
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/9/jokeFZyi.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/9/poemRyfO.webp)
