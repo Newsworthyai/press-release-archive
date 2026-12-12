@@ -1,40 +1,18 @@
-# O'Connor, Acciani &amp; Levy Joins KISS 107.1 Make-A-Wish Request-A-Thon as Sponsor for Dec. 14 Broadcast
+# Terrestream Introduces First Indoor Air Monitor to Recognize More Than 100 Household Air Situations
 
-CINCINNATI, OH, December 11, 2026 /24-7PressRelease/ -- O'Connor, Acciani & Levy will sponsor the third annual Make-A-Wish Request-A-Thon on KISS 107.1 (WKFS) on Monday, Dec. 14, a daylong radio fundraiser that helps grant wishes for local children with life-threatening medical conditions. Attorney Elizabeth L. Acciani and Attorney Robert Acciani will attend the event in the studio from 9 AM TO 10 AM and present the donation on behalf of the Cincinnati personal injury and social security disability law firm.  KISS 107.1 is partnering with Make-A-Wish Ohio, Kentucky & Indiana for the broadcast, which runs from 7 a.m. to 6 p.m. The chapter's event listing names this year's broadcast the Miami University iHeartMedia Make-A-Wish Request-A-Thon presented by G&J Pepsi.  The Cincinnati station first hosted the Request-A-Thon in December 2024 and brought it back in December 2025. Each year, the format has paired listener donations with song requests, with all proceeds going to the Ohio, Kentucky, and Indiana chapter.  Throughout the broadcast, local wish kids and their families will share their stories on air. Listeners can follow along on 107.1 FM or stream the program through the iHeartRadio app.  About O'Connor, Acciani & Levy Since 1991, O'Connor, Acciani & Levy has represented injured people and disability claimants in the Cincinnati area and nearby Kentucky communities. Its downtown Cincinnati headquarters is joined by offices in Covington and Florence, Kentucky, and its attorneys handle cases under the laws of both states.  The firm's injury work covers car, truck, and motorcycle collisions, along with other harm caused by negligence. Its Social Security Disability practice helps people whose medical conditions prevent them from working as they pursue Social Security Disability Insurance (SSDI) and disability-based Supplemental Security Income (SSI) benefits. The firm offers free consultations and accepts calls 24 hours a day. 
+BOSTON, MA, December 11, 2026 /24-7PressRelease/ -- Terrestream today released Terrestream Intelligence, software that lets its indoor air monitor recognize more than 100 distinct situations in a home and suggest how to improve the air in each one. Terrestream believes it is the first indoor air monitor to do so.  Until now, an air monitor has been a set of gauges. It shows a CO2 number or a particle count and leaves the owner to work out the cause and whether it matters. Terrestream Intelligence does that work. It reads 12 signals from six sensors together, compares them with the room's history and with conditions outside, and identifies what is happening. Terrestream believes this is one of the most sophisticated uses of on-device and cloud intelligence in any consumer air quality monitor.  The same reading can mean different things. Particles that climb at dinnertime point to cooking. Particles that climb after vacuuming point to stirred-up dust. CO2 and VOCs rising together suggest people in a closed room, while VOCs rising in an empty room suggest something new giving off fumes, such as furniture or a delivery. Terrestream suggests the response that fits: run the purifier, air out the room, or wait because pollen or outdoor pollution is high.  The update builds on guidance that early customers have already singled out. "I used to treat my home's air quality like a guessing game," one Amazon reviewer wrote in October. The monitor, the reviewer added, "gives you data-backed, plain-English decision making information to change your environment." The reviewer received the product free through the Amazon Vine program.  The situations range from everyday events to slow patterns: CO2 that builds overnight in a closed bedroom, humidity that lingers after a shower, or an evening when outdoor air is cool and clean enough to give the air conditioner a break. After a household acts on a suggestion, the monitor's charts show what changed.  Terrestream Intelligence begins rolling out today as a free update for Terrestream monitors connected to Wi-Fi. No subscription is required.  Terrestream, a brand of Aerodyne Inc., makes indoor air quality monitors that combine room readings with outdoor conditions to help households decide when to ventilate, filter or adjust for comfort. The apps, web dashboard and core guidance are included without a subscription.  Terrestream: https://www.terrestream.com/  Press and media inquiries: https://www.terrestream.com/contact 
 
 ---
 
-[Original/Source Press Release](https://www.24-7pressrelease.com/press-release/541266/oconnor-acciani-levy-joins-kiss-1071-make-a-wish-request-a-thon-as-sponsor-for-dec-14-broadcast)
+[Original/Source Press Release](https://www.24-7pressrelease.com/press-release/541277/terrestream-introduces-first-indoor-air-monitor-to-recognize-more-than-100-household-air-situations)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/o-connor-acciani-levy-sponsors-make-a-wish-request-a-thon-on-kiss-107-1/71accb2ae4dcf75006bd9e7903fc4815) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/terrestream-launches-ai-powered-indoor-air-monitor-update/3fb301a91ed47bdc9eac046d78bdd3d3) 
 
-
-Pickup - [https://advos.io/en](https://advos.io/en/oconnor-acciani-levy-sponsors-make-a-wish-request-a-thon-on-kiss-1071)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/oconnor-acciani-levy-sponsors-make-a-wish-request-a-thon-on-kiss-1071)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/oconnor-acciani-levy-sponsors-make-a-wish-request-a-thon-on-kiss-1071)
-
-Pickup - [https://burstable.news](https://burstable.news/news/oconnor-acciani-levy-sponsors-make-a-wish-request-a-thon-on-kiss-1071)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/oconnor-acciani-levy-sponsern-make-a-wish-request-a-thon-auf-kiss-1071)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/oconnor-acciani-levy-patrocinan-el-make-a-wish-request-a-thon-en-kiss-1071)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/oconnor-acciani-levy-sponsorise-le-make-a-wish-request-a-thon-sur-kiss-1071)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/oconnor-acciani-levy-patrocinam-o-make-a-wish-request-a-thon-na-kiss-1071)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/oconnor-acciani-levy-sponsors-make-a-wish-request-a-thon-on-kiss-1071)
-
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/oconnor-acciani-levy-sponsors-make-a-wish-request-a-thon-on-kiss-1071)
-
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/11/cincinnati-law-firm-sponsors-make-a-wish-radio-fundraiser-on-kiss-1071/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/24-7PressRelease/qrcode/2612/11/leantL70.webp)
+![Blockchain Registration](https://cdn.newsramp.app/24-7PressRelease/qrcode/2612/11/lilytEXW.webp)
