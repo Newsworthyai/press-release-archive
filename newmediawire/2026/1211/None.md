@@ -1,20 +1,20 @@
-# Kaplan Fox Shareholder Alert: Deadline to Lead in the Securities Fraud Lawsuit Against Trip.com Group Limited (NASDAQ: TCOM) is January 25, 2027
+# Kaplan Fox is Investigating Freedom Holding Corp. (NASDAQ: FRHC) for Potential Securities Law Violations Investors Encouraged to Contact the Firm
 
-NEW YORK, NY - December 11, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Trip.com Group Limited (“Trip.com” or the “Company”) (NASDAQ: TCOM) on behalf of investors that purchased or otherwise acquired Trip.com American Depository Shares (“ADS”) between April 30, 2024 and June 24, 2026 (the “Class Period”).
+NEW YORK, NY - December 11, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
 
- CLICK HERE TO JOIN THE CASE
+ CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
 
- If you are an investor in Trip.com and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- ![](http://newmediawire.s3.amazonaws.com/6b0f3b56da846f0bfac825e3_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
 
- DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than January 25, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
+ On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
 
- According to the complaint, throughout the Class Period and unbeknownst to investors, Trip.com’s growth and profitability were materially supported by conduct that the Company had assured investors and regulators it would not engage in, including anticompetitive exclusive arrangements with hotel operators and other coercive measures designed to suppress competition.
+ According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
 
- According to the complaint, the truth about Trip.com’s anticompetitive misconduct began to emerge before markets opened on January 14, 2026, when the SAMR announced that it had initiated an investigation into Trip.com for suspected anticompetitive misconduct violating the Anti-Monopoly Law of the People’s Republic of China. The complaint alleges that on that same day, Bloomberg published an article titled “China Starts Antitrust Probe of Trip.com Ahead of Travel Peak,” highlighting that, in September 2025, a Chinese market regulator summoned Trip.com for violations of rules against setting “unfair restrictions” on merchant transactions and prices. The article further explained that “last month, the Yunnan Provincial Tourism Homestay Industry Association posted a statement on its official WeChat account, complaining that Ctrip abused its dominant market position.” On this news, the price of Trip.com ADSs fell $12.90 per ADS, or approximately 17%, to close at a price of $62.78 per ADS on January 14, 2026.
+ As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
 
- Then, on June 24, 2026, the full truth allegedly emerged after market, when Trip.com announced its financial results for the first quarter of 2026, including that it “expects year-over-year total net revenue growth to decelerate,” attributing the deceleration to, among other things, “operational adjustments the Company implemented to align with evolving industry standards and compliance frameworks.” On June 25, 2026, following this news, the price of Trip.com ADSs fell $5.81 per ADS, more than 12%, to close at a price of $40.49 per ADS.
+ On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
 
  CLICK HERE TO LEARN MORE
 
@@ -28,7 +28,7 @@ NEW YORK, NY - December 11, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP an
 
  This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
- If you have any questions about this Notice, your rights, or your interests, please contact:
+ If you have any questions about this investigation, please contact:
 
  CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
 
@@ -36,21 +36,53 @@ NEW YORK, NY - December 11, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP an
 
  Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- https://www.kaplanfox.com/case/tripcom-group-tcom-class-action/
-
-View the original release on www.newmediawire.com 
+ https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-shareholder-alert-deadline-to-lead-in-the-securities-fraud-lawsuit-against-trip-com-group-limited-nasdaq-tcom-is-january-25-2027-7091914)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-is-investigating-freedom-holding-corp-nasdaq-frhc-for-potential-securities-law-violations-investors-encouraged-to-contact-the-firm-7091916)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/trip-com-hit-with-securities-class-action-over-antitrust-misconduct/c981714045152d4256ea1dbdb41ff622) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges/e8e70c52170b5dacd31725039be9b368) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges-4)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges-2)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/sec-fraud-charges-against-freedom-holding-corp-trigger-kaplan-fox-investigation)
+
+Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/sec-fraud-charges-against-freedom-holding-corp-trigger-kaplan-fox-investigation)
+
+Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-investigates-freedom-holding-corp-following-sec-fraud-charges-against-company-and-ceo)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-untersucht-freedom-holding-corp-nach-sec-betrugsvorwurfen-gegen-das-unternehmen-und-den-ceo-2)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-investiga-a-freedom-holding-corp-tras-los-cargos-de-fraude-de-la-sec-contra-la-empresa-y-su-ceo-2)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-enquete-sur-freedom-holding-corp-suite-aux-accusations-de-fraude-de-la-sec-contre-la-societe-et-son-pdg)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-investiga-a-freedom-holding-corp-apos-acusacoes-de-fraude-da-sec-contra-a-empresa-e-seu-ceo)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/sec-fraud-charges-against-freedom-holding-corp-trigger-25-stock-plunge-and-investor-investigation)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges-9)
+
+Pickup - [https://news.jerseycitytribune.com/curated](https://news.jerseycitytribune.com/curated/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges)
+
+Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/kaplan-fox-investigates-freedom-holding-corp-after-sec-fraud-charges-7)
+
+Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-investigates-freedom-holding-corp-over-alleged-securities-violations)
+
+Pickup - [https://news.newwarkherald.com/curated](https://news.newwarkherald.com/curated/kaplan-fox-investigation-of-freedom-holding-corp-follows-sec-fraud-charges-and-25-stock-plunge)
+
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/kaplan-fox-investigation-of-freedom-holding-corp-follows-sec-fraud-charges-and-25-stock-plunge)
+
+Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/kaplan-fox-investigation-of-freedom-holding-corp-follows-sec-fraud-charges-and-25-stock-plunge-2)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/11/seekI1Na.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/12/cool0VkC.webp)
