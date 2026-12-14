@@ -1,56 +1,92 @@
-# AINewsBreaks – McEwen Inc. (NYSE: MUX) (TSX: MUX) Secures $35 Million Non-Dilutive Financing and Advances El Gallo Mine Construction
+# NetworkNewsBreaks – Wrap Technologies, Inc. (NASDAQ: WRAP) Highlights Successful Field Demonstration of Advanced Thermal Imaging Technology
 
-This article has been disseminated on behalf of McEwen Inc. and may include paid advertising.
+Wrap Technologies (NASDAQ: WRAP) announced results from a nighttime operational field demonstration conducted by strategic technology partner Frenel Imaging Ltd. for a government security customer. Frenel’s proprietary TPiCore (R) thermal polarimetric imaging technology, incorporating real-time edge artificial intelligence (“AI”) processing, detected every small man-made target placed within the designated test area, while the conventional thermal imaging layer of the same sensor detected none.
 
- McEwen (NYSE: MUX) (TSX: MUX) announced progress at its wholly owned El Gallo Mine in Mexico and a $35 million non-dilutive financing facility with Auramet International Inc. to fund Phase 1 construction and commissioning. Phase 1 is expected to produce approximately 20,000 gold equivalent ounces (“GEOs”) annually at an all-in sustaining cost (“AISC”) of $2,475 per GEO over 10 years, with initial gold production targeted for the fourth quarter of 2027.
+ Wrap Technologies believes the results support the strategic rationale behind its investment in Frenel and highlight opportunities to expand its WrapShield (TM) platform beyond counter-drone applications into broader homeland security, defense, border protection and critical infrastructure applications.
 
- McEwen has completed refurbishment of the ball mill and auxiliary processing equipment, with earthwork expected to conclude in early 2027. Development of Phase 2 is being fast-tracked, with projected annual production of 40,000–50,000 GEOs and an extended mine life of 14 years, subject to permit approvals and final engineering. Work has also begun on Phase 3, which could further extend the mine life.
+ To view the full press release, visit https://nnw.fm/OqnIW
 
- To view the full press release, visit, https://ibn.fm/qP5zI
+ About Wrap Technologies, Inc.
 
- About McEwen
+ Wrap Technologies, Inc. (NASDAQ: WRAP) is a public safety technology company focused on non-lethal response solutions, training, and integrated technologies designed to support law enforcement and security professionals. Through its BolaWrap family of remote restraint devices, training programs, and expanding technology portfolio, WRAP seeks to provide officers and agencies with additional options to manage encounters, support de-escalation, and improve public safety outcomes. For more information, visit www.wrap.com.
 
- McEwen shares trade on both the NYSE and TSX under the ticker MUX.
+ NOTE TO INVESTORS: The latest news and updates relating to WRAP are available in the company’s newsroom at https://nnw.fm/WRAP
 
- McEwen provides its shareholders with exposure to a growing base of gold and silver production in addition to a very large copper development project, all in the Americas. The gold and silver mines are in prolific mineral-rich regions of the world, the Cortez Trend in Nevada, USA, the Timmins district of Ontario, Flin Flon in Manitoba and the Deseado Massif in Santa Cruz province, Argentina. McEwen is also reactivating its gold-silver El Gallo Mine in Mexico.
+ About NetworkNewsWire
 
- The Company has a 46.3% interest in McEwen Copper, which owns the large, long-life, advanced-stage Los Azules copper development project in San Juan province, Argentina – a region that hosts some of the country’s largest copper deposits. According to the last financing for McEwen Copper, the implied value of McEwen’s ownership interest is US$456 million (US$7.67 per share).
+ NetworkNewsWire (“NNW”) is a specialized communications platform with a focus on financial news and content distribution for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, NNW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, NNW brings its clients unparalleled recognition and brand awareness. NNW is where breaking news, insightful content and actionable information converge.
 
- The Los Azules copper project is designed to be one of the world’s first regenerative copper mines and carbon neutral by 2038. Its Feasibility Study results were announced in the press release dated October 7, 2025.
+ To receive SMS text alerts from NetworkNewsWire, text “STOCKS” to 888-902-4192 (U.S. Mobile Phones Only)
 
- McEwen also recently purchased 27.3% of Paragon Advanced Labs Inc., a newly listed public company that is deploying PhotonAssay units around the world, a technology that the Company believes is poised to become the new industry standard for assaying precious and base metals, with Paragon aiming to be one of the leading service providers.
+ For more information, please visit https://www.NetworkNewsWire.com
 
- Chairman and Chief Owner Rob McEwen has invested over US$250 million personally and takes a salary of $1 per year, aligning his interests with shareholders. He is a recipient of the Order of Canada, a member of the Canadian Mining Hall of Fame and a winner of the EY Entrepreneur of the Year (Energy) award. His objective is to build MUX’s profitability, share value and ultimately implement a dividend policy, as he did while building Goldcorp Inc.
+ Please see full terms of use and disclaimers on the NetworkNewsWire website applicable to all content provided by NNW, wherever published or re-published: https://www.NetworkNewsWire.com/Disclaimer
 
- NOTE TO INVESTORS: The latest news and updates relating to MUX are available in the company’s newsroom at https://ibn.fm/MUX
+ NetworkNewsWireAustin, Texaswww.NetworkNewsWire.com512.354.7000 OfficeEditor@NetworkNewsWire.com
 
- About AINewsWire
-
- AINewsWire (“AINW”) is a specialized communications platform with a focus on the latest advancements in artificial intelligence (“AI”), including the technologies, trends and trailblazers driving innovation forward. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, AINW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists, and the general public. By cutting through the overload of information in today’s market, AINW brings its clients unparalleled recognition and brand awareness.
-
- AINW is where breaking news, insightful content and actionable information converge.
-
- To receive SMS alerts from AINewsWire, text “AI” to 888-902-4192 (U.S. Mobile Phones Only)
-
- For more information, please visit www.AINewsWire.com
-
- Please see full terms of use and disclaimers on the AINewsWire website applicable to all content provided by AINW, wherever published or re-published: https://www.AINewsWire.com/Disclaimer
-
- AINewsWireAustin, Texaswww.AINewsWire.com512.354.7000 OfficeEditor@AINewsWire.com
-
- AINewsWire is powered by IBN 
+ NetworkNewsWire is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/ainw/ainewsbreaks-mcewen-inc-nyse-mux-tsx-mux-secures-35-million-non-dilutive-financing-and-advances-el-gallo-mine-construction/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/mcewen-secures-35m-for-el-gallo-mine-phase-1-eyes-2027-production/3cb37a9a83d81235e48f81eb44776f10) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/wrap-technologies-partner-s-ai-thermal-tech-aces-nighttime-detection-test/157e4b1589f3cc9d9de0d3a38666dccc) 
 
+
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://advos.io/en](https://advos.io/en/wrap-technologies-thermal-imaging-partner-detects-all-targets-in-nighttime-field-demo)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/wrap-technologies-frenel-imaging-demonstrates-superior-thermal-detection-opening-new-markets-beyond-counter-drone)
+
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/networknewsbreaks-wrap-technologies-inc-nasdaq-wrap-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/wrap-technologies-partner-frenel-imaging-demonstrates-superior-thermal-detection-opening-new-markets-beyond-counter-drone)
+
+Pickup - [https://burstable.news](https://burstable.news/news/wrap-technologies-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/wrap-technologies-hebt-erfolgreiche-feldvorfuhrung-fortschrittlicher-warmebildtechnologie-hervor)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/wrap-technologies-destaca-una-exitosa-demostracion-sobre-el-terreno-de-su-avanzada-tecnologia-de-imagenes-termicas)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/wrap-technologies-met-en-avant-une-demonstration-sur-le-terrain-reussie-de-sa-technologie-avancee-dimagerie-thermique)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/wrap-technologies-destaca-demonstracao-de-campo-bem-sucedida-de-tecnologia-avancada-de-imagem-termica)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/wrap-technologies-highlights-thermal-imaging-breakthrough-with-frenel-imaging)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/wrap-technologies-highlights-successful-field-demonstration-of-advanced-thermal-imaging-technology)
+
+Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/wrap-technologies-frenel-imaging-demonstrates-superior-thermal-detection-opening-new-markets)
+
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/14/wrap-technologies-invests-in-thermal-imaging-that-detects-targets-conventional-sensors-miss/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/14/knot5FjG.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/14/knobUhjA.webp)
