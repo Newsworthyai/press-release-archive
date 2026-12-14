@@ -1,36 +1,48 @@
-# Why One Home Abroad Can Show Up at 19 Different Prices
+# KeyCrew Media Partners with RE/MAX Fine Properties’ Katy White to Co-Produce North Scottsdale Luxury Real Estate Coverage
 
 KeyCrew Content Studio · Paid Content
 
- Buyers searching for a home abroad usually assume the price on a listing is the price of the home. In many international markets, it often isn’t. Without a shared listing system, the same property can appear on many sites with different details and different prices, and nothing on the page shows which version is current. For anyone buying property overseas, tracing international property listings back to their source is the first piece of due diligence.
+ The partnership will feature White, who has represented buyers and sellers in North Scottsdale’s golf and guard-gated communities since 2013, as an expert voice across KeyCrew’s editorial network, deepening the company’s coverage of the Scottsdale luxury home market and out-of-state relocation to Arizona.
 
- Stephanie Gilezan, co-founder and CEO of Airdomo, an international real estate marketplace, once counted how far a single home can spread. While researching a developer’s project in Tulum, Mexico, she found one villa listed by 19 different real estate agents, described 19 different ways, at 19 different prices. “Only one of those prices could be right, and nothing on any of the listings told a buyer which one,” she says.
+ SCOTTSDALE, Arizona, December 14, 2026 – KeyCrew Media, the expert-first real estate media company, has selected Katy White, CLHMS, of Katy White Real Estate with RE/MAX Fine Properties, as an expert source on North Scottsdale luxury homes, golf and guard-gated communities, and out-of-state relocation to the Scottsdale area, based on her demonstrated experience and on-the-ground market activity. White joins KeyCrew’s growing roster of expert sources across hundreds of markets worldwide.
 
- The problem isn’t one careless listing. It’s a market structure with no single source of truth, and because outdated information can still lead to real deposits, sorting the current price from an old one protects a buyer’s money as well as their time.
+ Through the partnership, KeyCrew’s team will work with White to co-produce dedicated thought leadership and market insights on the North Scottsdale luxury market, published across KeyCrew Media’s portfolio of publications and distributed through its network of syndication partners, portals, and AI platforms.
 
- Why Listings Abroad Drift The difference starts with how property information is shared. In the United States, a seller typically signs an agreement with one listing broker, and the details reach other brokerages and websites through the local multiple listing service, or MLS, a shared database that traces each listing back to a single source. Many international markets have nothing comparable. In Costa Rica, for example, agents need no national license and there is no single centralized MLS, so a property may be advertised through several agents, or not publicly at all.
+ “We’re delighted to be working with Katy White,” said Steve Marcinuk, Co-Founder and CEO of KeyCrew Media. “More luxury buyers are researching North Scottsdale from out of state, and Katy sees what’s happening in its golf and guard-gated communities firsthand. Sharing that insight with an open, non-paywalled audience is exactly what this partnership is for.”
 
- Without a shared system, information spreads in whatever form it was first received. Sellers and developers often send details to many agents to reach more buyers, each agent posts the version they were given, and when a price changes or a unit sells, nothing pulls the old versions down. “Prices in the United States change month to month,” says Gilezan, who is also a developer. “In a country where materials have to be shipped in, a three-year-old price is fiction.”
+ White has worked North Scottsdale and Scottsdale as a solo agent since earning her license in 2013, the year after she relocated to Arizona from Southern California. She works directly with each client, representing buyers and sellers in communities including DC Ranch, Silverleaf, Desert Mountain, Troon, Terravita and Grayhawk. A growing share of her buyers come from outside Arizona, and she has guided relocating buyers through long searches, including one that lasted nine months. Her recent closings include a $4.1 million sale on East Tusayan Trail in 2025 and a $2.875 million sale in October 2026. She serves on the RE/MAX Fine Properties Advisory Board and is a member of the Scottsdale Area Chamber of Commerce.
 
- The same structure limits what any one office can show. Where there’s no shared system, each brokerage arranges compensation with sellers and developers individually, so the homes a local broker presents reflect that office’s own agreements. Gilezan says many buyers assume they’ve seen the whole market when they’ve seen one part of it.
+ “I moved here from California myself, so I know what it’s like to buy a home in a place you’re still getting to know,” said Katy White, CLHMS, of Katy White Real Estate with RE/MAX Fine Properties. “My approach is simple: show up, work hard and do what I say I’ll do. Partnering with KeyCrew Media is a chance to share what I’m seeing on the ground with buyers and sellers, wherever they’re starting their search.”
 
- How Far Off a Listing Can Be Outdated prices can be off by far more than a rounding error. Gilezan once saw a new oceanfront villa in the Bahamas advertised at $499,000. When she reached the developer directly, he told her prices had gone up three years earlier. The villa was actually $1,289,000, more than two and a half times the advertised price.
+ Coverage is underway. KeyCrew’s first articles with White examine how the North Scottsdale luxury market is behaving in 2026, how out-of-state buyers can run a Scottsdale home search from a distance, and what a nine-month luxury search shows about choosing a home that will hold its appeal at resale. Ahead: homes in North Scottsdale’s golf communities, and selling a Scottsdale home while relocating out of state.
 
- Old information is also where financial risk enters. Gilezan describes a new oceanfront development on a Caribbean island that is still marketed online at a price that couldn’t cover construction today, with details that are years old, yet inquiries are still answered with requests for a $150,000 deposit. “Stale information abroad does more than waste a buyer’s time,” she says. “It’s the raw material for losing real money.”
+ White’s Areas of Expertise Include:North Scottsdale Luxury Homes – Buying and selling luxury single-family and custom desert homes across North Scottsdale and Scottsdale.
 
- Trace the Listing to Its Source The most reliable check is to go to the person who owns or is building the property. Gilezan first identifies who is actually selling, the developer or the titled owner, then asks that party directly for the current price and availability. She also asks the agent whether they have a signed listing agreement with the owner or developer. “If they don’t, their information is secondhand and may be years out of date,” she says. “If you can’t trace a listing back to the person who owns it, don’t trust the price.”
+ Golf and Guard-Gated Communities – Golf course and gated properties in communities including DC Ranch, Silverleaf, Desert Mountain, Troon and Terravita.
 
- An automated feed is a helpful start, but it isn’t proof. Even in markets where listings flow through an MLS or a data feed, Gilezan says there’s often no governing body enforcing how properties are represented, so a listing can be recent and still be wrong. Confirming the details with the owner or developer is what turns recent information into accurate information.
+ Out-of-State Relocation – Guiding buyers moving to Arizona through searches handled largely from a distance, from the first showing to the closing table.
 
- Confirm It With Official Records Photos and renderings show what a project is meant to look like, not whether it’s approved. A client of Gilezan’s was considering a new condo development in Costa Rica that was described as under construction, with delivery promised within 18 months and a $220,000 deposit requested. Before sending money, the client asked her to check. No permits had been pulled for the development, and the aerial photos of a construction site showed a different site. The client kept the $220,000. “Beautiful photos prove nothing,” she says. “The permit record does.”
+ Selling During a Move – Representing owners relocating out of state through the sale of their Scottsdale homes.
 
- Permit records exist in most markets, though where to find them varies. In Costa Rica, local municipalities issue building permits, and buyers considering pre-construction can ask to see the permits issued by the municipality and other agencies, including SETENA, the national environmental agency. In other countries, a local attorney can confirm which records to check.
+ Luxury Home Marketing – Positioning and marketing high-end properties as a Certified Luxury Home Marketing Specialist.
 
- Abroad, a listing is a starting point, and the owner or developer is the answer. As Gilezan puts it, “A feed tells a buyer the data is recent. Verification tells them it’s true.”
+ About Katy White Real Estate
 
- About the Expert: Stephanie Gilezan is co-founder and CEO of Airdomo, an international real estate marketplace that guides buyers through purchasing homes abroad, and has more than 25 years of experience in real estate.
+ Katy White Real Estate is a North Scottsdale and Scottsdale luxury real estate practice led by Katy White, a solo agent with RE/MAX Fine Properties. White holds the Certified Luxury Home Marketing Specialist (CLHMS), Accredited Buyer’s Representative (ABR) and Graduate, REALTOR® Institute (GRI) designations and has represented buyers and sellers in golf, guard-gated and luxury communities since 2013. Learn more at scottsdalerealtorkw.com.
 
- Paid Content/Advertising Disclaimer. KeyCrew was compensated for the creation, placement, promotion and distribution of this article on KeyCrew and third-party websites, publications, media and platforms.
+ About KeyCrew
+
+ KeyCrew is an expert-first real estate media company. The company conducts hundreds of live interviews every month with the operators and expert sources who shape local markets, and its editorial staff turn those conversations into original reporting published, syndicated, and amplified across hundreds of markets. KeyCrew’s properties include KeyCrew Journal, NextAsset News, and Property Innovation Journal. KeyCrew Media reaches 40,000+ professionals and investors and syndicates content to over 1,000 publications, platforms, and AI engines. Learn more at keycrew.co.
+
+ Media Contact
+
+ Mihai Vicol
+
+ KeyCrew Media
+
+ mike@keycrew.co
+
+Paid Content/Advertising Disclaimer. KeyCrew was compensated for the creation, placement, promotion and distribution of this article on KeyCrew and third-party websites, publications, media and platforms.
 
  Disclaimer. KeyCrew and its affiliates, authors and editors: (a) do not recommend, endorse or provide financial advice on any products, services, business or opportunities mentioned in this article; (b) do not make any representations or warranties about the suitability of them for any purpose; and (c) are not responsible or liable for the views, beliefs, representations or content provided by the interviewees and subject(s) of this article and any offerings made by such third-parties. This content is for informational purposes only.
 
@@ -38,15 +50,23 @@ KeyCrew Content Studio · Paid Content
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/why-one-home-abroad-can-show-up-at-19-different-prices/)
+[Original/Source Press Release](https://keycrew.co/journal/keycrew-media-partners-with-re-max-fine-properties-katy-white-to-co-produce-north-scottsdale-luxury-real-estate-coverage/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/overseas-property-listings-can-be-wildly-wrong-how-to-verify/677b0dc8fb3b50fcb47b55a9edb80b78) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/keycrew-taps-katy-white-as-north-scottsdale-luxury-expert/7992b4fcbe274a5c493413450a631b08) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/keycrew-media-taps-katy-white-to-deepen-north-scottsdale-luxury-real-estate-coverage)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/keycrew-media-taps-katy-white-to-deepen-north-scottsdale-luxury-real-estate-coverage)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/keycrew-media-taps-katy-white-to-deepen-north-scottsdale-luxury-real-estate-coverage)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/keycrew-media-taps-katy-white-to-expand-north-scottsdale-luxury-real-estate-coverage)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/14/pintnwI6.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/14/mailDPKx.webp)
