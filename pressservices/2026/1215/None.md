@@ -1,60 +1,68 @@
-# The McFarland Group Puts Its Own Firm Through the Transferable Value Index
+# Reyco Pressure Washing and Sealing Publishes Prices as Midlothian Quotes Vary
 
-What We Found When We Scored Our Own Firm on the Transferable Value Index
+The Cost of Power Washing in Midlothian Explained By Reyco Pressure Washing & Sealing
 
- Omaha, United States - December 15, 2026 / The McFarland Group /
+ Midlothian, United States - December 14, 2026 / Reyco Pressure Washing & Sealing /
 
- The McFarland Group (TMG), an Omaha-based advisory firm for owners of closely held businesses, has published what it found when it scored its own firm on the Transferable Value Index, the twelve-question assessment TMG built to show owners how much of a business depends on the people at the top. The weakest area was new business. Work was reaching the firm through too few people.
+ Reyco Pressure Washing & Sealing has published a 2026 cost guide that lists its own starting prices beside the market ranges Midlothian homeowners find online. Angi's cost data for Midlothian puts a typical power washing job at $194 to $317, with a low-to-high range of $125 to $450. The Midlothian power washing cost guide breaks those figures down by service and explains what pushes a quote up or down.
 
-"We ask owners to look hard at where their business depends on them, so it seemed only fair to take it ourselves," said Alex McFarland, Partner at The McFarland Group. "The answer was a little uncomfortable. New clients were coming to us through a handful of relationships, which is the same kind of dependence we help clients reduce."
+Why Midlothian Homeowners Struggle to Price Power Washing
 
-What the score showed
+Published figures are hard to apply to a specific house in this part of Chesterfield County. Richmond-area cost guides put house washing at $300 to $700, and each guide assumes a different home size. Many Midlothian homes are two-story Colonials of about 2,500 square feet, finished in vinyl, stucco, or Dryvit, with tree cover that leaves shaded walls prone to mildew. Spring adds a heavy coat of pollen: the Richmond metro ranked 14th of 100 cities in the Asthma and Allergy Foundation of America's 2026 Allergy Capitals report. Method matters too. The Asphalt Roofing Manufacturers Association warns that high-pressure washing is likely to damage asphalt roofing, so a roof job priced as a basic wash may not be the same job at all. That leaves homeowners with little to go on when deciding whether a quote fits their house.
 
-New business sat with a few people. On the Index, a top score on new business describes a firm where clients arrive through a system that runs on its own, independent of any one person. TMG was well short of that. If the people who bring in new work step back, the pipeline steps back with them, and a buyer or successor has to price that risk.
+What the Guide Shows Midlothian Homeowners
 
-The partners didn't agree. Scores varied among TMG's own partners, and the founder saw a more transferable firm than some of the partners did. Each partner was answering from their own seat. TMG says this is why it asks every owner of a business to take the Index before it interprets any single score.
+The guide closes that gap with a side-by-side table that sets market ranges next to the company's starting prices. House washing starts at $265, roof cleaning at $400, and driveway, patio, deck, and fence cleaning at $150 each. Concrete and paver sealing start at $300. The guide identifies square footage and siding type as the main drivers of a house washing price and notes that stucco and Dryvit need a stronger cleaning mix than vinyl. It also includes an online calculator that totals starting prices for the services a homeowner selects, with the exact price sent by email after the company measures the property online.
 
-The gap was not the typical one. The first issue of the Index found that owners hand off operations, client relationships and even sales before they let go of deciding what the business does next. TMG's own gap was in new business, a step most owners in the Index had already taken.
+Reyco Pressure Washing and Sealing on What Midlothian Homeowners Ask Most
 
-What the firm changed
+The company's founder said the guide is meant to answer the price question before a homeowner calls.
 
-A goal it could reach. Rather than aim for the top score, TMG set out to move from a two to a three on new business, which for the firm means every partner is regularly in conversation with existing clients and with people who already know the firm. That goal is now a standing topic in the partners' weekly leadership meeting.
+"Most people have already seen prices online that are all over the map, and they want to know what's fair. Putting our starting prices next to those ranges answers that up front. Then we measure the house, look at the siding, and email the exact number, so there's no guessing on wash day," said Anthony Reyes, Founder, Reyco Pressure Washing & Sealing.
 
-Calls to people who already know the firm. Partners began calling clients they had not spoken with in some time, without pitching services. One partner made two of those calls in a single day. In both, the client raised a challenge they were working through and asked to keep talking.
+Where Midlothian Homeowners Can Learn More
 
-The same start for every client. TMG now begins each client relationship with a structured review of the business, the owner's goals, the range of value and the realistic paths forward. The firm says the consistency also makes it easier to bring new advisors in, because the work no longer depends on how one partner prefers to do it.
+More information about the company and the communities it serves is available on their website below, and the company posts updates for Midlothian-area homeowners on the Reyco Pressure Washing and Sealing Facebook page.
 
-"A step you can reach and keep builds more value than a leap you can't sustain," McFarland said. "That's what we tell owners, and it's the plan we're following ourselves."
+About Reyco Pressure Washing & Sealing
 
-The full account is at https://www.themcfarlandgroup.com/blog/scoring-our-own-firm-tvi. The partners also discuss it on two episodes of the firm's podcast, What Transfers: "What We Learned Applying the TVI to Our Own Business" and "How We Are Raising Our Own Transferable Value." Owners can take the Index, which takes about four minutes, at transferablevalueindex.com.
+Reyco Pressure Washing & Sealing is a locally owned exterior cleaning and sealing company based in Midlothian, Va. Founded in 2001, it serves Midlothian and about 20 miles around, including Henrico, Richmond, Chester, Powhatan, Short Pump, and Glen Allen. Services include soft wash house and roof cleaning, concrete, deck, and gutter cleaning, and concrete and paver sealing.
 
-About The McFarland Group
+ [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/jEbtv4UXEcZwWJBHQlaud4iH9SL0K0fv6rHmvG2v.png) [](https://www.reycosolutions.com/) Contact Information:
 
-The McFarland Group is an advisory firm based in Omaha, Nebraska, founded by Byron McFarland. The firm has guided over $3 billion in business value through more than 200 ownership transitions over two decades. It works with owners of closely held businesses on M&A advisory, selling a business to management, and performance equity compensation for key leaders. The firm's guiding idea is simple: Go Boldly. Learn more at themcfarlandgroup.com.
-
-Media contact: Alex McFarland · admin@themcfarlandgroup.com · (402) 891-2300 · 4601 Catalyst Court, Suite 3055, Omaha, NE 68106
-
- [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/Q2me4RjZgNqSeL0LPCf9Icug00Eo94PEd47IwFQZ.png) [](https://www.themcfarlandgroup.com) Contact Information:
-
- The McFarland Group
+ Reyco Pressure Washing & Sealing
 
  
 
-4601 Catalyst Court, Suite 3055  Omaha, NE 68106United States
+4006 Greyhound CT  Midlothian, VA 23112United States
 
- Alex McFarland +1-402-891-2300 https://www.themcfarlandgroup.com 
+ Anthony Reyes (804) 338-6763 https://www.reycosolutions.com/
+
+ 
+
+ Original Source:  https://www.reycosolutions.com/press/ 
 
 ---
 
-[Original/Source Press Release](https://mediawiretoday.com/the-mcfarland-group-puts-its-own-firm-through-the-transferable-value-index-457789)
+[Original/Source Press Release](https://mediawiretoday.com/reyco-pressure-washing-and-sealing-publishes-prices-as-midlothian-quotes-vary-457796)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/advisory-firm-scores-itself-on-transferable-value-index-finds-new-business-gap/aa9064b668f115d69e2df8d489a9bd07) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/reyco-pressure-washing-publishes-2026-midlothian-cost-guide/906915f9017e360bd573be02a8d763e6) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/midlothian-pressure-washing-prices-vary-widely-new-guide-aims-to-clarify-costs-for-homeowners)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/reyco-pressure-washing-publishes-midlothian-price-guide-as-local-quotes-diverge)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/reyco-pressure-washing-publishes-transparent-pricing-as-midlothian-homeowners-face-conflicting-quotes)
+
+Pickup - [https://news.districtofcolumbia.com/curated](https://news.districtofcolumbia.com/curated/reyco-pressure-washing-publishes-transparent-pricing-as-midlothian-quotes-vary-widely)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/reyco-pressure-washing-publishes-transparent-pricing-as-midlothian-homeowners-face-conflicting-quotes)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/15/lime886q.webp)
+![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/15/glowGnNy.webp)
