@@ -1,198 +1,196 @@
-# BFCH Announces Corporate Actions, Transition to UNLOCKD, Inc. and Next Phase of Strategic Growth
+# Voyageur Pharmaceuticals Announces Pre-Feasibility Study for Frances Creek Barium Contrast Project, With After-Tax NPV (8%) of C$1,031.4 Million, IRR 105%
 
-Corporate Name Change, New Trading Symbol UNLD and Capital Restructuring Position the Company to Advance Its Strategy of Building a Diversified International Health, Wellness and Human Optimization Platform
+CALGARY, ALBERTA - December 16, 2026 (NEWMEDIAWIRE) - Voyageur Pharmaceuticals Ltd. (TSXV: VM; OTC: VYYRF) (“Voyageur” or the “Company”) announces the results of a Pre-Feasibility Study (“PFS”) prepared in accordance with National Instrument 43-101 – Standards of Disclosure for Mineral Projects (“NI 43-101”) for its Frances Creek Barium Contrast Project (the “Project”) which will be filed on SEDAR+ within 45 days of the date of this news release. The PFS evaluates an integrated plan in which barite quarried at Frances Creek, British Columbia, is concentrated on site, upgraded to 98.3% barium sulphate (“BaSO4”) and manufactured into finished oral barium contrast products at a proposed facility to be located in Texas or Oklahoma (site selection is currently being evaluated). The economics are driven mainly by sales of the finished products.
 
- LANCASTER, PA - December 16, 2026 (NEWMEDIAWIRE) - BitFrontier Capital Holdings, Inc. (OTCID: BFCH) (OTCID: BFCHD), doing business as UNLOCKD Inc. ("UNLOCKD" or the "Company"), today announced that its corporate name change, trading symbol change and reverse stock split were published on FINRA's Daily List on December 15, 2026, with a scheduled market effective date of December 16, 2026.
+ Study outlines 12-year integrated barite-to-finished-product plan with estimated initial capital of C$48.8 million and after-tax payback of approximately 1.9 years
 
- The corporate actions represent an important milestone in the Company's ongoing transformation and reflect management's commitment to establishing a corporate and capital markets foundation capable of supporting its long-term growth objectives.
+ All figures are in Canadian dollars (“C$”) unless otherwise stated. The study’s economic model is in US dollars; US-dollar figures have been converted at the model’s exchange rate of US$0.71 = C$1.00 (C$ = US$ ÷ 0.71) and rounded to the nearest C$0.1 million (C$0.01 million for capital lines). Figures may not sum due to rounding.
 
- The corporate actions include:
+ Economic results (base case, after-tax)
 
- * Corporate Name: BitFrontier Capital Holdings, Inc. to UNLOCKD, Inc.
-* New Trading Symbol: UNLD
-* Reverse Stock Split: 1-for-4,000
-* New CUSIP: 09174L203
-* Pre-Split Common Shares Outstanding: 2,981,241,595
-* Estimated Post-Split Common Shares Outstanding: Approximately 745,311, subject to final transfer agent reconciliation.
+ * After-tax NPV of C$1,031 million at an 8% discount rate, based on the assumed finished-product prices used in the PFS.
+* After-tax internal rate of return (“IRR”) of 104.9% (pre-tax 125.1%).
+* After-tax payback of approximately 1.9 years from the start of production (undiscounted).
+* Life-of-project gross margin of approximately 74.7% (gross revenue of C$3,957.8 million less direct production costs of C$999.9 million), ranging from 63.9% to 77.5% by year. Direct production costs comprise mining, concentrate shipping, concentrate upgrading, pharmaceutical production and purchased BaSO4; excluding general and administrative costs, royalties, depreciation and taxes. After general and administrative costs and royalties, the operating margin is approximately 73.8%.
+* Secondary (pre-tax): NPV of C$1,365.1 million at an 8% discount rate.
 
- In accordance with customary market procedures, the Company's trading symbol is expected to temporarily include a "D" suffix for approximately 20 business days following the effective date.
+ “Completing the Pre-Feasibility Study for Frances Creek is an important step for Voyageur and our Earth to Bottle strategy,” said Brent Willis, President andCEO of Voyageur. “The study outlines a vertically integrated quarry-to-bottle project with an after-tax NPV (8%) of C$1,031 million, an after-tax IRR of 105%, a 74.7% life-of-project gross margin, and an estimated 1.9-year payback on C$48.8 million in initial capital. Those economics reflect the cost advantage of controlling our own high-purity pharmaceutical-grade barite supply through to finished contrast media products. With the Pre-Feasibility Study complete, our focus now turns to finalizing our U.S. manufacturing site selection, advancing detailed engineering and permitting, and moving Frances Creek toward commercial production.”
 
- The estimated post-split common shares outstanding do not represent the Company's fully diluted capitalization or account for potential future issuances or conversions of outstanding securities.
+ Mineral Resource Estimate
 
- Why the Company Is Restructuring Its Capital Structure
+ The 2026 Mineral Resource Estimate is based on the same block model as the previous estimate, as no additional drilling or mining has been conducted since the original estimate. Click here to see the updated Mineral Resource Estimate reflects a revised optimized pit shell resulting from updated mining, processing and economic assumptions developed for the 2026 Pre-Feasibility Study.
 
- When new management assumed control of the Company in July 2025, it identified several fundamental objectives: restructure the Company's legacy obligations, establish a new strategic direction, optimize its capital structure, pursue growth-oriented acquisitions and work toward positioning the Company for higher-tier market eligibility.
+ 1. The Mineral Resource Estimate, with an effective date of December 15, 2026.
 
- Management initially intended to implement the corporate actions in July 2026. However, after considering shareholder feedback and the Company's ongoing Regulation A capital formation efforts, management elected to defer implementation.
+ 2. The independent QP for this resource estimate is Yann Camus, P.Eng., SGS Geological Services.
 
- Over the subsequent nearly five months, the Company continued advancing its business strategy, pursuing acquisitions, expanding commercial opportunities and evaluating alternatives to support its long-term capital requirements.
+ 3. The base case is reported at a cut-off grade of 10 % BaSO4.
 
- Despite these efforts, the Company's existing capital structure and prevailing trading environment continued to present meaningful challenges to its broader strategic objectives.
+ 4. Open pit mineral resources are reported at a base case cut-off grade of 10 % BaSO4 within a conceptual pit shell. Cut-off grades are based on a barite price, barite mining and processing recovery and mining and processing cost.
 
- Management ultimately determined that further postponement was not in the best long-term interests of the Company and its shareholders.
+ 5. The mineral resources are presented in-situ and without dilution.
 
- With nearly three billion common shares outstanding immediately prior to the reverse split, the Company's capital structure reflected both its historical capitalization and subsequent transactions undertaken during its transformation.
+ 6. Block fraction was applied to the mineral resources.
 
- Additionally, securities trading at sub-penny price levels can encounter limitations associated with brokerage platform accessibility, investment eligibility criteria, institutional participation and the ability to pursue higher-tier market opportunities.
+ 7. Mineral resources that are not mineral reserves do not have demonstrated economic viability. The quantity and grade of reported Inferred Resources in this Mineral Resource Estimate are uncertain in nature and there has been insufficient exploration to define these Inferred Resources as Indicated or Measured. However, based on the current knowledge of the deposits, it is reasonably expected that the majority of Inferred Mineral Resources could be upgraded to Indicated Mineral Resources with continued exploration.
 
- At a trading price of $0.0001 per share, a movement of just $0.0001 represents a 100% increase in the quoted share price. Such pricing increments can create an inefficient trading environment that bears little relationship to incremental changes in the underlying business.
+ 8. This Resource Estimate has been prepared in accordance with CIM definition standards (2014).
 
- The reverse stock split is intended to address certain structural limitations and establish a more appropriate foundation for the Company's anticipated growth, capital formation and strategic transaction activities.
+ 9. The density used for each block is based on grade and the following formula: 2.828+(0.0000009404*(BaSO4)3) - (0.000030963*(BaSO4)2) + (0.010623107* BaSO4)
 
- A reverse stock split does not, in and of itself, increase the intrinsic value of a company, generate revenue or improve operating performance. Those outcomes must be earned through business execution.
+ 10. A variable BaSO4 capping grade was used by removing 10% of the grade on assay with lengths >5 m and resulting in an overall reduction of 5% of the barite content.
 
- "Our objective is not simply to change the price at which our stock trades. Our objective is to build a substantially larger business," said John P. Gorst, Chief Executive Officer of UNLOCKD. "We listened to our shareholders and provided the existing capital structure additional time. Ultimately, management has a responsibility to make decisions based on what we believe will best serve the long-term interests of the Company and all of its shareholders. That responsibility extends beyond near-term market sentiment."
+ 11. Total may not add due to rounding.
 
- Both Mr. Gorst and Dr. Jordan P. Balencic, Chairman and Chief Science Officer of UNLOCKD, are shareholders of the Company and have a direct economic interest in its long-term success.
+ Click here to see the Mining Reserves
 
- "Management's interests are directly tied to the future of this business," added Dr. Balencic. "We are shareholders ourselves. We understand the concerns surrounding corporate actions of this nature, but we must also consider what the Company needs to become over the next several years, rather than making decisions solely around its current trading environment. Our responsibility is to build and protect the long-term potential of this enterprise."
+ 1. The effective date of the Frances Creek Reserve estimate is December 15, 2026.
 
- From Asset Acquisition to Commercial Scale
+ 2. Mineral Reserves are included within the estimated Mineral Resources. Mineral Reserves are reported on a diluted and recovered basis.
 
- Since the Company's strategic transformation began in July 2025, UNLOCKD has completed three acquisitions that collectively establish the foundation of its consumer packaged goods ("CPG") portfolio:
+ 3. The Mineral Reserve estimate was prepared by Mr. William van Breugel, P.Eng., who is a Qualified Person as defined by NI 43-101.
 
- * EVERMIND™ – A pre-revenue functional wellness platform with proprietary intellectual property and product development assets positioned for commercialization.
-* Ancient Extracts USA – A commercialized, revenue-generating functional mushroom and botanical wellness business with an expanding portfolio of products and distribution opportunities.
-* 1ENERGY™ – An established functional energy brand with acquired intellectual property, formulations and brand assets positioned for relaunch.
+ 4. Mineral Reserves are based on Barium Sulphate (98.3% USP) prices of $8,592 per tonne.
 
- Each business represents a different stage of commercial development, providing UNLOCKD with opportunities to generate existing revenue, commercialize acquired intellectual property and relaunch established consumer brands.
+ 5. Overall process recovery of mined Barite to Pharmaceutical grade Barium Sulphate is 83%.
 
- Management's objective is not to operate these businesses as isolated entities. Rather, the Company intends to develop shared commercial infrastructure capable of supporting multiple brands through centralized expertise in product development, sourcing, manufacturing, branding, digital commerce, customer acquisition, distribution and technology-enabled operations.
+ 6. The estimate of Mineral Reserves may be materially affected by environmental, permitting, legal, title, taxation, socio-political, marketing, or other relevant issues. The Mineral Reserve Estimate is not a guarantee of economic viability.
 
- This approach is designed to create operational efficiencies while establishing a scalable framework for integrating additional businesses into the UNLOCKD portfolio.
+ 7. A mine design cut-off grade of 10% BaSO4 (in situ) was applied to the pit limits.
 
- Ancient Extracts UK: A Potential Accelerator for International Growth
+ 8. The open pit recovery factor is 95%.
 
- The Company's proposed acquisition of Ancient Extracts UK represents a particularly important component of its growth strategy.
+ 9. The Mineral Reserve estimate assumes 5% mining dilution.
 
- Ancient Extracts UK has developed a commercially validated business model supported by recurring subscription revenue, attractive reported gross margins, established customer acquisition capabilities, repeat purchasing behavior and a growing portfolio of functional wellness products.
+ 10. Totals may not sum due to rounding.
 
- Management believes the business possesses several of the fundamental operating characteristics necessary to support meaningful commercial expansion, including attractive unit economics, customer retention, established digital commerce infrastructure and opportunities for geographic and product portfolio expansion.
+ Project and Production
 
- UNLOCKD believes the potential acquisition represents substantially more than the addition of another revenue-generating business.
+ * Open-pit quarry: 153,333 tonnes of mineralized material mined over a 12-year project life at an average diluted grade of 33.7% BaSO4 (approximately 51,660 tonnes of contained BaSO4), with 2,398,266 tonnes of waste (strip ratio 15.6:1).
+* On-site sorting and gravity concentration producing 68,446 tonnes of concentrate at 73.8% BaSO4, shipped to the processing facility and upgraded to an estimated 42,687 tonnes of 98.3% BaSO4. The plan also includes 5,000 tonnes of purchased 97.5% BaSO4.
+* Manufacture of an estimated 386.3 million bottles of six finished contrast products over the project life. All projected revenue is from finished products; about 10.5% is from products made with purchased BaSO4 rather than Frances Creek material.
 
- It represents an opportunity to accelerate the development of the Company's broader commercial infrastructure and establish a replicable operating model that can be applied across its existing and future CPG businesses.
+ Costs
 
- The companies have already begun certain operational integration initiatives, including integration of their Shopify commerce platforms and efforts toward unified Amazon operations, ahead of the proposed acquisition.
+ * Estimated initial capital of C$48.8 million (Year -1 and Year 1), including C$9.2 million of contingency (25%; estimate class). Sustaining capital, including closure, of C$6.12 million.
+* Life-of-project operating costs of C$1,027.3 million plus royalties of C$9.5 million; total operating costs including royalties of C$1,037 million.
 
- If successfully completed, the acquisition could provide UNLOCKD with an established international operating platform through which the Company could introduce additional products, expand distribution, leverage existing customer relationships and pursue growth opportunities across multiple geographic markets.
+ Integrated-economics caution: All projected revenue derives from finished contrast products that the Company has not yet manufactured at the proposed facility. Voyageur is pursuing approval for its barium contrast products; there is no assurance of approval or of its timing. Sales also depend on market acceptance and financing. About 10.5% of projected revenue relies on purchased barium sulphate, not Frances Creek material. The PFS does not include separate sales, marketing, distribution or regulatory-approval costs. Voyageur will require additional financing to advance the Project. There is no assurance it will be obtained.
 
- "Ancient Extracts UK represents the type of business we believe can materially accelerate our commercial development," said Mr. Gorst. "Its operating model, customer economics and established infrastructure are particularly attractive to us because their potential applications extend well beyond the Ancient Extracts brand itself. We see an opportunity to leverage these capabilities across a much broader portfolio of consumer wellness products."
+ Revenue and Key Assumptions
 
- The proposed acquisition remains subject to customary due diligence, definitive documentation, applicable financing requirements, financial audit requirements and other closing conditions. Ancient Extracts UK is not currently a consolidated subsidiary of UNLOCKD.
+ Revenue in the economic analysis is from sales of finished barium contrast products, at assumed FOB United States prices. Product-level prices are commercially sensitive and are not disclosed in this news release; they are study assumptions, not forecasts. Click here to see the Gross revenue by product is set out below. Sale of the finished products requires regulatory approvals outside Canada.
 
- Acquire. Optimize. Scale.
+ * Discount rate: 8%. NPV discounts annual end-of-period cash flows, with the first (Year -1) cash flow discounted one full period.
+* Currency: the economic model is in US dollars and its Canadian-dollar inputs are converted at US$0.71 = C$1.00. This release presents all model figures in Canadian dollars at the same rate (C$ = US$ ÷ 0.71). Amounts that are Canadian-dollar inputs in the model (quarry royalties, closure, permitting and study allowances) are shown at their original C$ values and are not converted twice.
+* Taxes: Canadian federal income tax at 15% and Alberta provincial corporate tax at 9% of taxable income, as modelled; tax depreciation at 10% declining balance.
+* Royalties: The project is subject to a 3.5% sales royalty held by previous claim owners. The PFS deducts the royalty as calculated on recovered BaSO4 valued at C$8,592 per tonne. Other royalties: a third-party payment of C$10,000 per Year, and C$2 per tonne of mineralized material thereafter. A British Columbia quarry royalty of C$0.15 per tonne.
+* Purchased feed: 5,000 tonnes of 97.5% BaSO4 at C$8,592 per tonne in Years 3 and 6, when no quarry material is processed.
 
- A fundamental component of UNLOCKD's acquisition strategy is the identification of businesses that possess attractive underlying assets, commercially validated products or established customer relationships but have not yet achieved their full commercial potential.
+ Click here to see the Summary of Key Results
 
- Management believes that building a successful consumer brand does not necessarily require developing every product, formulation or business from inception.
+ Study Scope and Basis
 
- Across the consumer health and wellness industry, promising businesses frequently encounter growth limitations resulting from insufficient capital, fragmented distribution, limited marketing capabilities, operational inefficiencies or a lack of infrastructure necessary to support expansion.
+ The study evaluates an integrated project. It covers quarrying of barite at Frances Creek, British Columbia; on-site crushing, screening and gravity/sorting concentration; and transport of concentrate by truck and rail to a future Texas or Oklahoma contrast media manufacturing facility. Upgrading by grinding, gravity separation and acid washing to 98.3% BaSO4; and manufacture, packaging and sale of finished barium contrast products at a planned plant at that location. Because revenue is from finished pharmaceutical products, the results depend on product pricing, regulatory approval, market acceptance and manufacturing performance as well as on the mineral project.
 
- A business generating $500,000 in annual revenue, for example, may possess substantially greater commercial potential than its current revenue profile suggests. Its limitations may be operational or financial rather than a reflection of underlying consumer demand.
+ According to the U.S. Geological Survey (Mineral Commodity Summaries 2026, Barite), U.S. net import reliance for barite was above 75% in 2021–2025. Voyageur intends to develop a North American source of barium sulphate for its products.
 
- UNLOCKD intends to identify opportunities where its infrastructure, expertise, technology and access to strategic resources can help address these limitations.
+ Mining and Production Schedule
 
- The Company's strategy can be summarized in three principles:
+ The mine plan uses drill-and-blast open-pit mining of two zones (A Zone and B Zone) with truck haulage. No quarry material is mined in Years 3 and 6; purchased 97.5% BaSO4 supplies the plant in those years. Click here to see The annual schedule from the financial model summarised.
 
- Acquire. Identify businesses, brands, intellectual property and technologies with attractive underlying fundamentals and meaningful growth potential.
+ Processing
 
- Optimize. Apply operational expertise, shared infrastructure, technology-enabled efficiencies, improved customer acquisition strategies and expanded commercial capabilities.
+ Concentration at site uses crushing, screening and Allgaier (Mogensen) gravity sorting, with XRT sorting of part of the Year 1 feed. At the processing facility, concentrate is ground and micronized, upgraded by gravity tables and acid washed with hydrochloric acid to 98.3% BaSO4. Key model recoveries: sorting recovery 97%, gravity table recovery 90%, chemical recovery 97%. The updated capital estimate provides for a contrast-product mixing and bottle filling line (bottles purchased rather than moulded on site), a V-Gas granulation and sachet line, and pharmaceutical clean-room and utility systems.
 
- Scale. Pursue revenue growth through product expansion, recurring revenue models, broader distribution, geographic expansion and disciplined reinvestment.
+ Infrastructure, Environment and Permitting
 
- As the Company's commercial infrastructure matures, management believes this framework could become increasingly valuable in evaluating, integrating and developing additional acquisition opportunities.
+ Site infrastructure is planned to be minimal, as mining will be contractor based with operations from May to November of each year, and all equipment removed to an off-site storage location at the end of each season.
 
- Rather than repeatedly building businesses from the ground up, UNLOCKD intends to establish capabilities that can be deployed across multiple businesses.
+ No on site storage for fuel or explosives is envisioned, with regular deliveries of supplies provided by the contractor. Site power will be limited to operating the sorting machine, while on site crushing and screening will use diesel powered equipment. An on site office and wash car facility (trailer mounted) will be provided by the contractor. It is assumed that initial waste production will be crushed to provide an upgraded road surface to the village of Radium Hot Springs (less than 60 km from site) facilitating personnel and emergency response access.
 
- Beyond Consumer Packaged Goods: Building a Diversified Health and Wellness Enterprise
+ There will be no on-site tailings storage, all sorted material; will be backfilled into the mine waste pile and the A Zone Pit.
 
- While consumer packaged goods represent an important component of UNLOCKD's current portfolio, the Company's long-term strategic vision extends considerably beyond traditional consumer products.
+ The Corporation is currently applying for a Multi Year Area Based permit to extract up to 1,000 tonnes per year from each zone as an exploration bulk sample to test the assumptions in the PFS. Costs and revenues for this program are included in the PFS.
 
- UNLOCKD is focused on the convergence of consumer health, functional wellness, longevity, human optimization and emerging health technologies.
+ The capital estimate includes a C$750,000 permitting allowance and a C$750,000 closure allowance.
 
- Management believes these interconnected markets present opportunities to build a diversified enterprise encompassing complementary products, services, technologies and operating businesses.
+ Click here to see the Capital Costs
 
- The Company intends to evaluate opportunities across several areas, including:
+ Click here to see the Operating Costs
 
- * Functional nutrition, beverages and consumer wellness products.
-* Longevity and human optimization.
-* Preventive health and technology-enabled wellness solutions.
-* Wellness centers and complementary service-based businesses.
-* Emerging health technologies and innovative intellectual property.
-* Strategic acquisitions, licensing arrangements and commercial partnerships.
+ Corporate head-office costs are not included in operating costs.
 
- An important element of this broader strategy is the Company's ongoing exploration of a strategic combination with Next10, Inc. (OTC: NXTN).
+ Economic Analysis and Sensitivity
 
- Management believes a successfully structured transaction could expand the Company's access to complementary wellness assets, strategic resources, operating capabilities and additional opportunities beyond its existing consumer products portfolio.
+ Base-case cash flow: gross revenue of C$3,957.8 million, less operating costs and royalties, gives pre-tax operating cash flow of C$2,921.0 million. After capital of C$54.9 million, pre-tax undiscounted net cash flow is C$2,866.1 million. After Canadian federal income tax (C$432.5 million) and Alberta corporate tax (C$259.5 million), after-tax undiscounted net cash flow is C$2,174.1 million. Gross revenue less direct production costs of C$999.9 million gives a gross margin of C$2,957.9 million, or approximately 74.7% of gross revenue; after general and administrative costs (C$27.3 million) and royalties (C$9.5 million), the operating margin is approximately 73.8%. For comparison, the 2022 PEA reported operating gross margins averaging 75% over that project.
 
- The Company intends to continue advancing discussions with Next10 while maintaining its objective of remaining a separately publicly traded enterprise.
+ The base case gives an after-tax IRR of approximately 105% (pre-tax 125.1%), on the assumptions and subject to the cautions in this news release.
 
- No assurance can be given that a definitive transaction will be completed or that any contemplated benefits will be realized.
+ Click here to see the After-tax NPV sensitivity at 8% (C$ million), ±20%
 
- "We are building UNLOCKD with a long-term perspective," said Dr. Balencic. "Our ambitions extend well beyond operating a collection of emerging consumer brands. We intend to develop a diversified international health and wellness platform capable of acquiring, developing, commercializing and scaling products, technologies and businesses across multiple markets. Today's corporate actions are one component of that much larger strategy."
+ The after-tax NPV is most sensitive to revenue, which reflects both product prices and sales volumes.
 
- Looking Ahead: From Building the Foundation to Accelerating Growth
+ A 10% change in revenue changes after-tax NPV by about C$147.3 million at 8%; a 10% change in operating costs by about C$39.3 million; and a 10% change in capital costs by about C$4.3 million. About 56% of the after-tax NPV at 8% comes from Years 9 to 12.
 
- With the Company's corporate identity now aligned with its strategic direction, management intends to concentrate its efforts on advancing commercial operations, executing strategic transactions and developing the infrastructure necessary to support a substantially larger enterprise.
+ Click to see Figure 1: After-tax NPV (8%) sensitivity (C$ millions). Change in after-tax NPV at an 8% discount rate for ±10% and ±20% changes in revenue, operating costs and capital costs, each varied independently. Base case C$1,031 million.
 
- Key strategic priorities moving forward include:
+ Click to see Figure 2: After-tax IRR sensitivity. Change in after-tax IRR for the same changes in revenue, operating costs and capital costs. Base case 105.0%. IRR values are calculated from the cash flows of the PFS economic model’s sensitivity analysis.
 
- * Advancing the proposed acquisition and operational integration of Ancient Extracts UK.
-* Expanding revenue-generating operations and distribution opportunities within Ancient Extracts USA.
-* Advancing commercialization initiatives for EVERMIND.
-* Preparing for the commercial relaunch of 1ENERGY.
-* Advancing strategic brand licensing and commercial partnership opportunities.
-* Continuing to develop the proposed strategic relationship with Next10.
-* Evaluating additional acquisition opportunities across consumer health, longevity, human optimization and complementary wellness markets.
-* Pursuing capital formation, financial reporting and corporate development initiatives necessary to support long-term growth.
+ Comparison with the 2022 Preliminary Economic Assessment
 
- Management believes the progress achieved since July 2025 has established a foundation from which the Company can pursue increasingly meaningful commercial and strategic opportunities.
+ The Corporation's January 11, 2022 PEA reported, in Canadian dollars, an after-tax NPV (8%) of C$344 million (pre-tax C$464 million), an after-tax IRR of 137% (pre-tax 168%), total capital of C$36.4 million and an initial project horizon of 10 years. The PFS differs from the PEA in scope of integrated pharmaceutical manufacturing, production schedule and product mix, prices, capital and operating cost estimates, currency and tax basis. The PEA was preliminary in nature, and the PFS results supersede it.
 
- The Company's focus moving forward will be on translating that foundation into measurable operating performance, revenue growth, expanded commercial capabilities and sustainable enterprise development.
+ Next Steps
 
- Future growth initiatives may require additional financing and the issuance of equity or other securities, which may result in dilution to existing shareholders. Management intends to evaluate financing and acquisition opportunities in the context of their potential contribution to long-term enterprise value.
+ With the PFS complete, Voyageur is advancing the Multi-Year Area-Based exploration permit application for Frances Creek, which is currently under review with the Ministry of Mining and Critical Minerals, the Ministry of Environment and Parks, the Ktunaxa Nation Council, Akisq’nuk First Nation, and Shuswap Band. Work is ongoing to address remaining requirements, with the permit expected to be issued in the coming first or second quarter 2027. Once approved, the program will extract 1,000 tonnes of representative ore from each of the A Zone and B Zone cells for on-site field testing of Allgaier densimetric or XRT sorting to support dry processing, no tailings pond quarry planning, and to produce concentrate for shipment to Texas to commission and test the full upgrading circuit required for pharmaceutical-grade barium sulphate production.
 
- "Over the past 17 months, we have worked to transform the Company's strategic direction, assemble a portfolio of assets and establish relationships that we believe can support a much larger business," concluded Mr. Gorst. "The next phase is about putting those assets, relationships and capabilities to work. We have multiple initiatives underway, and we look forward to communicating our progress as meaningful milestones are achieved."
+ Qualified Persons
 
- 2025 was about restructuring the Company. 2026 was about building the foundation. 2027 will be about putting that foundation to work.
+ The PFS was prepared by William Van Breugel P.Eng, Yann Camus, P.Eng of SGS Geological Services, a division of SGS Canada Inc. and Jane Danoczi Engineer Licensee, each of whom is independent of the Corporation within the meaning of NI 43-101, and has an effective date of December 15, 2026. Each QP is responsible for the following sections of the technical report:
 
- About UNLOCKD, Inc.
+ * Yann Camus: Mineral Resource estimates, and QA / QC of those estimates
+* Jane Danoczi: Ore Sorting and Process Review
+* William van Breugel: overall responsibility for the report, Mineral Reserves, mine plan, capital and operating costs and financial analysis.
 
- UNLOCKD, Inc. is a publicly traded health and wellness company focused on building a diversified portfolio of businesses, brands and technologies at the intersection of consumer health, functional wellness, longevity and human optimization.
+ Technical Information
 
- Through strategic acquisitions, intellectual property development, commercial partnerships and technology-enabled operating infrastructure, UNLOCKD seeks to identify, optimize and scale businesses with meaningful long-term growth potential.
+ All technical information in this news release has been prepared under the supervision of Brad Willis, Chief Operating Officer, Professional Engineer in the Province of Alberta, who is the Company’s “Qualified Person” under National Instrument 43-101 Standards of Disclosure for Mineral Projects.
 
- The Company's current portfolio includes EVERMIND™, Ancient Extracts USA and 1ENERGY™.
+ About Voyageur Pharmaceuticals Ltd.
 
- For more information, visit www.unlockdinc.com.
+ Voyageur, a Canadian public company trading under the symbol VM on the TSXV, is developing barium and iodine Active Pharmaceutical Ingredients (API) and intends to offer high-performance, cost-effective imaging contrast agents. With a strategic focus on vertically integrating the barium and iodine contrast markets, Voyageur aims to become a key player by producing its own barium and iodine. Voyageur has developed five barium contrast products that have Health Canada licenses.
 
- Follow the Company's official account on X: @BFCHco.
+ Voyageur's business plan is set to generate cash flow by partnering with established third-party GMP pharmaceutical manufacturers in Canada thereby ensuring the validation of its products by regulatory agencies worldwide. As Voyageur solidifies its presence in the market, it plans to transition into a high-margin domestic manufacturer of radiology drugs, further expanding its revenue streams.
 
- Forward-Looking Statements
+ At the core of its operations, Voyageur owns a 100% interest in the Frances Creek barium sulfate (barite) project. Currently, the world’s pharmaceutical barium sulfate is almost entirely synthetically produced which management believes results in a less effective imaging quality product. Voyageur’s Frances Creek resource boasts a rare and high-grade mineral suitable for the pharmaceutical marketplace that Voyageur believes will replace the current products with higher quality lower cost imaging products.
 
- This press release contains forward-looking statements within the meaning of applicable securities laws. These statements include, but are not limited to, statements concerning the Company's capital structure, corporate development objectives, proposed acquisitions and strategic transactions, commercialization plans, revenue growth opportunities, operational integration, international expansion, capital formation, potential market eligibility and anticipated future business performance.
+ Voyageur's ambitious vision is to become the first vertically integrated company in the radiology contrast media drug market. By controlling all primary input costs, from the sourcing of raw materials to final production, Voyageur intends to ensure quality and cost efficiency. With its approach, it embodies the motto of "Earth to Bottle," highlighting Voyageur's commitment to responsible sourcing and manufacturing practices.
 
- Forward-looking statements are based on management's current expectations, estimates and assumptions and are subject to significant risks and uncertainties that could cause actual results to differ materially from those expressed or implied. These risks include, among others, the Company's ability to obtain sufficient financing, complete proposed acquisitions and strategic transactions, successfully integrate acquired businesses, commercialize products, achieve anticipated operating efficiencies, manage dilution, satisfy applicable regulatory and market requirements and execute its business strategy.
+ For further information, please contact:
 
- Historical operating performance of acquisition targets is not necessarily indicative of future results. There can be no assurance that the corporate actions will result in increased shareholder value, improved liquidity, institutional investment or eligibility for any higher-tier trading market.
+ Brent Willis, President and CEO – Brent@vpharma.ca
 
- The Company undertakes no obligation to update forward-looking statements except as required by applicable law.
+ Ethan Mohan, Executive Vice President – Ethan@vpharma.ca
 
- Nothing contained in this press release constitutes an offer to sell or a solicitation of an offer to purchase any securities.
+ General inquiries: info@vpharma.ca – www.voyageurpharmaceuticals.ca – Toll-free (877) 456-6241
 
- Investor and Media Contact
+ Cautionary Note Regarding Forward-Looking Information and Future-Oriented Financial Information
 
- John P. GorstChief Executive OfficerUNLOCKD Inc.John.gorst@unlockdinc.comUNLOCKDinc.comOTCID: BFCHD
+ This news release contains “forward-looking information” within the meaning of applicable Canadian securities laws, and “future-oriented financial information” and “financial outlooks” (together, “FOFI”), including statements about the results of the PFS; NPV, IRR, payback, gross and operating margins and cash flows; capital and operating costs; production, recoveries and product volumes; assumed product prices and sales; royalties and taxes; the filing of the PFS on SEDAR+; permitting, financing, construction and regulatory approvals; and the Corporation's plans and next steps. Forward-looking information is based on assumptions that management and the QPs believe reasonable as of the date of this news release, including the assumptions described above, but is subject to known and unknown risks that may cause actual results to differ materially. Risks include: the preliminary nature of the PFS and of the cost estimates; the classification and confidence level of Mineral Resources; metallurgical recoveries and product quality; the ability to obtain regulatory approvals for the finished products and the timing and terms of any approval; market demand, market share and pricing for barium contrast products, which may be materially lower than assumed; the availability and cost of purchased BaSO4; financing, permits, land and construction capacity; manufacturing performance; exchange rates, inflation, tariffs and taxes; and the other risks in the Corporation's filings on SEDAR+. FOFI is provided to help readers understand the potential economics of the Project as studied and may not be appropriate for other purposes. Material assumptions include product prices, sales volumes and market share, recoveries, capital and operating costs, the US$0.71 = C$1.00 exchange rate used in the model and to convert its US-dollar figures to Canadian dollars, the 8% discount rate, taxes, royalties and permitting. The FOFI is provided to present the PFS results and may not be appropriate for other purposes; it was approved by management of the Corporation on December 15, 2026The economic analysis is not a forecast of the Corporation's revenue, earnings or cash flow. Readers should not place undue reliance on forward-looking information or FOFI. Except as required by law, the Corporation undertakes no obligation to update it.
+
+ Mineral Resources that are not Mineral Reserves do not have demonstrated economic viability.
+
+ Neither the TSX Venture Exchange nor its Regulation Services Provider (as that term is defined in the policies of the TSX Venture Exchange) accepts responsibility for the adequacy or accuracy of this release.
 
 View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/bfch-announces-corporate-actions-transition-to-unlockd-inc-and-next-phase-of-strategic-growth-7091972)
+[Original/Source Press Release](https://www.newmediawire.com/news/voyageur-pharmaceuticals-announces-pre-feasibility-study-for-frances-creek-barium-contrast-project-with-after-tax-npv-8-of-c-1-031-4-million-irr-105-7091979)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/unlockd-launches-new-ticker-unld-reverse-split-and-growth-strategy/e22e1583a1925262f4dc2b368c93ef8b) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/voyageur-s-frances-creek-pfs-c-1-03b-npv-105-irr/2bb1645cd57763ab5b6715993f92b8b2) 
 
  
 
@@ -200,4 +198,4 @@ View the original release on www.newmediawire.com
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/16/herbop5N.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/16/mintH5e_.webp)
