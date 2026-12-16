@@ -1,14 +1,18 @@
-# NetworkNewsBreaks – Streamex Corp. (NASDAQ: STEX) to Present at 29th Annual Needham Growth Conference
+# NetworkNewsBreaks – BTQ Technologies Corp. (NASDAQ: BTQ) (CBOE CA: BTQ) Signs Binding Term Sheet With DAOU DATA for South Korean Expansion
 
-Streamex (NASDAQ: STEX) announced that Co-Founder and CEO Henry McPhie and Chief Financial Officer Christine Plummer will present and host one-on-one investor meetings at the 29th Annual Needham Growth Conference, taking place Jan. 13-14, 2027. The presentation is scheduled for 11 a.m. ET on Jan. 13 and will be available to in-person and virtual attendees, with a webcast replay accessible for 90 days through the company’s investor relations website. Management will host in-person investor meetings Jan. 13 and virtual meetings Jan. 14.
+This article has been disseminated on behalf of BTQ Technologies Corp. and may include paid advertising.
 
- To view the full press release, visit https://nnw.fm/Xi6mT
+ BTQ (NASDAQ: BTQ) (CBOE CA: BTQ) announced a binding term sheet with DAOU DATA Co., Ltd. (KOSDAQ: 032190) to expand their collaboration and help South Korean financial institutions prepare for post-quantum cryptography (“PQC”). The proposed partnership includes exclusive South Korean distribution rights for MIMIQ(TM), a quantum emulation platform developed by BTQ subsidiary QPerfect, and minimum financial commitments totaling US$8.5 million across the second and third years.
 
- About Streamex Corp.
+ The companies plan to establish DDxBTQ, a Seoul-based joint venture that will develop a cybersecurity software-as-a-service (“SaaS”) platform using MIMIQ, with BTQ holding the right to acquire an ownership interest of up to 49.9%. A commercial rollout with a major Korean securities firm is targeted for the second quarter of 2027, although no agreement with that firm has been signed. The distribution arrangement, financial commitments and joint venture remain subject to definitive agreements, which the parties aim to execute by year-end 2026.
 
- Streamex Corp. (NASDAQ: STEX) is a technology and infrastructure company focused on the tokenization and digitalization of commodity real-world assets. Streamex delivers institutional-grade solutions that bridge traditional finance and blockchain-enabled markets through secure, regulated, and yield-bearing financial instruments.
+ To view the full press release, visit https://nnw.fm/y5jvn
 
- For more information, visit www.streamex.com
+ About BTQ
+
+ BTQ Technologies Corp. (Nasdaq: BTQ | Cboe CA: BTQ) is a quantum technology company focused on accelerating the transition from classical networks to the quantum internet. Backed by a broad patent portfolio and deep technical expertise, BTQ is developing a full-stack, neutral-atom quantum computing platform spanning hardware, middleware, and post-quantum security solutions for finance, telecommunications, logistics, life sciences, and defense.
+
+ NOTE TO INVESTORS: The latest news and updates relating to BTQ are available in the company’s newsroom at https://nnw.fm/BTQ
 
  About NetworkNewsWire
 
@@ -26,10 +30,10 @@ Streamex (NASDAQ: STEX) announced that Co-Founder and CEO Henry McPhie and Chief
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/networknewsbreaks-streamex-corp-nasdaq-stex-to-present-at-29th-annual-needham-growth-conference/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/networknewsbreaks-btq-technologies-corp-nasdaq-btq-cboe-ca-btq-signs-binding-term-sheet-with-daou-data-for-south-korean-expansion/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/streamex-ceo-and-cfo-to-present-at-needham-growth-conference/d50d3cbc138a2b94ffd9333dd86d5848) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/btq-and-daou-data-partner-to-bring-post-quantum-cryptography-to-south-korea/3b71397498fd18754ea5ce0d594f531b) 
 
  
 
@@ -37,4 +41,4 @@ Streamex (NASDAQ: STEX) announced that Co-Founder and CEO Henry McPhie and Chief
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/16/iconHQj_.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/16/milkGGrF.webp)

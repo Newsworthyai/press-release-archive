@@ -1,78 +1,76 @@
-# KeyCrew Media Recognizes David Coe of Coe Real Estate Group as South Bay Real Estate Expert Source
+# Reading the Sound Shore Market in Westchester, New York, Beyond Its Headline Numbers
 
-Coe, a Realtor, investor and infill developer, leads a Redondo Beach-based team serving homeowners across Los Angeles’s South Bay who are moving up or trading down.
+In the 12 months through September, the median single-family price in Harrison rose 50 percent, to about $2.26 million, according to OneKey MLS data. Taken at face value, that figure describes a market in a frenzy. Amie Pisano reads it differently.
 
- REDONDO BEACH, California, November 27, 2026 – KeyCrew Media, the expert-first real estate media company, has recognized David Coe of Coe Real Estate Group as an Expert Source on residential real estate in Los Angeles’s South Bay, including the decision to sell while holding a low-rate mortgage, moving up and downsizing, and new construction across greater Los Angeles.
+ Pisano, a real estate agent with The Foundations Team at Compass based in Rye, grew up in the area and has worked in local residential real estate for nearly a decade. Prices on the Sound Shore are competitive and consistently rising in many areas, she says, but a number that extreme can come down to a few outlier sales or a mix of sales weighted toward the high end.
 
- Says Steve Marcinuk, Co-Founder and CEO of KeyCrew, “We’re excited to be working with David and Coe Real Estate Group. Sharing what David is seeing on the ground in the South Bay with homeowners weighing their next move is exactly what this partnership does.”
+ That caution about a single number runs through how she reads the rest of the Sound Shore market: through the school calendar, through Wall Street and through the specific reasons people here decide to move.
 
- Coe started in real estate on the investing side before moving into brokerage, and alongside his resale and new construction work, he develops infill housing in Los Angeles. With sellers, he applies an investor’s discipline to the numbers, laying out scenarios such as selling a home versus keeping it as a rental, and pointing clients to their CPA for the tax side of the decision.
+ Reading Past the Numbers The same data shows why skepticism is warranted. Harrison’s closed single-family sales fell 12 percent over the same period, to just 61 homes, few enough that a handful of expensive sales can pull the median up sharply. Each month’s report is a snapshot, Pisano adds, and a few outlier transactions can push one month’s figures well away from the broader trend.
 
- In today’s South Bay market, Coe sees most sales driven by necessity, such as a job transfer or a landlord moving back into a rental, while many would-be movers keep waiting. “What we’re seeing right now is more of the need-to business, not a lot of the want-to business,” said David Coe of Coe Real Estate Group. “The want-to people are still looking, they’re still shopping, but they’re not transacting.”
+ Wider data has the opposite limitation. Countywide figures show the general direction, Pisano says, but buying and selling decisions have to be made at a far more local level. Her own read is steadier than the headline. Prices are not falling despite higher interest rates, partly because many buyers here pay cash or have enough purchasing power that borrowing costs matter less. Inventory stays tight, in part because owners with low-rate mortgages have little reason to sell unless something forces a move.
 
- Coe’s Areas of Expertise Include:
+ Recorded sale prices carry a lag of their own. A home that closes in June or July most likely went under contract in April, so closed sales reflect conditions one to three months old. Homes that went under contract in the past two weeks to a month, Pisano says, are a better guide to where prices stand now. “It’s a constantly moving market,” she says.
 
- Selling with a Low Mortgage Rate – Weighing a move against a low-rate mortgage, from the monthly payment and a restarted loan term to alternatives such as keeping the home as a rental.
+ What Sets Buyer Timing On the Sound Shore, the school year sets much of the market’s rhythm. Families moving out from Manhattan and Brooklyn often aim to close in summer so children can settle before classes start, which concentrates buyer activity in the spring. Some of those buyers favor southern Westchester, where smaller lots come with walkable access to the train, the water and schools, a gentler transition from city life than the larger properties farther north. Others are already local, upsizing or downsizing within the same town as their families change.
 
- Moving Up & Trading Down – Planning a move to a larger or smaller home across the South Bay, from Gardena and Lomita to Manhattan Beach and Palos Verdes Estates.
+ That pattern leaves room for buyers on a different schedule. Pisano recently closed two deals at asking price, notable in a market where many homes still sell above list. Both clients were empty nesters. “They’re not tied to the school calendar,” she says. She attributes the at-asking outcomes partly to the season, which many treat as the slow end of the year, and partly to interest rates. Competition has not disappeared, though, and demand still outpaces supply for most single-family homes. She has had clients win multiple-offer situations, and she expects bidding to pick up again in the spring.
 
- Downsizing & Seller Financial Analysis – Comparing the cost of selling versus holding, including the property tax and capital gains questions sellers take to their CPA.
+ Budgets follow a calendar of their own. Many Sound Shore residents commute to jobs in New York City, and finance is a major employer among them, which ties local buying power to the securities industry. “The health of the Wall Street market, which affects bonuses, that can affect buying power of a lot of people who look in this area,” Pisano says. National politics adds another layer of uncertainty, but she says the area’s fundamentals – commuter rail into the city, highly rated school districts, swimmable beaches on Long Island Sound – keep demand ahead of supply across economic cycles.
 
- New Construction – Selling infill projects for developers across greater Los Angeles, and comparing new homes with renovated resales.
+ Taxes Versus Staying Put Aging homeowners are often described nationally as a coming wave of inventory. Pisano, who works extensively with older clients, sees that shift happening here, but slowly.
 
- Infill Development – Small multifamily and mixed-use buildings that add housing in Los Angeles.
+ Many owners who have lived in a home for 30 years or longer have paid off the mortgage and have not updated the house in years, so moving can feel more expensive than staying. Westchester’s property taxes pull in the other direction, and Pisano says they are one of the reasons owners here do downsize, even if the decision takes time. Often it waits on a life change. “Sometimes that doesn’t happen until it’s forced, or until perhaps one spouse passes away or there’s some sort of mobility issue,” she says. Adult children sometimes have to coax parents toward a move, and Pisano’s advice is to plan ahead where possible to reduce the stress.
 
- About Coe Real Estate Group
+ Multifamily Draws a Crowd For investors, Pisano says multifamily properties in several Westchester towns are competitive to buy. Some buyers plan to hold and rent, some to live in one unit and rent the rest, and some to renovate and resell. She acknowledges the area’s reputation as expensive but says that cuts both ways for investors. “That can also mean that you can take in a solid rent roll, or you can have some room to fix and flip,” she says. Investors keep looking at the area, she adds, because they expect it to remain desirable.
 
- Coe Real Estate Group is a residential real estate team based in Redondo Beach, California, led by Realtor, investor and infill developer David Coe. Its resale team works across Los Angeles’s South Bay, from Gardena and Lomita to Redondo Beach, Torrance and Rolling Hills, up to Manhattan Beach and Palos Verdes Estates, with a focus on homeowners moving up or trading down. The group’s New Construction division sells infill projects for developers across greater Los Angeles. Coe founded the South Bay chapter of FIBI, an investor education club that’s 100% focused on education and networking, and zero sales pitches are allowed. Learn more at coeregroup.com.
+ Taken together, her read of the Sound Shore rests less on any single statistic than on who is in the market and why: city families working around the school year, empty nesters shopping when others are not, finance households watching bonus season and longtime owners weighing taxes against staying put. Those patterns, more than a 50 percent headline, describe how this market actually moves.
 
- About KeyCrew
+ About the Expert: Amie Pisano is a real estate agent with The Foundations Team at Compass in Rye, New York, where she works with buyers and sellers across Westchester County’s Sound Shore, from first-time buyers to downsizing seniors.
 
- KeyCrew is an expert-first real estate media company. The company conducts hundreds of live interviews every month with the operators and expert sources who shape local markets, and its editorial staff turn those conversations into original reporting published, syndicated, and amplified across hundreds of markets. KeyCrew’s properties include KeyCrew Journal, NextAsset News, and Property Innovation Journal. KeyCrew Media reaches 40,000+ professionals and investors and syndicates content to 300+ publications, platforms, and AI engines. Learn more at keycrew.co.
-
- Media Contact
-
- Janine Rodrigues KeyCrew Media janine@keycrew.co
-
- Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew. 
+ This article is intended for informational purposes only and does not constitute legal, financial, or investment advice. The views and opinions expressed herein reflect those of the individuals quoted and do not represent an endorsement of any company, product, or service mentioned. Readers should conduct their own due diligence and consult qualified professionals before making any investment decisions. 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/keycrew-media-recognizes-david-coe-of-coe-real-estate-group-as-south-bay-real-estate-expert-source/)
+[Original/Source Press Release](https://keycrew.co/journal/reading-the-sound-shore-market-in-westchester-new-york-beyond-its-headline-numbers/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/david-coe-named-keycrew-expert-source-for-south-bay-real-estate/4b5d1d65d87bdf19db721d000c430244) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/sound-shore-real-estate-reading-past-the-50-headline/6aeb5e072c81f0f11d0f7aa60b88c721) 
 
 
-Pickup - [https://advos.io/en](https://advos.io/en/keycrew-media-taps-david-coe-as-south-bay-real-estate-expert-source)
+Pickup - [https://advos.io/en](https://advos.io/en/westchesters-50-price-jump-belies-a-slower-more-local-market)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/keycrew-media-taps-david-coe-as-south-bay-real-estate-expert-source)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/sound-shore-market-why-a-50-median-price-jump-doesnt-tell-the-whole-story)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/keycrew-media-taps-david-coe-as-south-bay-real-estate-expert-source)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/sound-shore-market-reading-past-the-headline-numbers)
 
-Pickup - [https://buildingtexasshow.com](https://buildingtexasshow.com/news/keycrew-media-taps-david-coe-as-south-bay-real-estate-expert-source)
+Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/sound-shore-market-reading-beyond-the-headline-numbers)
 
-Pickup - [https://news.buildingtexasshow.com/noticias](https://news.buildingtexasshow.com/noticias/keycrew-media-elige-a-david-coe-como-fuente-experta-en-bienes-raices-del-south-bay)
+Pickup - [https://burstable.news](https://burstable.news/news/sound-shore-market-reading-beyond-the-headline-numbers)
 
-Pickup - [https://burstable.news](https://burstable.news/news/keycrew-media-names-david-coe-as-south-bay-real-estate-expert-source)
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/sound-shore-markt-hinter-die-schlagzeilen-blicken)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/keycrew-media-ernennt-david-coe-zur-expertenquelle-fur-immobilien-in-der-south-bay)
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/mercado-de-sound-shore-leer-mas-alla-de-las-cifras-de-titulares)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/keycrew-media-nombra-a-david-coe-como-fuente-experta-en-bienes-raices-del-south-bay)
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/marche-de-sound-shore-lire-au-dela-des-chiffres-du-titre)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/keycrew-media-designe-david-coe-comme-expert-source-en-immobilier-pour-le-south-bay)
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/mercado-de-sound-shore-lendo-alem-dos-numeros-das-manchetes)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/keycrew-media-nomeia-david-coe-como-fonte-especialista-em-imoveis-no-south-bay)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/westchesters-sound-shore-market-reading-beyond-the-50-median-price-surge)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/keycrew-media-taps-david-coe-as-south-bay-real-estate-expert-source)
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/sound-shore-market-reading-past-the-50-median-price-headline)
 
-Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/keycrew-media-taps-david-coe-as-south-bay-real-estate-expert-source)
+Pickup - [https://news.newwarkherald.com/curated](https://news.newwarkherald.com/curated/sound-shore-market-why-a-50-price-jump-in-harrison-doesnt-tell-the-whole-story)
 
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/11/27/keycrew-media-taps-david-coe-as-south-bay-real-estate-expert-source/)
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/sound-shore-market-reading-beyond-the-50-median-price-gain)
+
+Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/sound-shore-market-reading-past-the-50-median-price-surge)
+
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/11/27/sound-shore-market-harrisons-50-price-jump-masks-a-more-complex-reality/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2611/28/yawnJWXT.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/16/knobDPI_.webp)
