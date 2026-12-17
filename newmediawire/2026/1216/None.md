@@ -1,35 +1,36 @@
-# Kudelski Labs and Axelera AI Build Quantum-Ready Trust Into Titania Chiplets, Protecting AI Models From Silicon to Data Center
+# SCHWEIZER Expects Revenue and Profit to be at the Upper end of Its 2026 Annual Forecast and Provides an Initial Outlook for 2027
 
-* Axelera AI has integrated the Kudelski Secure Enclave (KSE3) into Titania, its third-generation chiplet-based AI inference architecture, giving every Titania chiplet its own hardware root of trust.
-* KSE3 is post-quantum ready, so the AI models, firmware and device identities that data center operators protect today stay protected as quantum computing matures.
+* Revenue and adjusted EBITDA expected to be at the upper end of the previous forecast ranges
+* Order book rises to over EUR 300 million
+* Very positive business outlook for 2027
 
- CHESEAUX-SUR-LAUSANNE, SWITZERLAND and PHOENIX, AZ - December 16, 2026 (NEWMEDIAWIRE) - Kudelski Labs, the innovation arm of the Kudelski Group (SIX:KUD.S) and a global leader in embedded security for semiconductors and connected devices, today announced that Axelera AI, the leading European AI semiconductor company, has integrated Kudelski Labs’ secure enclave (KSE3) into Titania, its new data center AI inference architecture. The agreement extends the use of KSE3 across the Axelera portfolio, from the edge to the data center, and builds on KSE3 serving as the hardware root of trust in Axelera AI’s Europa AI processor.
+ SCHRAMBERG, GERMANY - December 16, 2026 (NEWMEDIAWIRE) - Based on business performance to date, the Executive Board of Schweizer Electronic AG expects to close the 2026 financial year at the upper end of the most recently published forecast ranges for both revenue and adjusted EBITDA.
 
- Every Titania chiplet now carries KSE3 as its own trust anchor, providing secure boot, secure key management, per-device identity, secure debug and hardware-based attestation for each chiplet, so the system can verify that every chiplet is genuine and unmodified before it is trusted with a workload. As the trained AI model is the most valuable asset in the rack, ensuring that the silicon is fully verified is critical.
+ The Executive Board now anticipates revenue at the upper end of the forecast range of EUR 175 to 185 million. Adjusted EBITDA is also expected to be at the upper end of the forecast range of EUR 4.0 to 6.0 million.
 
- Titania is scheduled to enter production in the second half of 2027; systems built on it will still be running in the 2030s, when frontier AI models and quantum computers are expected to threaten today’s public-key cryptography. KSE3 was designed for this long lifetime. It combines classical cryptography with NIST-standardized post-quantum algorithms, implemented in both hardware and software, so secure boot, attestation and key exchange can move to quantum-resistant protection without redesigning the silicon. And because KSE3 can be updated in the field, its security can keep pace with new threats and evolving standards for as long as the hardware is in service.
+ Growing interest from all customer groups in a resilient, regional electronics supply chain and the successful implementation of key projects are the cornerstones of this sustained positive development.
 
- “Titania gives enterprises, sovereign clouds and telcos the chance to control their own inference infrastructure, and that control starts with trust in the silicon,” said Manuel Botija, VP and Head of Product at Axelera AI. “After working with Kudelski Labs on Europa, bringing KSE3 into Titania was a natural next step. It gives every Titania chiplet a hardware root of trust that is ready for post-quantum cryptography, so our customers can protect their models and data in the racks they already own today.”
+ Outlook for the 2027 financial year
 
- Chiplets are fast becoming the way advanced AI silicon is built. Instead of one large, monolithic die, semiconductor manufacturers combine smaller, proven building blocks in one package, so they can bring new products to market faster, at lower cost and with better yields than designing every chip from scratch. But every chiplet added to a package is another component that must be trusted. Security can no longer be bolted on afterwards; it must be designed into every chiplet from day one.
+ In view of the high order book, the Executive Board is optimistic about the 2027 financial year, despite the situation regarding the availability and price trends of supplier materials remaining fragile.
 
- “Chiplets are changing how AI silicon is built while new threat vectors initiated by frontier AI and quantum computing now require a futureproofed security posture. The model running on a chip can only be trusted if every chiplet inside it can be trusted,” said Christophe Nicolas, SVP Kudelski Labs. “With KSE3 inside Titania, Axelera AI is giving data center operators an adaptable root of trust in every chiplet that is post-quantum-ready from day one. Titania solutions ordered today will already be secured against the threats from frontier AI and quantum technology as their use becomes universal.”
+ Based on the current business plan, the Executive Board expects revenue of between EUR 220 and 250 million for the financial year 2027, EBITDA of between EUR 7 and 11 million, and EBIT in the range of EUR 4 to 8 million.
 
- Kudelski Labs provides a comprehensive portfolio of security technologies made for semiconductors and device manufacturers. Its security IP portfolio includes hardware root of trust capabilities, secure key management, secure boot, cryptographic services, device identity and sensitive data protection, along with support for secure software updates and long-term, quantum-resilient security lifecycle management. Together with Kudelski Labs’ broader security expertise, these capabilities help manufacturers build products that are secure by design and secure for life.
+ With the consolidated financial statements as at 31 December 2026, Schweizer Electronic AG will switch its consolidated accounting from IFRS to the German Commercial Code (HGB). The forecast for the 2027 financial year is based on accounting in accordance with the HGB.
 
- Semiconductor manufacturers and data center teams can meet Kudelski Labs experts at CES 2027 in Las Vegas, 6–9 January, on the Kudelski Group booth within the Connected Home zone in the Venetian Expo, Halls A-D, booth #52823. Click to learn more about Kudelski Labs’ range of security IP solutions. To book a meeting in Las Vegas, click here.
+ The publication of the 2026 annual and consolidated financial statements is scheduled for 26 April 2027.
 
- About Kudelski Labs
+ Explanations of the financial indicators used are available on the company’s website at https://schweizer.ag/en/company/investor-relations/explanation-of-key-figures
 
- Kudelski Labs leverages the Kudelski Group’s decades of experience in intelligent security to solve the world’s most complex cyberthreat challenges at the intersection of connectivity and safety. Its mission is to secure the future - across land, air, space, and industry - through advanced research, real-world engineering, and global partnerships. Leveraging ISO/IEC 27001:2022 and OCP S.A.F.E. certifications, Kudelski Labs helps semiconductors and device manufacturers design new devices to ensure they are secure by design and quantum-resilient; accelerate time-to-market with pre-validated security components; build a differentiated trust story for retail and channel partners; and reduce post-launch risk with transparent, verifiable protection. To learn more visit https://kudelskilabs.com or follow us on LinkedIn.
+ About SCHWEIZER
 
- Media contacts
+ Schweizer Electronic AG is synonymous with cutting-edge technology and expert consultancy in the printed circuit board industry. With its state-of-the-art production facility in Schramberg and through close partnerships with other technology leaders, SCHWEIZER offers bespoke printed circuit board and embedding solutions. The company’s innovative printed circuit board technologies are used in demanding applications across the automotive, aviation & defence, industry & medical, and communications & computing sectors. They are characterised by high quality and energy- and resource-efficient properties.
 
- Gary CrosillaKudelski GroupDirector, Corporate Communications+41 79 593 93 25 gary.crosilla@nagra.com
+ Founded in 1849 by Christoph Schweizer, the company is listed on the Scale segment of the Frankfurt Stock Exchange and are traded on other German trading venues (ticker symbol: SCE; ISIN: DE0005156236).
 
- Alex CrabbCaster Communications for Kudelski Labs+1 (401) 318-2229nagravision@castercomm.com
+ For further information, please contact:
 
- 
+ Elisabeth TrikSchweizer Electronic AGEinsteinstraBe 1078713 SchrambergTelephone: +49 7422 / 512-302Email: elisabeth.trik@schweizer.agVisit our website: www.schweizer.agPhotos: Schweizer Electronic AG | Flickr
 
  
 
@@ -41,15 +42,37 @@ View the original release on www.newmediawire.com
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kudelski-labs-and-axelera-ai-build-quantum-ready-trust-into-titania-chiplets-protecting-ai-models-from-silicon-to-data-center-7091989)
+[Original/Source Press Release](https://www.newmediawire.com/news/schweizer-expects-revenue-and-profit-to-be-at-the-upper-end-of-its-2026-annual-forecast-and-provides-an-initial-outlook-for-2027-7091990)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kudelski-labs-and-axelera-ai-build-quantum-ready-trust-into-titania-chiplets/01f68b825abe6ee6e3d93e0fa0132b75) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/schweizer-electronic-soars-2026-forecast-raised-2027-outlook-strong/3f42c2fd993347caa80c3a3d30bc14e4) 
 
+
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/16/schweizer-electronic-raises-2026-forecast-to-upper-end-sets-optimistic-2027-targets/)
+
+Pickup - [https://advos.io/en](https://advos.io/en/schweizer-electronic-lifts-2026-outlook-to-upper-end-sees-strong-2027-growth)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/schweizer-electronic-lifts-2026-guidance-to-upper-end-and-eyes-sharp-2027-growth)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/schweizer-electronic-expects-upper-end-2026-results-and-sees-strong-2027-growth)
+
+Pickup - [https://burstable.news](https://burstable.news/news/schweizer-electronic-expects-upper-end-2026-results-projects-strong-2027-revenue-of-eur-220-250-million)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/schweizer-electronic-erwartet-ergebnisse-am-oberen-ende-der-prognose-fur-2026-und-plant-starken-umsatz-von-220-250-mio-eur-fur-2027)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/schweizer-electronic-espera-resultados-en-el-extremo-superior-para-2026-y-proyecta-fuertes-ingresos-de-220-250-millones-de-euros-para-2027)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/schweizer-electronic-anticipe-des-resultats-2026-dans-le-haut-de-la-fourchette-et-projette-un-chiffre-daffaires-solide-de-220-a-250-millions-deuros-pour-2027)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/schweizer-electronic-espera-resultados-no-topo-das-previsoes-para-2026-e-projeta-receita-robusta-de-220-a-250-milhoes-de-euros-em-2027)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/schweizer-expects-upper-end-2026-results-and-sets-optimistic-2027-outlook)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/schweizer-electronic-expects-upper-end-2026-results-projects-strong-2027-growth)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/16/pend7Tts.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/16/fileLK6A.webp)
