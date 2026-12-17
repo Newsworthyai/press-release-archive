@@ -1,44 +1,68 @@
-# NetworkNewsBreaks – BTQ Technologies Corp. (NASDAQ: BTQ) (CBOE CA: BTQ) Signs Binding Term Sheet With DAOU DATA for South Korean Expansion
+# InvestorNewsBreaks – Lahontan Gold Corp.’s (TSX.V: LG) (OTCQB: LGCXF) Updated PEA Outlines 11-Year Mine Life at Santa Fe Project
 
-This article has been disseminated on behalf of BTQ Technologies Corp. and may include paid advertising.
+Disseminated on behalf of Lahontan Gold Corp. (TSX.V: LG) (OTCQB: LGCXF) and may include paid advertising.
 
- BTQ (NASDAQ: BTQ) (CBOE CA: BTQ) announced a binding term sheet with DAOU DATA Co., Ltd. (KOSDAQ: 032190) to expand their collaboration and help South Korean financial institutions prepare for post-quantum cryptography (“PQC”). The proposed partnership includes exclusive South Korean distribution rights for MIMIQ(TM), a quantum emulation platform developed by BTQ subsidiary QPerfect, and minimum financial commitments totaling US$8.5 million across the second and third years.
+ Lahontan Gold (TSX.V: LG) (OTCQB: LGCXF) is advancing its flagship Santa Fe project in Nevada as the mining industry faces a shrinking pipeline of major gold discoveries and places greater emphasis on established deposits and projects with clearer development pathways. The open-pit, heap-leach operation produced approximately 359,202 ounces of gold and 702,067 ounces of silver between 1988 and 1995. An updated Preliminary Economic Assessment (“PEA”) outlined an 11-year active mine life, projected average annual production of approximately 91,900 gold-equivalent ounces, and a post-tax net present value of US$820 million at a 5% discount rate, based on specified gold and silver price assumptions. The study also estimated a 40.1% internal rate of return and US$172 million in pre-production capital requirements. Lahontan has completed environmental baseline studies and is advancing permitting, targeting a potential 2027 construction start. The company is also pursuing resource expansion through drilling at Santa Fe and the nearby West Santa Fe project.
 
- The companies plan to establish DDxBTQ, a Seoul-based joint venture that will develop a cybersecurity software-as-a-service (“SaaS”) platform using MIMIQ, with BTQ holding the right to acquire an ownership interest of up to 49.9%. A commercial rollout with a major Korean securities firm is targeted for the second quarter of 2027, although no agreement with that firm has been signed. The distribution arrangement, financial commitments and joint venture remain subject to definitive agreements, which the parties aim to execute by year-end 2026.
+ To view the full article, visit https://ibn.fm/QZ1x8
 
- To view the full press release, visit https://nnw.fm/y5jvn
+ About Lahontan Gold Corp.
 
- About BTQ
+ Lahontan Gold is a Nevada-focused mine development company advancing a portfolio of four gold and silver projects in mining-friendly Nevada’s prolific Walker Lane. The company’s primary focus is the restart of its flagship, the 28.3 km² Santa Fe Mine project, with a targeted return to production in 2027.For more information, visit the company’s website at www.LahontanGoldCorp.com.
 
- BTQ Technologies Corp. (Nasdaq: BTQ | Cboe CA: BTQ) is a quantum technology company focused on accelerating the transition from classical networks to the quantum internet. Backed by a broad patent portfolio and deep technical expertise, BTQ is developing a full-stack, neutral-atom quantum computing platform spanning hardware, middleware, and post-quantum security solutions for finance, telecommunications, logistics, life sciences, and defense.
+ NOTE TO INVESTORS: The latest news and updates relating to LGCXF are available in the company’s newsroom at http://ibn.fm/LGCXF
 
- NOTE TO INVESTORS: The latest news and updates relating to BTQ are available in the company’s newsroom at https://nnw.fm/BTQ
+ About InvestorWire
 
- About NetworkNewsWire
+ InvestorWire (“IW”) is a specialized communications platform with a focus on advanced wire-grade press release syndication for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, IW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, IW brings its clients unparalleled recognition and brand awareness. IW is where breaking news, insightful content and actionable information converge.
 
- NetworkNewsWire (“NNW”) is a specialized communications platform with a focus on financial news and content distribution for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, NNW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, NNW brings its clients unparalleled recognition and brand awareness. NNW is where breaking news, insightful content and actionable information converge.
+ For more information, please visit https://www.InvestorWire.com
 
- To receive SMS text alerts from NetworkNewsWire, text “STOCKS” to 888-902-4192 (U.S. Mobile Phones Only)
+ Please see full terms of use and disclaimers on the InvestorWire website applicable to all content provided by IW, wherever published or re-published: https://www.InvestorWire.com/Disclaimer
 
- For more information, please visit https://www.NetworkNewsWire.com
+ InvestorWireAustin, Texaswww.InvestorWire.com512.354.7000 OfficeEditor@InvestorWire.com
 
- Please see full terms of use and disclaimers on the NetworkNewsWire website applicable to all content provided by NNW, wherever published or re-published: https://www.NetworkNewsWire.com/Disclaimer
-
- NetworkNewsWireAustin, Texaswww.NetworkNewsWire.com512.354.7000 OfficeEditor@NetworkNewsWire.com
-
- NetworkNewsWire is powered by IBN 
+ InvestorWire is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/networknewsbreaks-btq-technologies-corp-nasdaq-btq-cboe-ca-btq-signs-binding-term-sheet-with-daou-data-for-south-korean-expansion/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/iw/investornewsbreaks-lahontan-gold-corp-s-tsx-v-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/btq-and-daou-data-partner-to-bring-post-quantum-cryptography-to-south-korea/3b71397498fd18754ea5ce0d594f531b) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/lahontan-gold-advances-nevada-s-santa-fe-mine-toward-2027-production/ea1253cda4f64ecfab5a276571862056) 
 
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/investornewsbreaks-lahontan-gold-corps-tsxv-lg-otcqb-lgcxf-updated-pea-outlines-11-year-mine-life-at-santa-fe-project)
+
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/16/lahontan-golds-updated-pea-outlines-11-year-mine-life-at-santa-fe-project/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/16/milkGGrF.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/16/clubPfL2.webp)
