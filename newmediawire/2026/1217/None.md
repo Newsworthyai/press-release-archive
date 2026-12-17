@@ -1,111 +1,106 @@
-# New Stroke Guideline Calls for Faster Diagnosis, Coordinated Treatment of Bleeding Strokes
+# tZERO Approved as First Ever Third-Party U.S. Distributor of Franklin Templeton's BENJI Tokenized Money Market Fund
 
-Guideline Highlights:
+First of Its Kind Agreement Brings the Franklin OnChain U.S. Government Money Fund (FOBXX) to tZERO’s Regulated U.S. Infrastructure and Creates a Foundation for Broader Onchain Utility
 
- * A new guideline provides updated recommendations to help healthcare professionals treat adults with intracerebral hemorrhage, a life-threatening type of stroke caused by bleeding into brain tissue, from emergency treatment through rehabilitation and recovery.
-* Key recommendations include establishing standardized “Code ICH” protocols for rapid diagnosis and treatment, reaching specific blood pressure targets within 30 minutes from initiation of treatment, considering minimally invasive surgery for select patients and evaluating bleeding risks associated with blood thinners and some newer medications for Alzheimer’s disease.
-* Long-term blood pressure control, rehabilitation and coordinated follow-up care may support recovery and help reduce the risk of another stroke.
+ NEW YORK, NY - December 17, 2026 (NEWMEDIAWIRE) - tZERO Group, Inc. (“tZERO”), the Infrastructure-as-a-Service company powering the tokenized economy, in partnership with Franklin Templeton, a global investment manager and leader in digital asset innovation, will distribute the Franklin OnChain U.S. Government Money Fund (FOBXX), shares of which are represented by BENJI tokens.
 
- DALLAS - December 17, 2026 (NEWMEDIAWIRE) - When bleeding occurs in brain tissue, rapid diagnosis and coordinated care can be critical to limiting further damage and improving the chance of recovery. A new guideline from the American Stroke Association, a division of the American Heart Association, recommends standardized hospital protocols, targeted blood pressure treatment and other updated approaches for treating adults with intracerebral hemorrhage, a life-threatening type of stroke. The guideline published today in the Association’s flagship journal Stroke.
+ Under the agreement, tZERO will become the first third-party U.S. distributor of $FOBXX, bringing an established, yield-bearing onchain investment product from one of the world’s largest asset managers onto independent, regulated infrastructure. This connectivity into the Benji Technology Platform broadens the channels through which eligible investors can access $FOBXX, and represents an important step toward integrating tokenized investment products into the wider financial ecosystem.
 
- ![](https://iprsoftwaremedia.com/67/files/20179/Head%20and%20brain%20illustration.jpg)
+ Through a single integrated platform, eligible retail and institutional investors introduced by tZERO’s B2B and B2B2C partners now have a new direct access point to purchase an SEC-registered money market fund with 24/7 access, daily yield distributions and transparent blockchain-based recordkeeping, while institutional investors, asset managers, RIAs and broker-dealers will gain a new channel through which to access or offer Franklin Templeton’s tokenized money market fund.
 
- “When a blood vessel bursts and causes bleeding in the brain, every minute matters for a patient’s chance of recovery,” said Wendy Ziai, M.D., M.P.H., FAHA, chair of the American Stroke Association’s volunteer writing group for the guideline, a professor of neurology, neurosurgery and anesthesiology/critical care medicine, and medical director of the neurovascular laboratory at Johns Hopkins University School of Medicine in Baltimore.
+ “BENJI coming to tZERO is a watershed event because it connects one of the market’s most established tokenized investment products with independent regulated infrastructure designed to serve the broader financial ecosystem,” said Alan Konevsky, Chief Executive Officer of tZERO. “Franklin Templeton is a pioneer in this space and has demonstrated that blockchain-based recordkeeping can support a registered investment product at meaningful scale. This collaboration extends that innovation through an independent distribution channel, laying the groundwork for tokenized assets to play a more integrated role across investing, liquidity and settlement.”
 
- “As bleeding continues, pressure inside the skull can increase and brain injury may worsen. Rapidly identifying the cause and beginning appropriate treatment may help limit further damage and reduce the risk of complications.”
+ The Benji Technology Platform is Franklin Templeton’s proprietary blockchain-enabled recordkeeping and transfer agency infrastructure that supports tokenized investment products across retail and institutional channels. Franklin Templeton launched the Franklin OnChain U.S. Government Money Fund (FOBXX), the first U.S.-registered mutual fund to use a public blockchain to process transactions. Shares of the Fund are represented by BENJI tokens through Franklin Templeton’s proprietary Benji Technology platform. In 2024, the firm leveraged the Platform to launch the first fully tokenized UCITS fund in Luxembourg, and launched the first retail tokenized fund in Singapore in 2025.
 
- According to the American Heart Association’s 2026 Heart Disease and Stroke Statistics, stroke is now the #4 leading cause of death in the U.S., and it is also a leading cause of serious, long-term disability. Every year, nearly 800,000 people in the U.S. have a stroke. A stroke can happen to anyone, at any age.
+ BENJI’s leading capabilities include peer-to-peer (P2P) transferability of shares and daily onchain dividend distribution that runs 365 days a year, including weekends and holidays. The Fund also delivers intraday yield accrued by the second when tokens are transferred, along with 24/7 market access and near-instant settlement. One share of $FOBXX is represented by one BENJI token, and the fund seeks to maintain a stable $1.00 share price. It invests at least 99.5% of its total assets in U.S. government securities, cash and repurchase agreements fully collateralized by U.S. government securities or cash.
 
- Most strokes are ischemic strokes, which occur when a clot blocks blood flow to the brain. Intracerebral hemorrhage (ICH) is a type of hemorrhagic stroke that occurs when a blood vessel ruptures and blood collects inside brain tissue, damaging nearby tissue and increasing pressure within the skull. Intracerebral hemorrhage accounts for about 10% of all strokes in the U.S.
+ “Blockchain-integrated finance is entering its next phase, where the opportunity is not simply to put assets onchain, but to connect them to a broader ecosystem where investors can access and realize their utility,” said Sandy Kaul, Head of Innovation at Franklin Templeton. “Opening BENJI to independent, regulated distribution through tZERO is an important step in that evolution, expanding the pathways through which investors can access our tokenized investment products and creating new opportunities for those assets to be used across the broader onchain economy.”
 
- The new guideline replaces the 2022 version and outlines the latest recommendations to guide healthcare professionals treating adults with intracerebral hemorrhage, from emergency evaluation through hospitalization, rehabilitation and prevention of another stroke.
+ The parties also intend to explore opportunities to extend the utility of BENJI within tZERO’s financial ecosystem across settlement and other institutional applications, which are critical to the tokenization narrative. Any additional functionality would be subject to applicable regulatory requirements, technical integration and additional agreements between the parties.
 
- ![](https://iprsoftwaremedia.com/67/files/20263/547b6e449cf68755adc5d1e4f2b2ab86/BE%20FAST%20Infographic.jpg)
+ tZERO’s regulated platform and end-to-end infrastructure span tokenization, distribution, trading, custody, clearing, settlement and asset servicing for a range of B2B and B2B2C clients. The agreement advances tZERO’s strategy of connecting established asset managers and financial institutions with the infrastructure needed to issue, distribute and support tokenized securities at scale. By expanding the platform’s capabilities across both direct and intermediary distribution, tZERO is strengthening its position as foundational infrastructure for institutional digital finance.
 
- Hospitals urged to adopt “Code ICH” protocols
+ MEDIA CONTACTS:
 
- The guideline calls for hospitals to establish standardized “Code ICH” protocols to rapidly coordinate brain imaging, blood pressure treatment, reversal of blood-thinning medications and consultation with a neurosurgeon.
+ tZERO:Julie RosSVP, Head of Marketing & Communicationsjros@tzero.com
 
- “A ‘Code ICH’ approach brings the appropriate specialists together quickly to evaluate the patient, make treatment decisions and begin appropriate care,” Ziai said. “Treatment may offer the greatest benefit when it begins as soon as possible, ideally within six hours after symptoms start.”
+ Franklin Templeton:Shelly DurrantPR ManagerShelly.durrant@franklintempleton.co.uk
 
- The protocol sets specific time goals for each step, starting from the arrival at the hospital emergency department:
+ About Franklin Templeton
 
- * Brain imaging within 25 minutes
-* Administration of first blood pressure medication within one hour
-* Reversal of blood-thinning medications within one hour, when needed
-* A neurosurgery consultation within one hour
+ Franklin Templeton is a trusted investment partner, delivering tailored solutions that align with clients’ strategic goals. With deep portfolio management expertise across public and private markets, we combine investment excellence with cutting-edge technology. Since our founding in 1947, we have empowered clients through strategic partnership, forward-looking insights, and continuous innovation – providing the tools and resources to navigate change and capture opportunity. With more than 1,500 investment professionals, and offices in major financial markets around the world, the California-based company has over 75 years of investment experience and $1.81 trillion in assets under management as of 31 October 2026. To learn more, visit franklintempleton.com and follow us on LinkedIn.
 
- To help more patients receive care faster, the Association’s guideline calls for expanding public education on stroke symptoms, training emergency dispatchers and paramedics to use stroke-recognition tools and increasing the use of mobile stroke units, which can diagnose and begin treatment before a patient arrives at the hospital.
+ Franklin Templeton, Inc. [NYSE: BEN]
 
- Getting patients to the right care quickly starts with recognizing stroke symptoms and calling 911. The Association works to increase public awareness of the stroke warning signs through national consumer education efforts, including B.E. F.A.S.T. and interactive resources designed to help people better understand what a stroke may look and feel like and how to respond. In addition, the American Heart Association offers an Advanced Stroke Life Support® Blended Learning course to educate healthcare professionals to identify, evaluate and manage patients with stroke.
+ About tZERO Group, Inc.
 
- What are the updated recommendations for treating intracerebral hemorrhage?
+ tZERO Group, Inc. (tZERO) and its broker-dealer subsidiaries provide an innovative liquidity platform for private companies and assets. We offer institutional-grade solutions for issuers looking to digitize their capital table through blockchain technology and make such equity available for trading on an alternative trading system. tZERO, through its broker-dealer subsidiaries, democratizes access to private assets by providing a simple, automated, and efficient trading venue to broker-dealers, institutions, and investors. All technology services are offered through tZERO Technologies, LLC. For more information, please visit our website.
 
- * New blood pressure targets: For most adults with a mild to moderate bleeding stroke and an initial systolic blood pressure (the top number in a blood pressure measurement) of 140 to 220 mm Hg, the guideline recommends lowering it to 130 to 140 mm Hg within 30 minutes after treatment begins. For patients whose initial systolic blood pressure is higher than 220 mm Hg, the guideline recommends a more cautious reduction because lowering it too quickly may harm kidney function.
-* Minimally invasive surgery for select patients: Some patients younger than age 80 who have a moderate to large bleed near the brain’s surface may have better functional recovery with minimally invasive surgery to remove the blood performed within 24 to 48 hours of symptom onset. Studies have not demonstrated the same recovery benefit for bleeding deeper within the brain.
+ About tZERO Digital Asset Securities, LLC
 
- * Specialized MRI for people taking certain medications for Alzheimer’s disease: Some newer Alzheimer’s medications that target amyloid (a protein in the brain) are associated with an increased risk of brain bleeding. For people who experience an intracerebral hemorrhage while taking one of these medications, the guideline recommends a specialized MRI that can detect blood in the brain. This recommendation is intended to help emergency teams identify potential complications and determine the cause of the bleeding, not to discourage people with Alzheimer’s from taking these medications.
+ tZERO Digital Asset Securities, LLC is a broker-dealer registered with the SEC and a member of FINRA and SIPC. It is the broker-dealer custodian of all digital asset securities offered on tZERO’s online brokerage platform. Digital asset securities may not be “securities” as defined under the Securities Investor Protection Act (SIPA)-and in particular, digital asset securities that are “investment contracts” under the Howey test but are not registered with the Securities and Exchange Commission are excluded from SIPA’s definition of “securities”-and thus the protections afforded to securities customers under SIPA may not apply. More information about tZERO Digital Asset Securities may be found on FINRA’s BrokerCheck.
 
- * Considerations for blood-thinning medications: Questions remain about restarting direct oral anticoagulants (DOACs), blood-thinning medications that help prevent clot-related strokes, after a bleeding stroke. For people with atrial fibrillation (an irregular heartbeat), restarting a DOAC after an intracerebral hemorrhage may reduce the risk of a clot-related stroke but increase the risk of another brain bleed. Because the benefits and risks vary by patient, the guideline recommends shared decision-making among patients, families and their healthcare teams.
+ About tZERO Transfer Services, LLC
 
- ![](https://iprsoftwaremedia.com/67/files/202611/74fe2be695ff6e515bad447742dc3b6e/Wendy%20Ziai%20M.D.%20M.P.H.%20FAHA.jpg)
+ tZERO Transfer Services, LLC is a transfer agent registered with the SEC. More information about tZERO Transfer Services may be found on the SEC's Edgar: https://www.sec.gov/search-filings.
 
- Recovery and preventing another stroke
+ Investor Notice
 
- Nearly 1 in 4 stroke survivors has another stroke. To support recovery and reduce the risk of another intracerebral hemorrhage, a clot-related stroke or another cardiovascular event, the guideline recommends:
+ Digital asset securities, as well as any particular investment, may not be suitable or appropriate for everyone. Investors should note that investing or trading in securities could involve substantial risks, including no guarantee of returns, costs associated with selling and purchasing, and no assurance of liquidity, which could impact their price and investors’ ability to sell, and possible loss of principal invested. There is always the potential of losing money when you invest in securities. There are also unique risks specific to digital asset securities, including, without limitation, fraud, manipulation, theft, and loss.
 
- * Multidisciplinary rehabilitation and coordinated discharge planning
-* Beginning rehabilitation 24 to 48 hours after stroke symptoms start for medically stable patients, while avoiding intensive rehabilitation during the first 24 hours
-* Maintaining long-term blood pressure control below 130/80 mm Hg
-* Considering a single pill combining three low-dose blood pressure medications for some patients whose blood pressure remains above the recommended target
+ No Offer, Solicitation, Investment Advice or Recommendations
 
- The American Heart Association recommends following Life’s Essential 8TM to improve and maintain cardiovascular health. These measures include staying physically active, eating a heart-healthy diet, maintaining a healthy weight, managing blood pressure, blood sugar and cholesterol, avoiding tobacco and getting enough quality sleep.
+ This release is for informational purposes only and does not constitute an offer to sell, a solicitation to buy, or a recommendation for any security, nor does it constitute an offer to provide investment advisory or other services by tZERO or any of its affiliates, subsidiaries, officers, directors or employees. No reference to any specific security constitutes a recommendation to buy, sell, or hold that security or any other security. Nothing in this release shall be considered a solicitation or offer to buy or sell any security, future, option or other financial instrument or to offer or provide any investment advice or service to any person in any jurisdiction. Nothing contained in this release constitutes investment advice or offers any opinion with respect to the suitability of any security, and the views expressed in this release should not be taken as advice to buy, sell or hold any security. In preparing the information contained in this release, we have not taken into account the investment needs, objectives, and financial circumstances of any particular investor. This information has no regard to the specific investment objectives, financial situation, and particular needs of any specific recipient of this information and investments discussed may not be suitable for all investors. Any views expressed in this release by us were prepared based upon the information available to us at the time such views were written. Changed or additional information could cause such views to change. All information is subject to possible corrections. Information may quickly become unreliable for various reasons, including changes in market conditions or economic circumstances.
 
- This guideline was prepared by the volunteer writing group on behalf of the American Heart Association’s Stroke Council and the American Stroke Association. Since 1990, the American Stroke Association has translated scientific evidence into clinical practice guidelines with recommendations to improve cerebrovascular health.
+ Forward-Looking Statements by tZERO
 
- Co-authors and members of the volunteer writing group are Vice Chair Kevin Sheth, M.D., FAHA; William Mack, M.D., M.B.A., M.S., FAHA; Rustam Al-Shahi Salman, M.A., M.B.B.Chir., Ph.D., FRCP Edin., FMedSci., FESO; Craig S. Anderson, M.B.B.S., Ph.D., FAHA; Issam Awad, M.D., M.Sc., FAHA; Sujani Bandela, M.D.; Fernanda Carvalho Poyraz, M.D., Ph.D.; Adam deHavenon, M.D., M.S.C.I.; Dar Dowlatshahi, M.D., Ph.D., F.R.C.P.C., FAHA; Jennifer A. Frontera, M.D.; Joshua Goldstein, M.D., Ph.D., FAHA; J. Claude Hemphill III, M.D., M.A.S., FAHA; Yvonne Honigsberg, M.A.; Hooman Kamel, M.D., M.S., FAHA; Sarah Livesay, D.N.P., R.N.; J. Mocco, M.D., M.S., FAHA; Adnan Qureshi, M.D.; Tiera Richardson; Regina Royan, M.D., M.P.H.; Sam Schulman, M.D., Dr. Med. Sc.; Magdy Selim, M.D., Ph.D., FAHA; Ashkan Shoamanesh, M.D.; Stavropoula Tjoumakaris, M.D., M.B.A., FAHA. Authors’ disclosures are listed in the manuscript.
+ This release contains forward-looking statements. In addition, from time to time, tZERO, its subsidiaries, or its representatives may make forward-looking statements orally or in writing. These forward-looking statements are based on expectations and projections about future events, which is derived from currently available information. Such forward-looking statements relate to future events or future performance, including financial performance and projections; growth in revenue and earnings; and business prospects and opportunities. You can identify forward-looking statements by those that are not historical in nature, particularly those that use terminology such as “may,” “should,” “expects,” “anticipates,” “contemplates,” “estimates,” “believes,” “plans,” “projected,” “predicts,” “potential,” or “hopes” or the negative of these or similar terms. In evaluating these forward-looking statements, you should consider various factors, including, without limitation: the ability of tZERO and its subsidiaries to change the direction; tZERO’s ability to keep pace with new technology and changing market needs; performance of individual transactions; regulatory developments and matters; and competition. These and other factors may cause actual results to differ materially from any forward-looking statement. Forward-looking statements are only predictions. The forward-looking events discussed in this release and other statements made from time to time by tZERO, its subsidiaries or their respective representatives, may not occur, and actual events and results may differ materially and are subject to risks, uncertainties and assumptions. tZERO, its subsidiaries, and its representatives are not obligated to publicly update or revise any forward-looking statement, whether as a result of uncertainties and assumptions, the forward-looking events discussed in this release and other statements made from time to time by tZERO, its subsidiaries or its representatives might not occur. ​This press release is for informational purposes only and does not constitute an offer to sell, a solicitation of an offer to buy, or a recommendation to purchase any security. The securities described herein are subject to qualification by the U.S. Securities and Exchange Commission under Regulation A+ (Tier 2) and have not yet been so qualified. No money or other consideration is being solicited, and if sent in response, will not be accepted. No offer to buy the securities can be accepted and no part of the purchase price can be received until the offering statement is qualified, and any such offer may be withdrawn or revoked, without obligation or commitment of any kind, at any time before notice of its acceptance given after the date of qualification. A person's indication of interest involves no obligation or commitment of any kind.
 
- The Association receives more than 85% of its revenue from sources other than corporations. These sources include contributions from individuals, foundations and estates, as well as investment earnings and revenue from the sale of our educational materials. Corporations (including pharmaceutical, device manufacturers and other companies) also make donations to the Association. The Association has strict policies to prevent any donations from influencing its science content and policy positions. Overall financial information is available here.
+ Fund Disclosure
 
- Additional Resources:
+ Securities offered through tZERO Securities, LLC, Member FINRA/SIPC. An investment in the Fund is not insured or guaranteed by the FDIC or any other government agency. Although the Fund seeks to preserve the value of your investment at $1.00 per share, it cannot guarantee it will do so. You could lose money by investing in the Fund. Carefully consider the Fund's investment objectives, risks, charges, and expenses before investing. Read the prospectus carefully here before investing.
 
- * Available multimedia is on right column of release link.
-* Spanish news release
-* After Dec. 17, 2026, view the manuscript online.
-* American Stroke Association Science News for Professionals (available at embargo lift)
-* American Stroke Association Guideline news release: Stroke rehab should start early and address physical, cognitive and mental health (Aug. 2026)
-* American Stroke Association news release: Knowing stroke signs can save a life when every minute counts (May 2026)
-* American Stroke Association Guideline news release: New guideline expands stroke treatment for adults, offers first pediatric stroke guidance (Jan. 2026)
-* American Stroke Association health information: Stroke Symptoms and Warning Signs
-* American Stroke Association health information: Stroke Facts
-* American Stroke Association health information: Stroke Rehabilitation Benefits
-* American Stroke Association health information: Life After Stroke Guide
-* Follow American Heart Association/American Stroke Association news on X @HeartNews
-* Follow news from Stroke, the ASA/AHA journal, @StrokeAHA_ASA
+ Before investing, carefully consider a fund's investment objectives, risks, charges and expenses. You can find this and other information in each prospectus, or summary prospectus, if available, at www.franklintempleton.com. Please read it carefully.
 
- About the American Stroke Association
+ You could lose money by investing in the fund. Although the fund seeks to preserve the value of your investment at $1.00 per share, it cannot guarantee it will do so. An investment in the fund is not a bank account and is not insured or guaranteed by the Federal Deposit Insurance Corporation or any other government agency. The fund’s sponsor is not required to reimburse the fund for losses, and you should not expect that the sponsor will provide financial support to the fund at any time, including during periods of market stress. Although the fund invests in U.S. government obligations, an investment in the fund is neither insured nor guaranteed by the U.S. government.
 
- The American Stroke Association is a relentless force for a world with fewer strokes and longer, healthier lives. We team with millions of volunteers and donors to ensure equitable health and stroke care in all communities. We work to prevent, treat and beat stroke by funding innovative research, fighting for the public’s health, and providing lifesaving resources. The Dallas-based association was created in 1998 as a division of the American Heart Association. To learn more or to get involved, call 1-888-4STROKE or visit stroke.org. Follow us on Facebook and X.
+ All investments involve risk, including loss of principal. There are risks associated with the issuance, redemption, transfer, custody, and record keeping of shares maintained and recorded primarily on a blockchain. For example, shares that are issued using blockchain technology would be subject to risks, including the following: blockchain is a rapidly-evolving regulatory landscape, which might result in security, privacy or other regulatory concerns that could require changes to the way transactions in the shares are recorded. The fund's yield may be affected by changes in interest rates and changes in credit ratings. These and other risks are discussed in the fund’s prospectus.
 
- For Media Inquiries: 214-706-1173
-
- Amanda Ebert: Amanda.Ebert@heart.org
-
- For Public Inquiries: 1-800-AHA-USA1 (242-8721)
-
- heart.org and stroke.org 
+ Franklin Distributors, LLC Member FINRA/SIPC 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/new-stroke-guideline-calls-for-faster-diagnosis-coordinated-treatment-of-bleeding-strokes-7091993)
+[Original/Source Press Release](https://www.newmediawire.com/news/tzero-approved-as-first-ever-third-party-u-s-distributor-of-franklin-templeton-s-benji-tokenized-money-market-fund-7091995)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/new-stroke-guideline-urges-code-ich-protocols-for-faster-bleeding-stroke-care/581293bf17de1a178e4c90fa0ce21ff0) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/tzero-to-distribute-franklin-templeton-s-benji-tokenized-money-fund/86dfd74b58dd1a9dc9cdd74ba1fc4cf3) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/tzero-becomes-first-third-party-us-distributor-of-franklin-templetons-benji-tokenized-money-market-fund)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/tzero-becomes-first-third-party-us-distributor-of-franklin-templetons-benji-tokenized-money-market-fund)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/tzero-becomes-first-third-party-us-distributor-of-franklin-templetons-benji-tokenized-money-market-fund)
+
+Pickup - [https://burstable.news](https://burstable.news/news/tzero-becomes-first-third-party-us-distributor-of-franklin-templetons-benji-tokenized-money-market-fund)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/tzero-wird-erster-us-amerikanischer-drittanbieter-distributor-von-franklin-templetons-tokenisiertem-geldmarktfonds-benji)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/tzero-se-convierte-en-el-primer-distribuidor-externo-en-ee-uu-del-fondo-monetario-tokenizado-benji-de-franklin-templeton)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/tzero-devient-le-premier-distributeur-tiers-americain-du-fonds-monetaire-tokenise-benji-de-franklin-templeton)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/tzero-se-torna-a-primeira-distribuidora-terceirizada-nos-eua-do-fundo-de-mercado-monetario-tokenizado-benji-da-franklin-templeton)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/tzero-becomes-first-third-party-us-distributor-of-franklin-templetons-benji-tokenized-money-market-fund)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/tzero-becomes-first-third-party-us-distributor-of-franklin-templetons-benji-tokenized-money-market-fund)
+
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/tzero-becomes-first-third-party-us-distributor-of-franklin-templetons-benji-tokenized-money-market-fund)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/17/chip3VM_.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/17/vastsYwE.webp)
