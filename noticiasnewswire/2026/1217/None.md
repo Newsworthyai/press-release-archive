@@ -1,56 +1,96 @@
-# Bader Law Launches WhatsApp Line for Injured Spanish-Speaking Georgians
+# Pure Flix Familia Brings ‘Christmas as It’s Meant to Be’ to Latino Families with Stories of Faith, Hope and Love
 
-ATLANTA, GA — December 17, 2026 — (NOTICIAS NEWSWIRE) — Bader Law, an Atlanta personal injury and workers’ compensation firm, now accepts inquiries in Spanish and English through WhatsApp at 404-888-8888. People hurt in a car accident, fall or workplace incident can message to describe what happened or call to reach the intake team.
+MIAMI, FL — December 17, 2026 — (NOTICIAS NEWSWIRE) — From gathering around the table on Nochebuena to sharing traditions passed down from our abuelos, Christmas is a time for Latino families to celebrate their faith, reconnect with loved ones and create memories together.
 
- Georgia’s Spanish-speaking population is growing. Nearly 1 million Georgians aged 5 and older speak Spanish at home, up 20% since 2018, according to a USAFacts analysis of 2025 Census data. WhatsApp is especially popular with Hispanic adults: 54% use it, more than any other racial or ethnic group, per a 2023 Pew Research Center survey.
+ This holiday season, Pure Flix Familia, Great American Media’s streaming destination for Latino families, brings “Christmas as It’s Meant to Be” to Hispanic households through a growing collection of heartwarming Christmas movies, original Spanish-language programming, inspiring stories of faith and entertainment for the entire family.
 
- “Injury cases are stressful enough without a language barrier,” said Seth Bader, founder of Bader Law. “When a Spanish-speaking family is hurt on the road or on the job, they shouldn’t have to work through a phone call in English to learn their rights. We are committed to the Spanish-speaking communities we serve and this WhatsApp line is how we show it.”
+ Leading the holiday lineup is Dios Nunca Llega Tarde (God Is Never Late), the original Spanish language anthology series hosted by internationally recognized actor, singer and Minivela co-founder Carlos Ponce, with new episodes premiering through December 28 on Pure Flix Familia.
 
- An automated reply asks what happened and the preferred contact method, and the intake team follows up by text.
+ From stories of miracles and second chances to romantic comedies and multigenerational family celebrations, Pure Flix Familia invites audiences to discover five must-watch selections this Christmas.
 
- Message or call Bader Law on WhatsApp at 404-888-8888. For a free consultation, call 218-309-7948 or visit baderlaw.com/contact.
+ Five must-watch stories this Christmas
 
- About Bader Law Bader Law Personal Injury Lawyers focuses exclusively on personal injury and workers’ compensation cases, featuring attorneys with deep experience across car accidents, workplace injuries and other claims involving traumatic brain injuries, spinal cord injuries, occupational diseases, amputations, back and neck injuries, burn injuries and workplace fatalities.
+ Dios Nunca Llega Tarde (God Is Never Late) Hosted by Carlos Ponce, this original Spanish-language anthology series explores the extraordinary ways faith can transform ordinary lives. When people face seemingly impossible circumstances, God answers in ways they never expected.
 
- CONTACT: Minah Thomas Uproar by Moburst for Bader Law Minah.Thomas@Moburst.com 
+ The premiere episode, La niña de los milagros, follows a couple fighting for their gravely ill daughter, whose visions reveal healing for others. Mamá no te rindas follows this week, with Dios no me quites a mi Mamá and Después de perderlo todo premiering the week of December 21. El basurero que se hizo millonario closes the first installment on December 28.
+
+ Created by Minivela–Red Minds and filmed in Latin America and Miami, Dios Nunca Llega Tarde celebrates the power of faith, perseverance and hope.
+
+ Tres Generaciones, Una Navidad (Three Generations, One Christmas) A touching celebration of the bonds that unite generations, the importance of family traditions and the shared moments that make Christmas meaningful.
+
+ Una Pincelada de Navidad (A Brush with Christmas) A feel-good holiday romance that celebrates creativity, unexpected connections and the joy of finding love during the Christmas season.
+
+ Un Regalo… Navideño (A Christmas Gift) An uplifting holiday selection celebrating the spirit of Christmas and the meaningful gifts that bring people closer together.
+
+ Alquilé un Novio para Navidad (A Boyfriend for Christmas) An original Spanish-language holiday microdrama that brings together romance, humor and the familiar dynamics of Latino family celebrations, offering a culturally relevant twist on the Christmas romantic comedy. It is part of Novelitas, Pure Flix Familia’s exclusive microdrama offering.
+
+ More Christmas favorites featuring beloved stars
+
+ Beyond its five featured selections, Pure Flix Familia offers Christmas movies featuring some of the most recognizable names in family entertainment, including:
+
+ – Una Navidad de Segunda Oportunidad (Second Chance Christmas) — Starring Candace Cameron Bure. When a Christmas ice storm leaves Anna and James stranded, they discover that God’s timing is better than their own.
+
+ – La Chispa de Navidad (The Christmas Spark) — Starring Mario Lopez. After missing out on a promotion, a lawyer facing a midlife crisis takes on an unexpected challenge by enrolling in firefighter training.
+
+ – Recupéralo para Navidad (Get Him Back for Christmas) — Starring real-life husband-and-wife duo Alexa PenaVega and Carlos PenaVega. Singer-songwriter Bella returns home and reconnects with her former songwriting partner, Jack, in an effort to win back her rock star boyfriend.
+
+ – La Lista del Sí Navideño (The Christmas Yes List) — Starring Danica McKellar. Chloe’s Christmas experiment in facing rejection takes an unexpected turn when a handsome traveler refuses to say no.
+
+ – Una Oración de Navidad (A Christmas Prayer) — Starring Shae Robins and Christopher Russell. When a children’s book illustrator discovers a young girl’s list of Christmas prayers for others, she finds inspiration for a new story of faith.
+
+ Viewers can explore these and additional holiday favorites in the platform’s dedicated Navidad programming category.
+
+ Stories that inspire faith and hope
+
+ Faith is at the heart of Pure Flix Familia’s programming, with a dedicated collection of biblical stories, inspirational dramas and beloved television classics.
+
+ Audiences can discover titles such as La Última Cena (The Last Supper), which follows Jesus as he gathers his disciples for their final meal together, and Camino al Cielo (Highway to Heaven), the beloved classic television series starring Michael Landon and Victor French that continues to inspire generations through stories of compassion, kindness and faith.
+
+ Together with original productions such as Dios Nunca Llega Tarde, these titles offer meaningful entertainment that reflects the values of faith, hope and love.
+
+ Entertainment for the Entire Family
+
+ Pure Flix Familia also offers a dedicated children’s programming collection, giving parents and grandparents entertainment options they can confidently share with younger family members.
+
+ Featured children’s titles include MariVi: The Master Navigator, an animated series celebrating the experiences of a bilingual Latino family and featuring the voice of Carlos Ponce, along with Animalitos Increíbles y Mini Yo, Bug Rangers and Philo & Sophie en Español.
+
+ With dedicated programming categories spanning romance, comedy, faith, Christmas, adventure and children’s entertainment, Pure Flix Familia offers stories for every generation.
+
+ This Christmas, enjoy one free month of streaming
+
+ In celebration of the holiday season, Pure Flix Familia invites new subscribers to discover its growing collection of movies, series, originals, Novelitas and children’s entertainment with one free month of streaming using promo code MESGRATIS, and then $4.99 per month.
+
+ Pure Flix Familia is available on Roku, Apple iOS devices, Android devices and online at www.pureflixfamilia.com.
+
+ Follow Pure Flix Familia on Instagram and Facebook for trailers, new episodes, holiday recommendations and more.
+
+ About Minivela  Based in Miami, and co-founded by actor and producer Carlos Ponce, Minivela is a leading microdrama producer and media platform creating original and brand-funded entertainment for today’s multicultural and international Latino audiences.
+
+ Following its recent acquisition of a major stake in Red Minds Films—one of Latin America’s most prolific digital storytelling companies—Minivela combines premium creative development and brand partnerships with a powerful production and distribution network that has produced more than 1,800 microdramas. Its microdrama social media platforms generate more than 181 million monthly views, reaching and engaging tens of millions of fans from the United States to the Southern Cone of Latin America.
+
+ Together, Minivela and Red Minds develop culturally resonant stories in English, Spanish and Spanglish for audiences across the Americas.
+
+ About Great American Media  Great American Media is the leader in faith and family entertainment, and one of the fastest growing entertainment networks on television. Great American Media is home to a portfolio of entertainment brands that celebrate faith, family, and country, including Great American Family, the flagship linear network featuring original Christmas movies, rom-coms, and beloved series; Great American Pure Flix, the leading faith and family streaming service; Great American Faith & Living, the unscripted companion network; and GFam+, an app that lets viewers watch anytime, anywhere. Great American Media, established in June 2021 by Bill Abbott and a group of US-based family offices, is available via cable, streaming on Pure Flix and YouTube TV, and on the GFam+ app.
+
+ About Pure Flix Familia  Pure Flix Familia is Great American Media’s Latino-focused streaming destination for culturally relevant entertainment centered on family and faith. Created around a Total Latino Market strategy, the platform is designed to serve Spanish-dominant, bilingual and English-dominant audiences through movies, series, original microdramas and curated programming that families can confidently enjoy together.
+
+ CONTACT: Taylor Bryant or Debbie Davis 512-537-1414 media@crosswindpr.com 
 
 ---
 
-[Original/Source Press Release](https://www.noticiasnewswire.com/bader-law-launches-whatsapp-line/)
+[Original/Source Press Release](https://www.noticiasnewswire.com/pure-flix-familia-brings-christmas-as-its-meant-to-be/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/bader-law-launches-spanish-whatsapp-line-for-injury-cases/f543e2899a281471af7e82116e27bcb2) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/pure-flix-familia-unveils-latino-christmas-lineup-led-by-carlos-ponce/cc936fe7cff5772493033955bdddc4d6) 
 
 
-Pickup - [https://advos.io/en](https://advos.io/en/bader-law-adds-whatsapp-line-for-spanish-speaking-injury-victims-in-georgia)
+Pickup - [https://x.com](https://twitter.com/i/status/2133673503761047891)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/bader-law-adds-whatsapp-line-for-spanish-speaking-injury-victims-in-georgia)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/bader-law-adds-whatsapp-line-for-spanish-speaking-injured-georgians)
-
-Pickup - [https://burstable.news](https://burstable.news/news/bader-law-launches-whatsapp-line-for-spanish-speaking-injury-victims-in-georgia)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/bader-law-startet-whatsapp-hotline-fur-spanischsprachige-unfallopfer-in-georgia)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/bader-law-lanza-una-linea-de-whatsapp-para-victimas-de-lesiones-hispanohablantes-en-georgia)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/bader-law-lance-une-ligne-whatsapp-pour-les-victimes-de-blessures-hispanophones-en-georgie)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/bader-law-lanca-linha-de-whatsapp-para-vitimas-de-acidentes-falantes-de-espanhol-na-georgia)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/bader-law-adds-whatsapp-line-for-spanish-speaking-injury-victims-in-georgia)
-
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/bader-law-adds-whatsapp-line-for-spanish-speaking-injury-victims-in-georgia)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/bader-law-adds-whatsapp-intake-for-spanish-speaking-injury-clients-in-georgia)
-
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/bader-law-adds-whatsapp-line-for-spanish-speaking-injury-clients-in-georgia)
-
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/17/bader-law-adds-whatsapp-line-for-spanish-speaking-injury-victims-in-georgia/)
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/17/pure-flix-familia-launches-holiday-slate-to-reach-latino-families-with-faith-based-entertainment/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/noticias-newswire/qrcode/2612/17/blurwWUu.webp)
+![Blockchain Registration](https://cdn.newsramp.app/noticias-newswire/qrcode/2612/17/ellaNw6d.webp)
