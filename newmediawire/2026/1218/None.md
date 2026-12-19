@@ -1,90 +1,60 @@
-# Hong Kong International Jewellery Show 2027 Highlight Event: '40 Years of the Wallace Cut: Brilliance Beyond Time, Art Knows No Bounds'
+# Kaplan Fox Notifies Freedom Holding Corp. (NASDAQ: FRHC) Investors of an Investigation Into Possible Securities Law Violations
 
-Renowned Jewellery Artist Wallace Chan to Share Insights From Over Five Decades of Artistic Exploration; Exclusive One-Day Exhibition of Rare Masterpieces
+NEW YORK, NY - December 18, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
 
- HONG KONG - December 18, 2026 (NEWMEDIAWIRE) - The Hong Kong Trade Development Council (HKTDC) will organise the Hong Kong International Jewellery Show and the Hong Kong International Diamond, Gem & Pearl Show (the Twin Jewellery Shows) in March next year. As the world's largest one-stop jewellery marketplace, the Twin Jewellery Shows has invited renowned jewellery artist Wallace Chan to appear at the Hong Kong International Jewellery Show on 6 March 2027 and share his experiences and inspirations behind five decades of artistic pursuit. A special exhibition, open for one day only, will also be held during the event. Selected works will make their Hong Kong public debut, offering visitors an opportunity to admire contemporary jewellery masterpieces.
+ CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
 
- ![](http://newmediawire.s3.amazonaws.com/6b257cb3da846f4f586da19f_1)
+ If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- Leveraging the international reach of the twin jewellery shows and the remarkable achievements of Wallace Chan, the event is set to draw global attention to Hong Kong. It will also add a strong cultural and artistic dimension to the fairs while showcasing the vibrancy and appeal of Hong Kong as a leading international hub for jewellery trade.
+ ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
 
- Wallace Chan said: "Hong Kong is where my creative journey began. I am delighted to return and meet audiences here at the invitation of the HKTDC, and to share my experiences from more than 50 years of creative practice. Jewellery is one of humanity's oldest art forms. With its history spanning millions of years, it continues to move and inspire people today. I look forward to exploring with everyone the significance of jewellery art, and its enduring legacy across generations."
+ On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
 
- Celebrating 40 years of the Wallace Cut: Wallace Chan reflects on his artistic journey at the twin jewellery shows
+ According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
 
- This year marks the 40th anniversary of the Wallace Cut, Wallace Chan's signature gemstone-carving technique. The keynote session, titled "40 Years of the Wallace Cut: Brilliance Beyond Time, Art Knows No Bounds", will see Chan reflect on his artistic journey spanning over half a century and explain how he has maintained his curiosity and passion for creativity through continual experimentation and innovation. During the session, Chan will also join guests from different fields for in-depth discussions on the development and future of contemporary jewellery art, offering views from a range of perspectives.
+ As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
 
- In addition to the keynote session, a special one-day exhibition will feature Chan's jewellery masterpieces, some of which will be on public display in Hong Kong for the first time. Visitors will have the opportunity to appreciate his artistic ingenuity and innovative craftsmanship up close. Further details of the event and registration arrangements will be available on the official websites of the twin jewellery shows closer to the event.
+ On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
 
- ![](http://newmediawire.s3.amazonaws.com/6b257cb3da846f4f586da19f_2)
+ CLICK HERE TO LEARN MORE
 
- World's most recognised jewellery marketplace returns in March 2027
+ WHY CONTACT KAPLAN FOX?
 
- The twin jewellery shows will return in early March 2027 under its proven "Two Shows, Two Venues" format. The 13th Hong Kong International Diamond, Gem and Pearl Show will take place from 2 to 6 March 2027 at AsiaWorld-Expo, featuring a wide range of diamonds, gemstones, pearls and jewellery raw materials. The 43rd Hong Kong International Jewellery Show will be held from 4 to 8 March 2027 at the Hong Kong Convention and Exhibition Centre, showcasing finished jewellery products.
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
 
- The twin jewellery shows are expected to gather some 4,000 exhibitors from around the world, covering the entire jewellery supply chain, from raw materials and designer jewellery to finished products, as well as settings, packaging and gemmological instruments, providing a comprehensive one-stop sourcing platform for global buyers.
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
 
- Masterpieces by acclaimed jewellery artists continue to captivate collectors and the market with their timeless appeal. Responding to this trend, the Antique & Vintage Jewellery Galleria in the Hong Kong International Jewellery Show will return on an expanded scale, offering an even richer selection of rare antique jewellery, historic treasures and iconic pieces from different eras.
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
 
- The HKTDC is committed to developing the twin jewellery shows into a premier international event through product showcases, seminars and forums, professional training programmes and networking activities. The fairs will create valuable business opportunities and industry insights for jewellery professionals worldwide, while helping businesses explore new overseas markets.
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
- To further enhance the sourcing experience of buyers from around the world, HKTDC has partnered with the Hong Kong Tourism Board and local enterprises to provide exclusive buyer privileges. Promotional offers cover dining, air travel with six airlines, and accommodation from nearly 40 hotels, with exclusive discounts for buyers attending the shows, enabling them to enjoy the unique charm of Hong Kong while sourcing.
+ If you have any questions about this investigation, please contact:
 
- ![](http://newmediawire.s3.amazonaws.com/6b257cb3da846f4f586da19f_3)
+ CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
 
- About Wallace Chan
+ Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
 
- Wallace Chan began as a gemstone carver at the age of 16 and has spent decades redefining jewellery craftsmanship and material applications. Over the years, he has pioneered a number of groundbreaking techniques and materials, including the Wallace Cut, the use of titanium in jewellery making, patented jadeite luminosity-enhancing technology, gemstone-on-gemstone settings, the Secret Abyss, and Wallace Chan Porcelain: a material five times stronger than steel.
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- His works are held in the permanent collections of the Shanghai Museum, the Victoria and Albert Museum, the Museum of Fine Arts, Boston, the Long Museum, the British Museum, the Capital Museum in Beijing and the Ningbo Museum. He has also staged solo exhibitions at major international art and cultural institutions around the world.
-
- Wallace Chan is also the first Chinese jewellery artist invited to exhibit at the Biennale des Antiquaires, TEFAF, and Masterpiece London, and a pioneer of bringing contemporary Chinese jewellery art to the global stage.
-
- Photo download: https://bit.ly/4fBB3Yy
-
- Websites:
-
- Hong Kong International Jewellery Show: https://www.hktdc.com/event/hkjewellery/en
-
- Hong Kong International Diamond, Gem & Pearl Show: https://www.hktdc.com/event/hkdgp/en
-
- HKTDC Media Room: http://mediaroom.hktdc.com/en
-
- Media Enquiries
-
- Please contact the HKTDC's Communications and Public Affairs Department:
-
- Navin Law
-
-Tel: (852) 2584 4525
-
-Email: navin.cm.law@hktdc.org
-
- Serena Cheung
-
-Tel: (852) 2584 4272
-
-Email: serena.hm.cheung@hktdc.org
-
- About HKTDC
-
- The Hong Kong Trade Development Council (HKTDC) celebrates its 60th anniversary this year. The HKTDC is a statutory body established in 1966 to promote, assist and develop Hong Kong's trade. With over 50 offices globally, including 13 in the Chinese Mainland, the HKTDC promotes Hong Kong as a two-way global investment and business hub. The HKTDC organises international exhibitions, conferences and business missions to create business opportunities for companies, particularly small and medium-sized enterprises (SMEs), in the mainland and international markets. The HKTDC also provides up-to-date market insights and product information via research reports and digital news channels. For more information, please visit: www.hktdc.com/aboutus. Follow us on @hktdc and LinkedIn
+ https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/
 
 View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/hong-kong-international-jewellery-show-2027-highlight-event-40-years-of-the-wallace-cut-brilliance-beyond-time-art-knows-no-bounds-7092022)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-notifies-freedom-holding-corp-nasdaq-frhc-investors-of-an-investigation-into-possible-securities-law-violations-7092032)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/wallace-chan-to-headline-hong-kong-jewellery-shows-2027/de28a043e0752dc6b38c32f3debbf583) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-frhc-after-sec-fraud-charges/e9ad2772ff3be11601b4b0f4522d1df0) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2134009932609470708)
+Pickup - [https://x.com](https://twitter.com/i/status/2134070786205892902)
+
+Pickup - [https://x.com](https://twitter.com/i/status/2134070786646216990)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/18/voltfQDz.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/18/harpUePk.webp)

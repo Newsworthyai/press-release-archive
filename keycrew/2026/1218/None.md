@@ -1,28 +1,41 @@
-# Planning to Sell a Lake Conroe Home This Spring? What the 2026 Numbers Show
+# TAY Investments Sells 829 Garfield in Jersey City for $50 Million Record Pricing for the Area of $454,545 Per Unit
 
-The Lake Conroe real estate market heads into 2027 on steadier ground. In 2026, waterfront and higher-priced homes held up well, while homes away from the water and at lower prices softened and took longer to sell. For owners planning to list in the spring, timing still matters, but preparation matters more.
+JERSEY CITY, N.J., December 18th, 2026 – TAY Investments, the New Jersey-based private equity real estate developer, today announced the sale of 829 Garfield, a 110-unit mixed-use apartment building in Jersey City’s Bergen-Lafayette neighborhood, to Tower Management for $50 million. The total transaction price equates to approximately $454,545 per unit, inclusive of the building’s affordable homes, and ranks among the highest per-unit prices achieved for a large-scale multifamily property in Jersey City outside of Downtown and Journal Square. Tower Management acquired the property, and Gene Pride of Newmark represented TAY in the transaction.
 
- Wendy Welsh, a Lake Conroe area Realtor with Coldwell Banker Realty in Willis, Texas, expects 2027 to be “more of a normal market.” She doesn’t expect a return to the multiple-offer years, and she doesn’t expect a crash. She does expect steady demand, helped by the growth and new building around the lake.
+ TAY acquired the development site in 2020 for $6.4 million, delivering the property in 2022. 829 Garfield offers two- and three-bedroom residences, including 10 affordable homes, along with approximately 10,000 square feet of ground-floor retail anchored by a daycare center. The property is a short walk from Garfield Avenue Hudson-Bergen Light rail station.
 
- In a normal market, buyers have choices. The homes that sell are the ones that come to market realistically priced and fully ready.
+ After lease-up and stabilization, TAY refinanced the property with a $35.75 million fixed-rate Fannie Mae loan arranged by Berkadia, while continuing to own and operate the building.
 
- A Steadier Market for 2027 Mortgage rates are the backdrop for any 2027 decision. The average 30-year fixed rate stood at about 7.2% in early December 2026, according to Freddie Mac. That’s roughly one point higher than a year earlier, though it has held within a narrow range in recent weeks. Welsh says buyers have stopped waiting for rates to fall and are adjusting to them.
+ “We build to hold, and that discipline is what allows us to sell on our own terms when the right moment comes and to the right buyer,” said Yuval Shram, Founder and CEO of TAY Investments. “Achieving this sale price in one of the toughest transactional markets seen in years speaks to the quality of what we build and the credibility we have earned in Jersey City. Buyers are extremely selective right now, but a well-built, well-managed building still commands a premium. We are proud of what our team built, and I wish to take this opportunity to also thank the buyer’s team and principles who worked with us throughout the process”.
 
- For owners who don’t have to move, the decision often comes down to two questions: how their current mortgage rate compares with what a new loan would cost, and whether the move gets them something they truly want. A lender or financial advisor can help put real numbers on the first question. Welsh’s view of the year ahead is upbeat. “I don’t think it’s going to be a bad market,” she says. “I think it’s going to be good.”
+ Located a short walk from the Hudson-Bergen Light Rail’s Garfield Avenue station and minutes from Liberty State Park, 829 Garfield sits near the planned Canal Crossing redevelopment, part of a wave of new residential investment reshaping Bergen-Lafayette. Residences feature upscale finishes and private patios, with direct New York City views from select homes.
 
- Spring Still Leads Waterfront Sales Spring and summer remain the busiest months around Lake Conroe, and waterfront homes lean on them even more than the rest of the market. In 2026, 135 of 234 waterfront sales, about 58%, closed between March and August, according to Welsh’s brokerage data. For other homes in her market area, the share was about 53%, or 1,487 of 2,823 sales.
+ “We are especially proud that 10 percent of the homes at 829 Garfield are affordable, and that this price was achieved with those homes included,” said Shram. “It shows that a high-quality building can serve a broad range of residents and still create real value for our partners.”
 
- Waterfront buyers still shop all year. Ninety-nine waterfront sales closed outside the spring and summer months in 2026, and Welsh closed waterfront sales in November and December. “There’s always somebody out there looking,” she says. For sellers aiming at spring, the winter months are the time to get ready.
+ The sale comes as TAY continues to grow its Jersey City footprint. The company recently launched LAZUL WEST, a 202-unit wellness-forward community at 301 West Side Avenue, and is advancing plans for 365 apartments at 19 Mallory Avenue.
 
- Inspect the Shoreline First The bulkhead, the retaining wall that holds the shoreline in place, is the biggest unknown in many waterfront sales. A pre-listing bulkhead inspection costs nothing to about $500 on Lake Conroe, Welsh says, and repair costs depend on the wall’s age and what’s wrong with it. In one recent sale, the buyer’s inspection found that the entire bulkhead needed to be replaced, with a bid of $50,000. That surprised both sides in the middle of the deal.
+ About TAY Investments
 
- An inspection before listing puts the seller in control. They can make repairs ahead of time or price the home with the work in mind. It also helps with first impressions: if buyers walking the shoreline see a wall that isn’t holding up, Welsh says, they start looking for other problems in the house.
+ TAY Investments is a vertically integrated multifamily private equity real estate developer headquartered in Hackensack, New Jersey. Founded by Yuval Shram, the company develops, constructs, manages and operates residential communities across New Jersey and the broader region, with a focus on quality construction, wellness-forward amenities, and long-term asset ownership. TAY’s growing portfolio is concentrated in New Jersey, where the company works to bring value to both the communities it serves and its shareholders. The company is known for its proprietary Sanctuary amenity wellness concept and its commitment to building healthy communities in properties designed to last for generations.
 
- Prepare for One First Impression Preparing the rest of the home takes time, which is why sellers aiming for spring benefit from starting in winter. Welsh’s prep list includes clearing clutter, bringing in a stager, pressure washing, and making sure every light bulb works and gives off the same color of light. Starting early lets owners finish that work without rushing.
+ About 829 Garfield
 
- In a market with more competition, Welsh advises sellers to take care of everything they reasonably can before the first showing. A home gets one launch, and the buyers who see it in its first weeks form the opinion that sticks. “You’ve got one shot at a first impression,” she says, “so you want it to be as nice as you can get it.”
+ * Address: 829 Garfield Avenue, Jersey City, NJ 07305
+* Neighborhood: Bergen-Lafayette
+* Residences: 110 two- and three-bedroom homes, including a 10 percent affordable set-aside
+* Retail: approximately 10,000 square feet of ground-floor space, anchored by a daycare center
+* Delivered: 2022
+* Sale price: $50 million (approximately $454,500 per unit)
 
- About the Expert: Wendy Welsh is a Realtor and Broker Associate with Coldwell Banker Realty in Willis, Texas. For more than 30 years, she has helped families buy and sell homes across the Lake Conroe area, from waterfront and golf course homes to established neighborhoods, newer communities and larger home sites in Willis, Montgomery, Conroe and beyond.
+ Media contact
+
+ Heather Hook
+
+ KeyCrew
+
+ heather@keycrew.co
+
+ 
 
  Paid Content/Advertising Disclaimer. KeyCrew was compensated for the creation, placement, promotion and distribution of this article on KeyCrew and third-party websites, publications, media and platforms.
 
@@ -32,43 +45,19 @@ The Lake Conroe real estate market heads into 2027 on steadier ground. In 2026, 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/planning-to-sell-a-lake-conroe-home-this-spring-what-the-2026-numbers-show/)
+[Original/Source Press Release](https://keycrew.co/journal/tay-investments-sells-829-garfield-in-jersey-city-for-50-million-record-pricing-for-the-area-of-454545-per-unit/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/lake-conroe-2027-steady-market-spring-prep-key-for-sellers/fcd07ab64425b75ef525b700f5a8a360) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/tay-investments-sells-jersey-city-s-829-garfield-for-50m/8219a6247f58e9aa7a1f6b3c7fb99cec) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2133904092313321519)
+Pickup - [https://x.com](https://twitter.com/i/status/2134059419214233958)
 
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/18/lake-conroe-housing-market-enters-2027-on-steadier-ground-as-spring-selling-season-approaches/)
-
-Pickup - [https://advos.io/en](https://advos.io/en/lake-conroe-housing-market-enters-2027-on-steadier-footing-realtor-says)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/lake-conroe-sellers-face-a-steadier-2027-market-where-preparation-outweighs-timing)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/lake-conroe-sellers-entering-spring-2027-face-a-steadier-more-selective-market)
-
-Pickup - [https://buildingtexasshow.com](https://buildingtexasshow.com/news/lake-conroe-housing-market-enters-2027-on-steadier-footing-as-spring-selling-season-approaches)
-
-Pickup - [https://news.buildingtexasshow.com/noticias](https://news.buildingtexasshow.com/noticias/el-mercado-inmobiliario-de-lake-conroe-entra-en-2027-con-mayor-estabilidad-a-medida-que-se-acerca-la-temporada-de-ventas-de-primavera)
-
-Pickup - [https://burstable.news](https://burstable.news/news/lake-conroe-housing-market-enters-2027-on-steadier-ground-as-sellers-weigh-spring-timing-and-preparation)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/immobilienmarkt-am-lake-conroe-startet-2027-auf-stabilerem-fundament-verkaufer-planen-fruhlingszeitpunkt-und-vorbereitung)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/el-mercado-inmobiliario-de-lake-conroe-entra-en-2027-sobre-terreno-mas-firme-mientras-los-vendedores-sopesan-el-momento-de-primavera-y-la-preparacion)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/le-marche-immobilier-de-lake-conroe-aborde-2027-sur-des-bases-plus-stables-les-vendeurs-pesant-le-moment-du-printemps-et-la-preparation)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/mercado-imobiliario-do-lago-conroe-entra-em-2027-com-bases-mais-estaveis-enquanto-vendedores-avaliam-o-momento-da-primavera-e-a-preparacao)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/lake-conroe-sellers-face-a-steadier-2027-market-where-preparation-outweighs-timing)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/lake-conroe-housing-market-poised-for-steadier-2027-as-spring-selling-season-approaches)
+Pickup - [https://x.com](https://twitter.com/i/status/2134059419994296673)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/18/jinxYkWt.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/18/hint211l.webp)
