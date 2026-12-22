@@ -1,61 +1,42 @@
-# Mitch Gould Brings His Own Brand to the Amazon Category He Helped Build
+# RadarFirst CEO Zach Burnett and VP of Product Alex Layng Accepted into Forbes Technology Council
 
+RadarFirst today announced that CEO Zach Burnett and Vice President of Product Alex Layng have been accepted into the Forbes Technology Council.
 
-In the early 2000s, Mitch Gould helped build Amazon's sports nutrition category by bringing other companies' brands online. In January 2027, he'll add one that bears his family name.
+ A review committee selected Burnett and Layng based on the depth and diversity of their experience. The Council’s acceptance criteria include a track record of contributing to business growth and professional and personal achievement.
 
- “My father and grandfather taught me the retail business when I was growing up in New York,” said Gould, founder and CEO of Gould Nutrition. “When I see Gould on that label, I see their name, too.”
+ “As more companies bring AI into everyday operations, leaders need to agree on who makes the call when something goes wrong and how they’ll explain that decision afterward,” said Zach Burnett, CEO of RadarFirst. “I’m looking forward to exchanging ideas with other technology leaders and sharing what we’ve learned from helping organizations make those decisions under pressure.”
 
- Amazon opened its Health & Personal Care store 23 years ago this month. Today, Amazon's nutrition business represents a multibillion-dollar market, with estimated U.S. sales of $19.9 billion in the 12 months ending September 2025 for the product category measured, up approximately 21% year over year.
+ As members, Burnett and Layng will connect with fellow technology executives in a private forum and have opportunities to share their perspectives through original articles and Expert Panels on Forbes.com. Their contributions will draw on RadarFirst’s work helping organizations respond to privacy and AI incidents, assess regulatory obligations, and document decisions.
 
- For Gould, who has spent decades gauging demand for sports nutrition products, the strategy starts in the search bar. Market research firm Flapen estimates 32,000 annual U.S. Amazon searches for “creatine and collagen” and another 36,000 for “creatine and collagen for women.”
+ “An AI incident can stem from something as routine as a vendor update or an unexpected model output and have significant downstream consequences for an organization,” said Alex Layng, Vice President of Product at RadarFirst. “As AI adoption accelerates, organizations need to be able to consistently answer three fundamental questions. What happened, what did we do about it, and why? I am excited to join the Council and bring a product perspective to how we operationalize AI governance across the business.”
 
- “The word that jumped out at me was ‘and,’” Gould said. “Shoppers are already putting those two ingredients together in one search. Doc and I put them together in one scoop.”
+ Burnett and Layng will also have access to Forbes Councils’ member concierge team, membership-branded marketing materials, and complimentary membership in EXEC, a travel, lifestyle, and business benefits program.
 
- Gould's partner in bringing both nutritional formulas to Amazon is Dr. Joseph R. Purita, a board-certified orthopedic surgeon and regenerative medicine pioneer he's known for more than 20 years. As co-owner and Chief Medical Director of Gould Nutrition, Purita helped determine which products to bring to market and developed both formulas.
+ For more than a decade, RadarFirst has helped highly regulated organizations operationalize complex incident and regulatory decisions through structured, repeatable, and defensible processes.
 
- “I've spent years explaining to retailers why a product deserves space on their shelves,” Gould said. “When Dr. Purita and I sat down to talk about our own line, we asked ourselves, ‘What would someone take off the kitchen counter to make room for it?’”
+ About RadarFirst RadarFirst is a privacy and AI incident management platform that helps organizations respond quickly and consistently as events become more frequent and complex. The platform helps teams document the reasoning behind their decisions.
 
- “Our goal was not simply to combine popular ingredients, but to develop purposeful formulations informed by nutritional science,” said Purita. “We wanted to make it easier for consumers to incorporate science-informed nutrition into their daily routines, with an emphasis on cellular health, muscle health and healthy aging.”
+ RadarFirst’s patented, deterministic legal engine applies codified laws to the facts of an event. It helps teams determine whether the event constitutes an incident, assess potential harm, identify applicable regulatory obligations, and decide how to respond. The platform records those assessments and decisions for audit and review.
 
- Science-Informed Formulations and Ingredient Transparency Mitochondrial Complete™ combines nicotinamide riboside (NR) and nicotinamide mononucleotide (NMN). The body can use either to make NAD+, a naturally occurring coenzyme that plays an important role in cellular energy metabolism. The patent-pending formula also includes PQQ, trans-resveratrol, quercetin and other complementary ingredients. A 30-serving supply will retail for $99.99, or about $3.33 per serving.
+ RadarFirst has more than a decade of experience supporting privacy incident management. Its platform has helped organizations manage more than 1 million incidents, delivered 4 million regulatory decisions and helped protect more than $2 trillion in revenue.
 
- Advanced Creatine + Collagen™ delivers 5 grams of creatine monohydrate and 10 grams of collagen protein in one scoop, along with complementary nutrients. The formula is designed to support muscle strength, physical performance and everyday nutrition. A 30-serving pouch will retail for $49.99, or about $1.67 per serving.
+ Leading enterprises use RadarFirst to help privacy, legal, security and AI governance teams handle higher incident volumes, make consistent decisions and demonstrate accountability.
 
- Both products are manufactured in Miami, Florida, with clearly disclosed ingredient quantities. Every production lot undergoes independent potency testing by Eurofins, a third-party laboratory approved by Amazon, along with in-house microbiological testing as part of Gould Nutrition's quality control process.
-
- The Evolution of Nutrition™ After decades of helping other companies bring their products to market, Gould is applying his retail and sports nutrition industry experience to building a brand of his own.
-
- Gould Nutrition's Evolution of Nutrition™ philosophy brings together physician ownership, medical expertise, science-informed formulations, ingredient transparency and manufacturing quality, with an emphasis on making purposeful nutrition part of consumers' everyday routines.
-
- For Gould, however, the ultimate measure of success will extend beyond the initial launch.
-
- “I'm so excited to hear that first ping when someone orders Creatine + Collagen or Mitochondrial Complete,” Gould said. “But the order I'm really looking forward to is the one that comes 30 servings later.”
-
- Both products are scheduled to be available nationwide in January 2027 on Amazon and at GouldNutrition.com.
-
- About [Gould Nutrition](https://gouldnutrition.com/) Founded by Mitch Gould and headquartered in Boca Raton, Florida, Gould Nutrition is a physician-owned consumer nutrition company dedicated to making science-informed nutrition more purposeful, transparent, and accessible. Built around its Evolution of Nutrition™ philosophy, the company combines Gould's decades of sports nutrition and retail industry experience with the medical expertise of Dr. Joseph R. Purita, a recognized figure in regenerative medicine who serves as co-owner and Chief Medical Director.
-
- Gould has represented and built brands for celebrity and athlete clients including Steven Seagal, the late Hulk Hogan, Ronnie Coleman, the late Bob Wall, and Chuck Liddell.
-
- To learn more about Gould Nutrition, its products and the science behind its Evolution of Nutrition™ philosophy, visit GouldNutrition.com. Follow Gould Nutrition on Instagram and subscribe to its YouTube channel for educational videos, expert discussions, podcasts and insights into nutrition, longevity and healthy aging.
-
- These statements have not been evaluated by the Food and Drug Administration. These products are not intended to diagnose, treat, cure, or prevent any disease. 
+ About Forbes Councils Forbes Councils is a collective of invitation-only communities created in partnership with Forbes and the expert community builders who founded Young Entrepreneur Council (YEC). In Forbes Councils, exceptional business owners and leaders come together with the people and resources that can help them thrive. 
 
 ---
 
-[Original/Source Press Release](https://newsworthy.ai/news/202612223309/mitch-gould-brings-his-own-brand-to-the-amazon-category-he-helped-build)
+[Original/Source Press Release](https://newsworthy.ai/news/202612223307/radarfirst-ceo-zach-burnett-and-vp-of-product-alex-layng-accepted-into-forbes-technology-council)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/gould-nutrition-to-launch-science-informed-supplements-on-amazon-in-2027/5414a33cfa7d772b163b21da627589c3) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/radarfirst-ceo-and-vp-join-forbes-technology-council/4aef1b1635c192e65cfaf74e10c4a476) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135324679032144082)
-
-Pickup - [https://x.com](https://twitter.com/i/status/2135324678625399289)
+Pickup - [https://x.com](https://twitter.com/i/status/2135392646352749013)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/22/pintswhx.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/22/ninat3Hk.webp)
