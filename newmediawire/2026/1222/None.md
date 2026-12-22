@@ -1,103 +1,66 @@
-# Glow Holdings Names Quantum Stratos Founder Dayker Corrales Chief Operating Officer to Lead Development and Commercialization of Its Mining Technology Platform
+# AI's Next Evolution Is Vertical: How Mobilewalla Aims to Help Make That a Reality
 
-LAS VEGAS, NV - December 22, 2026 (NEWMEDIAWIRE) - Glow Holdings, Inc. (OTCID: GLOH) (“Glow” or the “Company”), a technology holding company focused on the acquisition, modernization, development and commercialization of software technologies and intellectual property, today announced the appointment of Dayker Jose Corrales Voscán as Chief Operating Officer, effective immediately. The appointment places the founder of the Quantum Stratos platform at the head of the Company’s operations as Glow advances its plan to develop and commercialize the technology.
+By Meg Flippin, Benzinga
 
- Mr. Corrales is the founder of Quantum Stratos Innovaciones, C.A. and the seller of the Quantum Stratos mining software and related intellectual property that Glow acquired on December 15, 2026. As Chief Operating Officer, he will lead the development, technical validation and planned commercialization of the Quantum Stratos platform and oversee the Company’s operations in Latin America, reporting to Daniela Carolina Mujica Chacon, President and Chief Executive Officer.
+ Vertical AI is the next way to play AI. Mobilewalla is making it a reality. Click here to learn how.
 
- Mr. Corrales brings to Glow a combination of mining industry experience, engineering expertise, technology development and entrepreneurial leadership, complementing the Company’s strategy to develop and commercialize specialized industrial software. His path to Glow began in the field. From 2022 to 2024 he worked as an analyst engineer at Corporación Venezolana de Guayana in its Geology and Planimetric Analysis of Mineral Deposits department, where he helped plan exploration, evaluation and development work on mineral deposits. His work included coordinating soil studies, planimetric surveys and geological characterization to assess whether mining projects were technically feasible, and reviewing environmental and mining permits for regulatory compliance.
+ DETROIT, MI - December 22, 2026 (NEWMEDIAWIRE) - The first iteration of artificial intelligence has been all about building general-purpose AI that can handle broad tasks for individuals and companies. Known as horizontal AI, tools like ChatGPT, Claude and Gemini can help individuals manage their lives and boost worker productivity through features like email assistants and chatbots, but their use in enhancing core operations of companies has proven elusive.
 
- That work put him at the center of the problem Quantum Stratos is designed to address. Evaluating a single deposit meant bringing together survey data, soil and geological studies, maps and permit records produced by different teams in different formats. In 2024, he founded Quantum Stratos Innovaciones, C.A. to build software that would connect that information and make it easier for technical teams to act on. As President of Quantum Stratos, he defined its business model, oversaw technology projects for the mining sector, led the design and implementation of traceability and information systems for mining operations, and built relationships with operators, suppliers and regulatory authorities.
+ ![](https://newmediawire.s3.amazonaws.com/6b2a8e57da846f752dd2ee40_1_1797960582218_lzxdde?1797960583209)
 
- What He Brings to Glow
+ The economics of profitability has been another big challenge for horizontal AI. There’s the sheer cost associated with collecting and storing all the zetabytes of data needed to train these AI models. Plus the massive energy demands and soaring prices of specialized chips required to train and run them.
 
- Management believes Mr. Corrales combines field-level mining engineering experience with the hands-on experience of building a technology company, a combination it views as well suited to the next phase of Quantum Stratos:
+ Finally, the question of value – horizontal AI has created enormous value for individuals, who can only pay so much, and limited value for enterprises, mostly in employee productivity rather than core operations. It can't tell a telecom carrier exactly who is winning share in its key battlegrounds, or tell a retailer which five stores to close in a market. Enterprise use in core operations is what has always made technology companies valuable, so until AI gets there, the AI companies' path to profitability stays unclear.
 
- * Knowledge of the platform. As the founder of Quantum Stratos, he is closely familiar with the software’s architecture, its intended applications and the problems it was built to solve, providing continuity as Glow modernizes and develops the platform.
-* Hands-on technical experience. His background in mineral deposit analysis, planimetric surveying and mining project planning provides direct insight into industry workflows and the specialized geological and mine-planning technologies that Quantum Stratos is intended to complement.
-* Regulatory and permitting experience. His experience reviewing environmental and mining permits and representing Quantum Stratos before regulatory bodies is expected to help Glow work through the permitting and compliance requirements of the markets it pursues.
-* Industry relationships in Latin America. Through Quantum Stratos, he has worked with mining operators, suppliers and other participants in the region’s mining value chain, which Glow believes will support its efforts to establish pilot programs and commercial relationships.
+ Just look to OpenAI’s delayed IPO for evidence. Earlier this year, the company was reportedly targeting a valuation of at least $1.4 trillion. But with profit eluding the AI company - and projected cash burn surging to $45 billion, according to The Information, - its latest funding round was reportedly reduced to $1.25 trillion and its IPO pushed out to 2027.
 
- Mr. Corrales holds a degree in Industrial Engineering from Instituto Universitario Politecnico Santiago Marino and speaks Spanish, English and Portuguese.
+ Lenders are also reportedly imposing stricter criteria on OpenAI, including shorter loan financing contracts due to concerns about its creditworthiness, which will make it harder to bankroll its investment in computing power. That is particularly problematic because financing is one of the fastest ways AI companies like OpenAI have been able to grow their businesses.
 
- “Dayker has lived the problem Quantum Stratos is designed to solve,” said Ms. Mujica Chacon. “He has done the field work, worked through the permits and built the platform from the ground up. Bringing its founder into the role of Chief Operating Officer gives us continuity, technical depth and practical industry knowledge at an important stage. We believe his leadership strengthens our ability to develop Quantum Stratos and build the relationships needed for commercialization.”
+ Mobilewalla says the next phase of AI lies in the middle layer. Learn more at Mobilewalla. Click here.
 
- “I started Quantum Stratos because I saw how much time technical teams spent piecing information together before they could make a decision,” said Mr. Corrales. “Joining Glow gives me the opportunity to keep building that solution with the support of a public company. My focus will be on strengthening the platform’s technical foundation, validating it with mining professionals and building the relationships needed to bring it to market responsibly.”
+ The Old Way Of Doing AI Isn’t Enough
 
- The Company intends to keep shareholders informed of material developments as it advances its technology development and commercialization initiatives.
+ Horizontal AI runs into two problems when it is put to work on a company's operations. The first is data. Foundation models are trained on what is publicly available: the open web, books, public filings. The information that actually runs a business sits in proprietary systems, or isn't collected anywhere at all: who its customers are, what they buy, when they leave and where they go. A model can't learn, or look up, what it has never seen.
 
- Glow’s technology operations remain in the pre-commercialization stage and have not yet generated revenue. The Company intends to advance the development, modernization and future commercialization of its technology platforms under its expanded management team.
+ The second, and bigger, problem is the technology horizontal AI uses to gather information, analyze it and give a response in seconds. Known as Retrieval-Augmented Generation, or RAG, these systems are designed to pull relevant facts from publicly available documents before generating an answer. To do that, the system chops documents into tiny snippets and converts the words into what are known as vectors. When a user asks a question, the AI translates the prompt into vectors and looks for the snippets closest in meaning. The result is answers that are close but not always exact, with occasional hallucinations, which may be good enough for casual users but not for enterprises making high-stakes financial, legal or operational decisions.
 
- About Glow Holdings, Inc.
+ Plus, standard RAG works best with text because it breaks words into chunks. When it encounters raw data like GPS coordinates, live sensor feeds or complex financial spreadsheets, it can’t translate them cleanly without a middle layer. So even when a company hands a general-purpose model the right data, the machinery for retrieving it isn't built to use it.
 
- Glow Holdings, Inc. (OTCID: GLOH) is a Nevada-incorporated technology holding company focused on the acquisition, modernization, development and commercialization of software technologies and intellectual property. Through its Acquire. Modernize. Scale. strategy, the Company seeks to build a diversified portfolio of technology platforms with applications across artificial intelligence, intelligent automation, enterprise software, industrial technologies, operational analytics and systems integration. Glow's growth strategy combines technology development, strategic acquisitions and international market expansion, with a geographic focus on the United States and Latin America. The Company is subject to the periodic reporting requirements of the Securities Exchange Act of 1934. Its public filings are available through the SEC's EDGAR database at www.sec.gov under CIK 0001114859.
+ Put another way, AI is following the same path the software industry took. The first companies to get big were the makers of foundational technology: databases from Oracle and Sybase, messaging from TIBCO and IBM. They were powerful, but enterprises couldn't apply them directly to the work that ran their businesses, such as payroll, HR or inventory control. The real value came next, from companies like SAP, PeopleSoft, Siebel and later Salesforce, which built specialized applications - enterprise resource planning, specialized billing systems or customer relationship management, that are tailored to specific industries. Today's foundation-model companies are the Oracles of the AI era; the next wave of value will go to the companies that build vertical stacks on top of them.
 
- For additional information, visit www.glowholdingsinc.com.
+ AI At A Crossroads
 
- Forward-Looking Statements
+ AI could follow the same path, with value shifting toward software and applications specialized and customized for specific tasks. Vertical AI is that middle layer, and that’s where Mobilewalla Inc., a provider of AI-powered consumer and market intelligence, says it comes in.
 
- This press release contains forward-looking statements concerning the Company's management, business and growth strategy, the development and planned commercialization of the Quantum Stratos technology platform, and its operations in Latin America.
+ The company, which is gearing up to go public via a SPAC deal with SPACSphere Acquisition Corp (NASDAQ: SSAC) in a deal anticipated to close in the first quarter of 2027, says it has built a proprietary vertical AI stack that sits between foundation models and the data a business actually runs on. Instead of chopping text into snippets, its retrieval layer queries each kind of data in its native form, whether databases, time series, maps or relationship graphs, and combines the results into a single answer. An orchestration layer then plans the work the way a database plans a query: it breaks a question into steps, picks the fastest and cheapest route to a correct answer, then checks the result and cites its sources. This is the layer horizontal AI is missing, and the one Mobilewalla describes as its core. The outcome, the company says, is answers that are exact and verifiable rather than merely close.
 
- These statements reflect management's current expectations and assumptions and are subject to risks and uncertainties that may cause actual results to differ materially from those expressed or implied. Such risks include, among others, the Company's early-stage technology operations, limited financial resources, availability of capital, substantial doubt regarding its ability to continue as a going concern, the Company's ability to retain and integrate key personnel, technology functionality and development, intellectual property ownership and protection, market acceptance, competition, potential shareholder dilution, international operating risks, political and economic conditions in Venezuela, and applicable U.S. sanctions and export control requirements. There can be no assurance that the Company will achieve its stated technology development, commercialization or revenue objectives.
+ That stack also runs on data horizontal AI can't reach, because Mobilewalla provides it. The company says it takes in more than 50 billion raw signals a day, strips out noisy and unreliable ones, then cleans, de-duplicates and resolves the rest into a decade-deep record of aggregated consumer behavior that isn't available publicly. Its proprietary compression shrinks that data 10 to 25 times, compared with a typical ratio of about 2 to 1, reports Mobilewalla. That makes keeping years of data at this scale affordable, where cloud storage costs would otherwise be prohibitive.
 
- Additional information concerning these and other risks is contained in the Company's filings with the U.S. Securities and Exchange Commission, including its applicable prospectus and prospectus supplements. Information contained on the Company's websites is not incorporated by reference into this press release.
+ Currently, Mobilewalla is focused on the telecom industry with its Telescope vertical AI platform, but the company says its middle layer can sit between horizontal AI and any data-heavy sector from financial services to retail.
 
- Forward-looking statements speak only as of the date of this release, and the Company undertakes no obligation to update them except as required by applicable law.
+ Just like the enterprise software industry went from general-purpose to specialized, AI could follow the same path. With its proprietary middle layer, Mobilewalla wants to be an important player in that evolution. To learn more, click here.
 
- No Offer or Solicitation
+ Featured Image from Shutterstock.
 
- This press release is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to purchase any securities. Any registered offering of the Company's securities is made only by means of the applicable prospectus available through the SEC's EDGAR database.
+ This content was originally published on Benzinga. Read further disclosures here.
 
- Company Contact
-
- Glow Holdings, Inc.732 S. 6th Street, Suite RLas Vegas, Nevada 89101Telephone: (432) 200-4958Email: ir@glowholdingsinc.com
-
-View the original release on www.newmediawire.com 
+ This post contains sponsored content and was created in collaboration with a third-party partner. Benzinga is a publisher and does not provide personalized investment advice or act as a broker or dealer. This content is for informational purposes only and is not intended to be investing advice or an offer or solicitation to buy or sell any security. 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/glow-holdings-names-quantum-stratos-founder-dayker-corrales-chief-operating-officer-to-lead-development-and-commercialization-of-its-mining-technology-platform-7092053)
+[Original/Source Press Release](https://www.newmediawire.com/news/ai-s-next-evolution-is-vertical-how-mobilewalla-aims-to-help-make-that-a-reality-7092061)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/glow-holdings-names-quantum-stratos-founder-as-coo/84717b55012942828c7a35633e7f6dda) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/mobilewalla-bets-on-vertical-ai-as-the-next-big-enterprise-play/022b73b7af76652dc90f86c3074248f5) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135369988957409504)
+Pickup - [https://x.com](https://twitter.com/i/status/2135441766450970867)
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135369992048648256)
-
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/22/glow-holdings-appoints-quantum-stratos-founder-as-coo-to-lead-mining-technology-commercialization/)
-
-Pickup - [https://advos.io/en](https://advos.io/en/glow-holdings-taps-quantum-stratos-founder-as-coo-to-lead-mining-software-push)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/glow-holdings-appoints-quantum-stratos-founder-as-coo-to-drive-mining-technology-platform)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/glow-holdings-appoints-quantum-stratos-founder-as-coo-to-drive-mining-technology-platform)
-
-Pickup - [https://burstable.news](https://burstable.news/news/glow-holdings-taps-quantum-stratos-founder-as-coo-to-drive-mining-software-commercialization)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/glow-holdings-holt-quantum-stratos-grunder-als-coo-um-die-kommerzialisierung-der-mining-software-voranzutreiben)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/glow-holdings-nombra-al-fundador-de-quantum-stratos-como-coo-para-impulsar-la-comercializacion-de-su-software-minero)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/glow-holdings-nomme-le-fondateur-de-quantum-stratos-au-poste-de-coo-pour-accelerer-la-commercialisation-de-son-logiciel-minier)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/glow-holdings-nomeia-fundador-da-quantum-stratos-como-coo-para-impulsionar-a-comercializacao-de-software-de-mineracao)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/glow-holdings-appoints-quantum-stratos-founder-as-coo-to-drive-mining-technology-commercialization)
-
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/glow-holdings-appoints-quantum-stratos-founder-as-coo-to-drive-mining-technology-platform)
-
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/glow-holdings-appoints-quantum-stratos-founder-as-coo-to-drive-mining-technology-commercialization)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/glow-holdings-appoints-quantum-stratos-founder-dayker-corrales-as-coo-to-lead-mining-technology-platform)
-
-Pickup - [https://fishervista.com/en](https://fishervista.com/en/glow-holdings-appoints-quantum-stratos-founder-as-coo-to-drive-mining-tech-commercialization)
-
-Pickup - [https://mining.in-focus.news/mining-news](https://mining.in-focus.news/mining-news/glow-holdings-appoints-quantum-stratos-founder-as-coo-to-drive-mining-technology-commercialization)
+Pickup - [https://x.com](https://twitter.com/i/status/2135441768774574323)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/22/kiwit146.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/22/harpZl1r.webp)
