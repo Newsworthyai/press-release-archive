@@ -1,46 +1,56 @@
-# Sino Biological Receives Scientist.com's 2026 Supplier Recognition Award for the Second Consecutive Year
+# Kaplan Fox Announces an Investigation of Freedom Holding Corp. (NASDAQ: FRHC) on Behalf of Long-Term Investors
 
-Recognized for Its Continued Contributions to the Scientist.com Platform and Commitment to Supporting the Global Life Science Research Community
+NEW YORK, NY - December 21, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
 
- HOUSTON, TEXAS - December 21, 2026 (NEWMEDIAWIRE) - Sino Biological, Inc. (Shenzhen Stock Exchange: 301047.SZ), a global leader in recombinant technology, is proud to announce that it has been selected as a recipient of Scientist.com’s 2026 Supplier Recognition Award, marking the second consecutive year the company has received this recognition.
+ CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
 
- This back-to-back recognition reflects Sino Biological’s continued contributions to the Scientist.com platform and its ongoing commitment to delivering reliable scientific products and research services to the global life science community. It also highlights the strength of the longstanding collaboration between the two organizations in supporting researchers and advancing scientific discovery.
+ If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing ffox@kaplanfox.com or by calling (212) 329-8566.
 
- As a global life science solutions provider, Sino Biological is dedicated to empowering scientific research and biopharmaceutical development worldwide. The company offers a comprehensive portfolio of high-quality recombinant proteins, antibodies, assay kits, and integrated research services, supporting researchers and biopharmaceutical companies across diverse areas of life science research and drug discovery.
+ ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
 
- Through its collaboration with Scientist.com, Sino Biological continues to expand its reach within the global research ecosystem, making its scientific products and services more accessible to researchers worldwide. The partnership provides an important channel for connecting scientific capabilities with the evolving needs of the biopharmaceutical industry.
+ On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
 
- “Receiving this recognition from Scientist.com for the second consecutive year is a meaningful milestone for Sino Biological. We greatly value our partnership with Scientist.com and appreciate the continued trust and recognition. This achievement reflects the dedication of our teams to supporting researchers with high-quality products, dependable services, and scientific expertise. We look forward to strengthening our collaboration and contributing to the global life science research community in the years ahead,” said Dr. Rob Burgess, Chief Business Officer of SignoBio Inc. (formerly Sino Biological US, Inc.).
+ According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
 
- Sino Biological remains committed to strengthening its global presence and supporting scientific innovation through continuous improvements in product quality, service capabilities, and customer experience.
+ As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
 
- Looking ahead, Sino Biological remains committed to advancing life science research and supporting the global scientific community through high-quality products, innovative solutions, and dedicated services.
+ On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
 
- About Sino Biological
+ CLICK HERE TO LEARN MORE
 
- Sino Biological is a global biotechnology company specializing in recombinant protein production, antibody development, and contract research services. With a comprehensive portfolio of high-quality biological reagents and integrated CRO capabilities, the company supports scientific research and drug discovery across infectious diseases, immunology, oncology, cell therapy, and other key areas of life science research. Through continuous innovation and a commitment to quality, Sino Biological strives to empower researchers worldwide with reliable scientific tools and solutions. To learn more, visit www.sinobiological.com or follow Sino Biological on LinkedIn and @SinoInc on X (formerly Twitter).
+ WHY CONTACT KAPLAN FOX?
 
- About Scientist.com
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
 
- Scientist.com is an AI-powered R&D procurement platform for the life sciences industry. It connects researchers at leading pharmaceutical and biotechnology companies with a global network of qualified suppliers, streamlining the sourcing and procurement of research products and services. Through its technology-enabled platform, Scientist.com helps accelerate scientific discovery and foster collaboration across the global life science ecosystem. Learn more at www.scientist.com.
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
 
- For media inquiries or partnership opportunities, please contact:
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
 
- Sino Biological, Inc.gmo@sinobiological.cnwww.sinobiological.com
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
-View the original release on www.newmediawire.com 
+ If you have any questions about this investigation, please contact:
+
+ CONTACT:Frederic S. FoxKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8566ffox@kaplanfox.com
+
+ Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
+
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
+
+ https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/sino-biological-receives-scientist-com-s-2026-supplier-recognition-award-for-the-second-consecutive-year-7092039)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-announces-an-investigation-of-freedom-holding-corp-nasdaq-frhc-on-behalf-of-long-term-investors-7092051)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/sino-biological-wins-scientist-com-2026-supplier-award-second-year-running/e7bd0ce4765ebafac33d7efd6b50c5ef) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-frhc-after-sec-fraud-charges/e7a2c914b014fd3ebdcd06856de6ed49) 
 
+
+Pickup - [https://x.com](https://twitter.com/i/status/2135147146697494745)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/21/roamT_wu.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/21/wolfUYv1.webp)
