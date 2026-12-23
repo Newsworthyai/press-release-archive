@@ -1,66 +1,56 @@
-# AI's Next Evolution Is Vertical: How Mobilewalla Aims to Help Make That a Reality
+# Kaplan Fox is Investigating Freedom Holding Corp. (NASDAQ: FRHC) and its Officers for Potential Securities Law Violations
 
-By Meg Flippin, Benzinga
+NEW YORK, NY - December 22, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
 
- Vertical AI is the next way to play AI. Mobilewalla is making it a reality. Click here to learn how.
+ CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
 
- DETROIT, MI - December 22, 2026 (NEWMEDIAWIRE) - The first iteration of artificial intelligence has been all about building general-purpose AI that can handle broad tasks for individuals and companies. Known as horizontal AI, tools like ChatGPT, Claude and Gemini can help individuals manage their lives and boost worker productivity through features like email assistants and chatbots, but their use in enhancing core operations of companies has proven elusive.
+ If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing ffox@kaplanfox.com or by calling (212) 329-8566.
 
- ![](https://newmediawire.s3.amazonaws.com/6b2a8e57da846f752dd2ee40_1_1797960582218_lzxdde?1797960583209)
+ ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
 
- The economics of profitability has been another big challenge for horizontal AI. There’s the sheer cost associated with collecting and storing all the zetabytes of data needed to train these AI models. Plus the massive energy demands and soaring prices of specialized chips required to train and run them.
+ On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
 
- Finally, the question of value – horizontal AI has created enormous value for individuals, who can only pay so much, and limited value for enterprises, mostly in employee productivity rather than core operations. It can't tell a telecom carrier exactly who is winning share in its key battlegrounds, or tell a retailer which five stores to close in a market. Enterprise use in core operations is what has always made technology companies valuable, so until AI gets there, the AI companies' path to profitability stays unclear.
+ According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
 
- Just look to OpenAI’s delayed IPO for evidence. Earlier this year, the company was reportedly targeting a valuation of at least $1.4 trillion. But with profit eluding the AI company - and projected cash burn surging to $45 billion, according to The Information, - its latest funding round was reportedly reduced to $1.25 trillion and its IPO pushed out to 2027.
+ As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
 
- Lenders are also reportedly imposing stricter criteria on OpenAI, including shorter loan financing contracts due to concerns about its creditworthiness, which will make it harder to bankroll its investment in computing power. That is particularly problematic because financing is one of the fastest ways AI companies like OpenAI have been able to grow their businesses.
+ On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
 
- Mobilewalla says the next phase of AI lies in the middle layer. Learn more at Mobilewalla. Click here.
+ CLICK HERE TO LEARN MORE
 
- The Old Way Of Doing AI Isn’t Enough
+ WHY CONTACT KAPLAN FOX?
 
- Horizontal AI runs into two problems when it is put to work on a company's operations. The first is data. Foundation models are trained on what is publicly available: the open web, books, public filings. The information that actually runs a business sits in proprietary systems, or isn't collected anywhere at all: who its customers are, what they buy, when they leave and where they go. A model can't learn, or look up, what it has never seen.
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
 
- The second, and bigger, problem is the technology horizontal AI uses to gather information, analyze it and give a response in seconds. Known as Retrieval-Augmented Generation, or RAG, these systems are designed to pull relevant facts from publicly available documents before generating an answer. To do that, the system chops documents into tiny snippets and converts the words into what are known as vectors. When a user asks a question, the AI translates the prompt into vectors and looks for the snippets closest in meaning. The result is answers that are close but not always exact, with occasional hallucinations, which may be good enough for casual users but not for enterprises making high-stakes financial, legal or operational decisions.
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
 
- Plus, standard RAG works best with text because it breaks words into chunks. When it encounters raw data like GPS coordinates, live sensor feeds or complex financial spreadsheets, it can’t translate them cleanly without a middle layer. So even when a company hands a general-purpose model the right data, the machinery for retrieving it isn't built to use it.
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
 
- Put another way, AI is following the same path the software industry took. The first companies to get big were the makers of foundational technology: databases from Oracle and Sybase, messaging from TIBCO and IBM. They were powerful, but enterprises couldn't apply them directly to the work that ran their businesses, such as payroll, HR or inventory control. The real value came next, from companies like SAP, PeopleSoft, Siebel and later Salesforce, which built specialized applications - enterprise resource planning, specialized billing systems or customer relationship management, that are tailored to specific industries. Today's foundation-model companies are the Oracles of the AI era; the next wave of value will go to the companies that build vertical stacks on top of them.
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
- AI At A Crossroads
+ If you have any questions about this investigation, please contact:
 
- AI could follow the same path, with value shifting toward software and applications specialized and customized for specific tasks. Vertical AI is that middle layer, and that’s where Mobilewalla Inc., a provider of AI-powered consumer and market intelligence, says it comes in.
+ CONTACT:Frederic S. FoxKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8566ffox@kaplanfox.com
 
- The company, which is gearing up to go public via a SPAC deal with SPACSphere Acquisition Corp (NASDAQ: SSAC) in a deal anticipated to close in the first quarter of 2027, says it has built a proprietary vertical AI stack that sits between foundation models and the data a business actually runs on. Instead of chopping text into snippets, its retrieval layer queries each kind of data in its native form, whether databases, time series, maps or relationship graphs, and combines the results into a single answer. An orchestration layer then plans the work the way a database plans a query: it breaks a question into steps, picks the fastest and cheapest route to a correct answer, then checks the result and cites its sources. This is the layer horizontal AI is missing, and the one Mobilewalla describes as its core. The outcome, the company says, is answers that are exact and verifiable rather than merely close.
+ Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
 
- That stack also runs on data horizontal AI can't reach, because Mobilewalla provides it. The company says it takes in more than 50 billion raw signals a day, strips out noisy and unreliable ones, then cleans, de-duplicates and resolves the rest into a decade-deep record of aggregated consumer behavior that isn't available publicly. Its proprietary compression shrinks that data 10 to 25 times, compared with a typical ratio of about 2 to 1, reports Mobilewalla. That makes keeping years of data at this scale affordable, where cloud storage costs would otherwise be prohibitive.
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- Currently, Mobilewalla is focused on the telecom industry with its Telescope vertical AI platform, but the company says its middle layer can sit between horizontal AI and any data-heavy sector from financial services to retail.
-
- Just like the enterprise software industry went from general-purpose to specialized, AI could follow the same path. With its proprietary middle layer, Mobilewalla wants to be an important player in that evolution. To learn more, click here.
-
- Featured Image from Shutterstock.
-
- This content was originally published on Benzinga. Read further disclosures here.
-
- This post contains sponsored content and was created in collaboration with a third-party partner. Benzinga is a publisher and does not provide personalized investment advice or act as a broker or dealer. This content is for informational purposes only and is not intended to be investing advice or an offer or solicitation to buy or sell any security. 
+ https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/ai-s-next-evolution-is-vertical-how-mobilewalla-aims-to-help-make-that-a-reality-7092061)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-is-investigating-freedom-holding-corp-nasdaq-frhc-and-its-officers-for-potential-securities-law-violations-7092072)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/mobilewalla-bets-on-vertical-ai-as-the-next-big-enterprise-play/022b73b7af76652dc90f86c3074248f5) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-frhc-after-sec-fraud-charges/1b26c06c3a8b9cef54e4fea0ccf18145) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135441766450970867)
-
-Pickup - [https://x.com](https://twitter.com/i/status/2135441768774574323)
+Pickup - [https://x.com](https://twitter.com/i/status/2135505946759553327)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/22/harpZl1r.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/22/quipkiaZ.webp)
