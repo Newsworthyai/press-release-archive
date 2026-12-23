@@ -1,22 +1,44 @@
-# Omega Law Group Sponsors Children's Assessment Center Houston Holiday Party
+# Woodbridge Pacific Group Wins Big in SoCal MAME Awards
 
-HOUSTON, TX, December 22, 2026 /24-7PressRelease/ -- Omega Law Group proudly sponsored the 2026 Spirit of Winter holiday program hosted by the Children's Assessment Center in Houston. The center provides a safe haven for children who have experienced sexual abuse and their families, a place where they can receive the care and treatment they deserve. Its services include forensic, medical, mental health and family advocacy programs.   Through Spirit of Winter, community members provide holiday gifts to children and caregivers served by the center. This season's program set out to provide gifts for more than 1,500 children and caregivers, and volunteers wrapped gifts, organized toy donations and helped host a children's party in the center's Activity Center. This year's sponsors include presenting sponsor EOG, Energy Transfer, OxyChem and the Houston sexual abuse lawyers at Omega Law Group.  Robin Saghian, founding partner of Omega Law Group, said of the firm's sponsorship:  "The holidays are a time to bring people together, spread kindness and create meaningful memories for children and families. At Omega Law Group, we believe our commitment to the community extends far beyond the work we do as attorneys. We are grateful for the opportunity to support the Children's Assessment Center and its incredible efforts to bring joy, comfort and hope to the children they serve. We look forward to continuing our partnership and finding more ways to make a positive difference in the community."   A representative from the Children's Assessment Center said of the sponsorship:  "Omega Law's generous support of our Spirit of Winter Children's Holiday Party helps make the season brighter for children and families on their healing journey after child sexual abuse. Their partnership ensures that children can experience the warmth, excitement and wonder of the holidays while creating cherished memories with their families. We are grateful for Omega Law's commitment to bringing joy, hope and holiday cheer to those served at the Children's Assessment Center."  About Omega Law Group  Omega Law Group has extensive experience handling personal injury claims for clients who turn to it for support after accidents caused by the negligence of other parties. The firm also handles sexual abuse and employment law cases in Texas and California.   Omega Law Group is a premier firm with more than 20 experienced attorneys. Recognized with multiple accolades for legal excellence, the firm is committed to delivering outstanding client service and ensuring every client feels supported throughout their case.  Team members provide dedicated, personalized assistance to clients and believe in giving back to the community through events such as the Children's Assessment Center's Spirit of Winter program. The team is also available 24/7 to people who need legal help.   Contact the firm today for more information about its services.   Original Source 
+MISSION VIEJO, CA, December 22, 2026 /24-7PressRelease/ -- Woodbridge Pacific Group (WPG) took 8 SoCal MAME Awards for design collections in California's preferred desert locales. Top awards included Home of the Year for Daybreak at Cotino™, a Storyliving by Disney™ community in Rancho Mirage. Solace at Miralon took top honors for Plan Two's Architectural Design, its Interior Merchandising and for Storytelling through Merchandising.   WPG SoCal MAME Finalists included Plan Four at Solace for Architectural Design, and Solace as an Architectural Series. Solace Plan Four and Daybreak were Finalists for Interior Merchandising of the model homes.   Hannouche Architects in Newport Beach, California was the architectural firm for all design collections. Chameleon Design of Costa Mesa, California created each model home's interior merchandising. All honors were showcased at the November 14 awards ceremonies at the Westin Resort in Anaheim.   "These superb desert homes exemplify WPG's notable attention to quality and detail," said Lisa Parrish, Judging Chair for SoCal MAME Awards. "WPG and its team have earned a fine reputation and show us all just why this design/development team is so celebrated.".  "We are delighted with these honors," said WPG President Andrew Murphy. "The WPG team creates versatile designs that are attracting a wide variety of move-up families and empty nester singles and couples—all seeking desirable locations for the desert lifestyle.  "Solace and Daybreak epitomize the excellence our buyers expect from WPG neighborhoods," added Murphy. "We are proud to see these desert homes take their place among our winning collections."  The So Cal MAME Awards is one of homebuilding's most prestigious competitions, welcoming entries in 2026 in some 30 categories that celebrate the achievements of design, planning and development companies and individual professionals. Also see www.socalawards.com.  Woodbridge Pacific Group is a privately held, selective developer/homebuilder with an excellent track and numerous design/planning awards. New home offerings respond to well-researched buyer preferences, and proven capabilities in land acquisition and asset management continue to facilitate the company's expansion in California and Idaho.   Please visit www.woodbridgepacific.com for more on all locations. 
 
 ---
 
-[Original/Source Press Release](https://www.24-7pressrelease.com/press-release/541559/omega-law-group-sponsors-childrens-assessment-center-houston-holiday-party)
+[Original/Source Press Release](https://www.24-7pressrelease.com/press-release/541560/woodbridge-pacific-group-wins-big-in-socal-mame-awards)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/omega-law-group-sponsors-2026-spirit-of-winter-holiday-program-in-houston/9eaa167b0f9de7729ab98bf8b7c2b03b) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/woodbridge-pacific-group-wins-8-socal-mame-awards-for-desert-homes/f09ba8b491d300af02f5784f9c9a905f) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135456852078989789)
+Pickup - [https://x.com](https://twitter.com/i/status/2135528596185743468)
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135456853232423322)
+Pickup - [https://x.com](https://twitter.com/i/status/2135528597473427683)
+
+Pickup - [https://advos.io/en](https://advos.io/en/woodbridge-pacific-group-wins-eight-socal-mame-awards-for-desert-home-designs)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/woodbridge-pacific-group-secures-eight-socal-mame-awards-for-desert-design-collections)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/woodbridge-pacific-group-sweeps-socal-mame-awards-with-eight-wins-for-desert-design-collections)
+
+Pickup - [https://burstable.news](https://burstable.news/news/woodbridge-pacific-group-earns-eight-socal-mame-awards-for-desert-home-design-collections)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/woodbridge-pacific-group-gewinnt-acht-socal-mame-awards-fur-designkollektionen-von-wustenhausern)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/woodbridge-pacific-group-obtiene-ocho-premios-socal-mame-por-sus-colecciones-de-diseno-de-viviendas-en-el-desierto)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/woodbridge-pacific-group-remporte-huit-socal-mame-awards-pour-ses-collections-de-maisons-du-desert)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/woodbridge-pacific-group-conquista-oito-premios-socal-mame-por-colecoes-de-design-de-casas-no-deserto)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/woodbridge-pacific-group-wins-eight-socal-mame-awards-for-desert-home-designs)
+
+Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/woodbridge-pacific-groups-desert-design-collections-sweep-eight-socal-mame-awards)
+
+Pickup - [https://news.riversideherald.com/curated](https://news.riversideherald.com/curated/woodbridge-pacific-group-earns-eight-socal-mame-awards-for-desert-home-designs)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/24-7PressRelease/qrcode/2612/22/archfX8J.webp)
+![Blockchain Registration](https://cdn.newsramp.app/24-7PressRelease/qrcode/2612/22/goldtrWp.webp)
