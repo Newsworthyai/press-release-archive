@@ -1,64 +1,54 @@
-# Custom Cooling &amp; Contracting Reminds Dallas-Frisco of Winter Roof Risks
+# How Invisalign Clear Aligners Work for Teens and Adults in Kissimmee, FL
 
-Custom Cooling & Contracting Urges Dallas-Frisco Residents to Inspect Roofs Ahead of Winter Freezes
+Shannon Orthodontics Offers Invisalign for Adults and Teens in Kissimmee, FL
 
- Frisco, United States - December 16, 2026 / Custom Cooling & Contracting /
+ Kissimmee, United States - December 23, 2026 / Shannon Orthodontics /
 
- Custom Cooling & Contracting, a family-owned, Native American-owned roofing and multi-trade contractor based in Frisco, Texas, is encouraging homeowners across the Dallas-Frisco area to schedule a roof inspection before winter ice and freeze conditions arrive.
+ Shannon Orthodontics, located at 2901 Parkway Blvd Suite B-2 in Kissimmee, Florida, is sharing what teens and adults can expect from Invisalign, a clear and fully removable way to straighten teeth.
 
-Why a Roof Check Before Winter Matters in North TexasWinter weather in the Dallas-Frisco corridor regularly brings ice, hard freezes and sharp temperature swings. Issues that go undetected during warmer months - cracked or missing shingles, loose flashing or clogged gutters - can allow water intrusion once ice forms and begins to melt. Custom Cooling & Contracting advises homeowners not to wait for a ceiling stain or visible gap before acting. Addressing roof repair in Frisco TX before temperatures drop gives homeowners the opportunity to resolve minor issues while they remain manageable.
+Clear Aligners Designed for Everyday LifeInvisalign works through a series of custom-made, transparent plastic trays that gradually shift teeth into alignment over the course of treatment. Unlike traditional metal braces, the aligners are removable, allowing patients to eat, drink, brush, and floss without working around brackets or wires. For patients exploring Invisalign in Kissimmee, FL, this flexibility is a central reason many choose clear aligners over conventional fixed appliances.
 
-Custom Cooling & Contracting provides free estimates and inspects gutters alongside the roof, given the role gutters play in directing ice melt and standing water. The company holds licenses and insurance coverage in both Texas and Oklahoma.
+Each set of trays is worn for a prescribed period before the patient advances to the next set in the sequence. Progress is monitored through scheduled check-in appointments, giving the treating orthodontist an opportunity to confirm that teeth are moving according to plan and to make any necessary adjustments along the way.
 
-Roof Repair, Replacement and Storm DamageCustom Cooling & Contracting handles roof repair, roof replacement, storm and hail damage repair, roof inspections and gutter work for residential and commercial properties throughout the region. North Texas hail and wind events frequently leave damage that is not visible from street level, making a close inspection the most accurate way to assess a roof's condition. For homeowners dealing with storm damage roof repair in Dallas or surrounding communities, the company evaluates the full scope of damage before any work begins.
+Treatment for Teens and Adults at the Same PracticeShannon Orthodontics offers Invisalign to patients across age groups, recognizing that the concerns of a teenager and those of a working adult are not always the same. For adults, the near-invisible appearance of the aligners is often a deciding factor, since the trays attract far less attention than metal hardware. Patients researching Invisalign for adults in Kissimmee, FL will find that many only need check-ins every six to eight weeks, which works well for busy schedules.
 
-When a storm or hail insurance claim is involved, Custom Cooling & Contracting assists homeowners in documenting the damage and communicates with the insurer during the review process. The company does not guarantee a claim outcome. Its role is to help the homeowner present an accurate account of what occurred.
+For teens, Invisalign offers a version of the product designed with their specific needs in mind, including compliance indicators built into the aligner material that help parents and providers confirm that the trays are being worn for the recommended number of hours each day. The practice guides both age groups through the full course of treatment, from the initial assessment to the final retention phase.
 
-Serving Dallas-Frisco HomeownersWhether a property requires attention following a recent weather event or a homeowner wants to prepare ahead of the first freeze, Custom Cooling & Contracting is currently scheduling roof inspections. For roofs that have exceeded their service life or sustained damage beyond repair, the company also performs roof replacement that Dallas-Frisco area homeowners can schedule directly through the company.
+Bilingual Support Throughout TreatmentShannon Orthodontics has a nearly fully bilingual team, so Spanish-speaking patients and families in the Kissimmee area can communicate comfortably throughout treatment. As an orthodontist in Kissimmee, FL serving a diverse community, the practice has built this into the standard treatment experience.
 
-Custom Cooling & Contracting approaches each project by assessing what is present, communicating findings clearly and allowing the homeowner to make informed decisions. Free estimates are available by calling (469) 588-7750. Additional information about the company's roofing services is available at customcoolingtx.com.
+Dr. Chris Shannon and Dr. Tyrel Larsen Lead Patient CareDr. Chris Shannon and Dr. Tyrel Larsen are the treating orthodontists at Shannon Orthodontics. Treatment plans are designed by the practice's orthodontists and monitored at regular check-ins.
 
-About Custom Cooling & ContractingCustom Cooling & Contracting is a family-owned, faith-driven and Native American-owned contractor headquartered in Frisco, Texas. The company is licensed and insured in Texas and Oklahoma and provides roofing, HVAC, plumbing, electrical and general contracting services to homeowners and commercial customers across the Dallas-Frisco area. Roofing services include roof repair, roof replacement, storm and hail damage repair, roof inspections and gutter work. Custom Cooling & Contracting can be reached at (469) 588-7750.
+The practice sees patients at its offices in Kissimmee and Davenport, and treatment starts with a complimentary new patient exam and a 3D digital scan.
 
- [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/YrLi1BfrQGFIVBcMrrdYiGUz9c7CBg916OApmpGX.jpg) [](https://customcoolingtx.com) Contact Information:
+About Shannon OrthodonticsShannon Orthodontics is an orthodontic practice located at 2901 Parkway Blvd Suite B-2, Kissimmee, FL 34747. Dr. Chris Shannon and Dr. Tyrel Larsen provide Invisalign clear aligner treatment for teens and adults, supported by a bilingual team. The practice also has an office in Davenport.
 
- Custom Cooling & Contracting
+Learn more at Shannon Orthodontics
+
+ [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/DDanuSu8XFj2BtdRbi9MDtN3sL63aNrycY86GqHW.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/ApTp0hNHpNiuRHScPzPYFGTxjCg0880zAAqEjNMz.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/jZPunoFGtFBNH53Mf0YkBITZaZfGalzASlYzuskO.jpg) [](https://www.drshannonorthodontics.com) Contact Information:
+
+ Shannon Orthodontics
 
  
 
-5454 Surrey Path, Suite 201  Frisco, TX 75034United States
+2901 Parkway Blvd Suite B2  Kissimmee, FL 34747United States
 
- Ramsey Hamilton +1 (469) 588-7750 https://customcoolingtx.com 
+ Dr. Chris Shannon 18633536867 https://www.drshannonorthodontics.com 
 
 ---
 
-[Original/Source Press Release](https://mediawiretoday.com/custom-cooling-contracting-reminds-dallas-frisco-of-winter-roof-risks-458022)
+[Original/Source Press Release](https://mediawiretoday.com/how-invisalign-clear-aligners-work-for-teens-and-adults-in-kissimmee-fl-458790)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/custom-cooling-contracting-inspect-dallas-frisco-roofs-before-winter-freezes/485f1f65b0161fb689b81456533b3cf2) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/shannon-orthodontics-offers-invisalign-for-teens-and-adults-in-kissimmee-fl/63df6aab3a2aa6d67763b09bee31d63e) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135566368565023058)
+Pickup - [https://x.com](https://twitter.com/i/status/2135672106847215938)
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135566369227739271)
-
-Pickup - [https://x.com](https://twitter.com/i/status/2135566370318270855)
-
-Pickup - [https://advos.io/en](https://advos.io/en/frisco-roofing-contractor-urges-dallas-frisco-homeowners-to-inspect-roofs-before-winter-freezes)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/frisco-roofing-contractor-urges-pre-winter-inspections-as-freeze-risks-loom)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/frisco-roofing-contractor-urges-pre-winter-inspections-as-freezes-threaten-dallas-frisco-homes)
-
-Pickup - [https://buildingtexasshow.com](https://buildingtexasshow.com/news/frisco-contractor-urges-pre-winter-roof-inspections-as-north-texas-freeze-risks-loom)
-
-Pickup - [https://news.buildingtexasshow.com/noticias](https://news.buildingtexasshow.com/noticias/contratista-de-frisco-insta-a-realizar-inspecciones-de-techos-antes-del-invierno-ante-los-riesgos-de-congelamiento-en-el-norte-de-texas)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/custom-cooling-contracting-urges-dallas-frisco-homeowners-to-schedule-pre-winter-roof-inspections)
+Pickup - [https://x.com](https://twitter.com/i/status/2135672108583715101)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/23/palepvzq.webp)
+![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/23/limeLBj9.webp)
