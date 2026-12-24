@@ -1,18 +1,22 @@
-# Kaplan Fox Encourages Investors of Caterpillar Inc. (NYSE: CAT) to Contact the Firm Before Lead Plaintiff Deadline on February 19, 2027
+# Kaplan Fox Encourages Investors of Stryker Corporation (NYSE: SYK) to Contact the Firm to Learn About Their Legal Rights
 
-NEW YORK, NY - December 23, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Caterpillar Inc. (“Caterpillar” or the “Company”) (NYSE: CAT) on behalf of investors that purchased or otherwise acquired Caterpillar securities between January 29, 2026 and December 9, 2026 (the “Class Period”).
+NEW YORK, NY - December 23, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Stryker Corporation (“Stryker” or the “Company”) (NYSE: SYK) on behalf of investors that purchased or otherwise acquired Stryker common stock between April 10, 2026 and September 7, 2026 (the “Class Period”).
 
  CLICK HERE TO JOIN THE CASE
 
- If you are an investor in Caterpillar and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ If you are an investor in Stryker and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- ![](http://newmediawire.s3.amazonaws.com/6b2b23b5da846f752dd2ee50_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b2c8a68da846f752dd2ee61_1)
 
- DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than February 19, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
+ DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than February 22, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
 
- According to the complaint, on October 29, 2026, Caterpillar reported its financial results for the third quarter ended September 30, 2026. The complaint alleges that among other items, Caterpillar disclosed inventories of $22.2 billion, a 22% year-over-year increase, and $460 million in manufacturing costs across its construction and resource industries businesses, comprised of higher freight charges, material costs, and tariffs. The complaint also alleges that Caterpillar reported expected dealer inventory reductions of “roughly $1.6 billion” in the upcoming quarter, significantly higher than the $1 billion projection that Defendants had provided to investors during the Company’s preceding earnings call. On this news, Caterpillar’s stock price fell $65.99 per share, or 9.25%, to close at $647.39 per share on October 29, 2026.
+ Stryker is a global medical device company. According to the complaint, in February 2025, Stryker acquired Inari Medical, Inc. (“Inari”) for approximately $4.9 billion. Inari’s devices, which physicians use to remove potentially life-threatening blood clots, are part of Stryker’s Peripheral Vascular (“PV”) business. On March 11, 2026, Stryker disclosed a cyberattack (the “Cyberattack”) that disrupted its information technology systems worldwide. In response, Stryker suspended manufacturing operations, including at the plant that produced most of Inari’s devices.
 
- The complaint alleges, among other things, that throughout the Class Period, Defendants made false and/or misleading statements and/or failed to disclose that (i) Defendants overstated the sustainability of demand for Caterpillar’s products in connection with AI data centers; (ii) Defendants understated the extent to which Caterpillar’s dealers had amassed excess inventory and would reduce it by scaling back purchases from the Company; and (iii) as a result, the Company’s public statements were materially false and misleading at all relevant times.
+ According to the Complaint, Defendants’ statements during the Class Period about Stryker’s recovery from the Cyberattack and its ability to produce and supply Inari devices were materially false and misleading when made because they failed to disclose that (i) Stryker continued to experience significant difficulties integrating Inari’s operations, including unresolved deficiencies in manufacturing processes and systems, (ii) the Cyberattack exacerbated these integration problems, significantly impairing Stryker’s ability to restore production at Inari’s primary manufacturing facility, and (iii) these production constraints impaired Stryker’s ability to meet customer demand and replenish inventories, exposing the Company to substantial backorders, lost sales, and market share losses.
+
+ The truth allegedly began to emerge after the market closed on July 30, 2026 in connection with Stryker’s announcement of financial results for the second quarter of 2026. During the earnings call, Stryker allegedly disclosed that production problems at the single manufacturing facility responsible for producing most of Inari’s products had caused significant supply disruption in Stryker’s PV business. The disruption allegedly resulted in substantial backorders and lost sales during the quarter and contributed to a 6.7% year-over-year decline in U.S. Vascular organic sales. On this news, Stryker shares fell $22.34 per share, or 6.4%, to close at $325.70 on July 31, 2026.
+
+ Then, on September 8, 2026, according to the complaint, Stryker disclosed that the same supply disruption had persisted longer than expected and would likely extend into the fourth quarter. The resulting shortages continued to impair Stryker’s ability to supply existing customers and win new business. On this news, Stryker shares fell $26.70 per share, or 8.8%, to close at $276.43 on September 8, 2026.
 
  CLICK HERE TO LEARN MORE
 
@@ -34,59 +38,55 @@ NEW YORK, NY - December 23, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP an
 
  Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- https://www.kaplanfox.com/case/caterpillar-cat-class-action/ 
+ https://www.kaplanfox.com/case/stryker-syk-class-action/
+
+View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-investors-of-caterpillar-inc-nyse-cat-to-contact-the-firm-before-lead-plaintiff-deadline-on-february-19-2027-7092101)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-investors-of-stryker-corporation-nyse-syk-to-contact-the-firm-to-learn-about-their-legal-rights-7092102)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/caterpillar-hit-with-securities-class-action-over-ai-demand-inventory-claims/4212d05f74b94153bcbcfbbca6f15161) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/stryker-faces-class-action-over-cyberattack-disclosures/14d0e69b3ef8939ba0582380f6dd31b4) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135910022403997862)
+Pickup - [https://x.com](https://twitter.com/i/status/2135955335483429269)
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135910026778701866)
+Pickup - [https://x.com](https://twitter.com/i/status/2135955337739907300)
 
-Pickup - [https://advos.io/en](https://advos.io/en/caterpillar-faces-securities-class-action-over-inventory-and-ai-data-center-demand-disclosures)
+Pickup - [https://advos.io/en](https://advos.io/en/stryker-class-action-lawsuit-alleges-misleading-statements-on-cyberattack-recovery-and-inari-device-production)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/caterpillar-securities-class-action-filed-over-ai-data-center-demand-and-dealer-inventory-claims)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/stryker-class-action-spotlights-cyberattack-fallout-and-inari-integration-risks)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/caterpillar-investor-class-action-alleges-misleading-ai-data-center-demand-and-inventory-statements)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/stryker-class-action-alleges-misleading-statements-on-cyberattack-recovery-and-inari-integration)
 
-Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/caterpillar-class-action-alleges-misleading-ai-data-center-demand-and-inventory-claims)
+Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/stryker-class-action-alleges-cyberattack-and-integration-failures-misled-investors)
 
-Pickup - [https://burstable.news](https://burstable.news/news/caterpillar-investors-face-february-19-lead-plaintiff-deadline-in-securities-class-action)
+Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-files-class-action-against-stryker-corporation-over-alleged-misleading-statements-on-cyberattack-recovery-and-inari-integration)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/caterpillar-anleger-frist-fur-hauptklager-am-19-februar-in-sammelklage-wegen-wertpapierbetrugs)
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-reicht-sammelklage-gegen-stryker-corporation-wegen-angeblicher-irrefuhrender-aussagen-zur-erholung-nach-cyberangriff-und-zur-inari-integration-ein)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/inversores-de-caterpillar-enfrentan-el-plazo-del-19-de-febrero-para-ser-demandante-principal-en-una-accion-colectiva-de-valores)
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-presenta-una-demanda-colectiva-contra-stryker-corporation-por-supuestas-declaraciones-enganosas-sobre-la-recuperacion-tras-un-ciberataque-y-la-integracion-de-inari)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/les-investisseurs-de-caterpillar-font-face-a-la-date-limite-du-19-fevrier-pour-etre-nommes-demandeur-principal-dans-une-action-collective-en-valeurs-mobilieres)
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-intente-une-action-collective-contre-stryker-corporation-pour-des-declarations-pretendument-trompeuses-sur-sa-reprise-apres-une-cyberattaque-et-lintegration-dinari)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/investidores-da-caterpillar-tem-ate-19-de-fevereiro-para-se-habilitar-como-autor-principal-em-acao-coletiva-de-valores-mobiliarios)
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-abre-acao-coletiva-contra-a-stryker-corporation-por-supostas-declaracoes-enganosas-sobre-recuperacao-de-ciberataque-e-integracao-da-inari)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/caterpillar-class-action-lawsuit-alleges-misleading-statements-on-demand-and-dealer-inventory)
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-files-securities-class-action-against-stryker-over-inari-integration-and-cyberattack-disclosures)
 
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/caterpillar-class-action-spotlights-dealer-inventory-and-ai-demand-claims)
+Pickup - [https://health.in-focus.news/health-news](https://health.in-focus.news/health-news/stryker-class-action-lawsuit-alleges-misleading-statements-about-cyberattack-recovery-and-inari-integration)
 
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/caterpillar-class-action-lawsuit-alleges-misleading-statements-on-ai-data-center-demand-and-dealer-inventory)
+Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/kaplan-fox-files-stryker-class-action-over-alleged-misleading-statements-on-cyberattack-recovery)
 
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-kilsheimer-llp-announces-class-action-against-caterpillar-inc-nyse-cat-lead-plaintiff-deadline-set-for-february-19-2027)
+Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-files-class-action-against-stryker-corporation-over-alleged-misleading-statements-regarding-cyberattack-recovery-and-inari-integration)
 
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/caterpillar-securities-class-action-deadline-approaches-as-investors-allege-misleading-ai-data-center-demand-and-inventory-disclosures)
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/stryker-class-action-alleges-cyberattack-integration-failures-misled-investors)
 
-Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/caterpillar-class-action-spotlights-investor-scrutiny-over-ai-data-center-demand-and-dealer-inventory)
-
-Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/caterpillar-class-action-spotlights-inventory-and-ai-demand-claims)
-
-Pickup - [https://news.tsigcommandsphere.com](https://news.tsigcommandsphere.com/news/caterpillar-class-action-lawsuit-filed-over-alleged-misleading-statements-regarding-dealer-inventory-and-ai-data-center-demand)
-
-Pickup - [https://news.yonkersdailynews.com/curated](https://news.yonkersdailynews.com/curated/caterpillar-securities-class-action-alleges-misleading-ai-demand-and-inventory-disclosures)
+Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/stryker-class-action-alleges-misleading-statements-on-cyberattack-recovery-and-inari-supply-disruption)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/24/roamyRs_.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/24/vibe9g_p.webp)
