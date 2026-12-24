@@ -1,136 +1,58 @@
-# Gold, Silver Play A Much Larger Role Than Portfolio Diversification - Here's What Investors May Want To Know And How To Gain Access Through Sprott
+# Kaplan Fox Alerts Investors: Freedom Holding Corp. (NASDAQ: FRHC) is Under Investigation for Potential Securities Law Violations
 
-By Jim Wyckoff, Benzinga
+NEW YORK, NY - December 23, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
 
- DETROIT, MI - December 23, 2026 (NEWMEDIAWIRE) - Market fads come and go, but one theme has held for more than 2,000 years: the appeal of precious metals, especially gold and silver. Both metals set all-time highs within the past year, and investor interest remains strong.
+ CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
 
- ![](https://newmediawire.s3.amazonaws.com/6b2c1314da846f752dd2ee59_1_1798052775253_103vdd?1798052775989)
+ If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing ffox@kaplanfox.com or by calling (212) 329-8566.
 
- After strong rallies in 2025 and early 2026, gold and silver have moved into a consolidation phase, pulling back amid shifting interest-rate expectations and a stronger U.S. dollar. Demand has held up, though. Total gold demand in the first nine months of 2026 nearly matched 2025's record pace, and its value reached a record $566 billion, according to the World Gold Council.1
+ ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
 
- Gold and silver have long been viewed as safe havens: hard assets investors often turn to during market or geopolitical turbulence. Some argue the metals have become less effective inflation hedges in recent years. Others counter that major economies haven't faced the double-digit inflation of the late 1970s and early 1980s, the kind of environment in which gold and silver have historically drawn the most attention as hedges.
+ On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
 
- Central Banks Keep Adding Gold
+ According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
 
- Central banks are often described as the "smart money" in global markets. In its third-quarter 2026 Gold Demand Trends report, the World Gold Council said central banks and other official institutions added a net 321 metric tons to their reserves in the quarter, up 42% year-over-year and the highest quarterly total since the fourth quarter of 2024, "with portfolio diversification and risk management remaining the primary demand drivers. "Year-to-date purchases of 675 metric tons are running 6% ahead of the same period last year, the WGC said.
+ As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
 
- Large budget deficits and an uncertain geopolitical environment are part of the backdrop. Public debt has risen to near post-World War II highs in many economies, according to the Bank for International Settlements.2 The BIS has warned that high debt, combined with the growing role of nonbank financial firms in government bond markets, has created new fiscal and financial stability concerns: stress can spread faster and more widely, and bond market liquidity can dry up quickly in response to shocks, pushing borrowing costs higher.
+ On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
 
- Investor demand has picked up as well. Physically backed gold exchange-traded funds returned to inflows in the third quarter after outflows in the second, adding 211 metric tons, the WGC said. That was only 6% below the strong inflows of the third quarter of 2025, when gold prices were setting records and ETF holdings reached a record 4,256 metric tons. Over-the-counter and other demand rose to 143 metric tons from 101 metric tons a year earlier.
+ CLICK HERE TO LEARN MORE
 
- Diversifying away from the U.S. dollar is another longer-term theme. Poland was the largest central bank buyer of gold in 2025, adding 102 metric tons, while Kazakhstan added 57 and Brazil 43, according to Gold Bullion Company data.3 BlackRock has noted that economies such as China and Brazil still hold less than 10% of their reserves in gold, which it said should keep central bank buying a key source of support, according to a BlackRock report.4
+ WHY CONTACT KAPLAN FOX?
 
- Industrial Demand Supports Silver and Gold
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
 
- Silver's profile has grown with demand from solar energy, electronics, AI infrastructure and electric vehicles. The Silver Institute expects 2026 to mark a sixth consecutive annual supply deficit, according to precious metals dealer GoldSilver.5 In November, however, the institute trimmed its 2026 deficit forecast to about 35 million ounces from 46.3 million ounces in April, citing lower expected silver use and rising scrap supply.
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
 
- Supply is slow to respond. Around 72% to 74% of global silver is produced as a byproduct of lead, zinc, copper and gold mining, so output doesn't rise quickly when silver prices climb. New silver-focused mines take 10 to 15 years to develop, and ore grades have fallen by about half over the past 15 years, according to GoldSilver.6
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
 
- Technology is also a growing source of gold demand. Gold used in technology rose 3% year-over-year in the third quarter as AI-related manufacturing more than offset the drag from high prices, according to the WGC. Technology demand reached 85 metric tons, the highest quarterly total since the fourth quarter of 2021, and electronics demand grew 5% to 72 metric tons.
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
- Critical Materials and Resource Security
+ If you have any questions about this investigation, please contact:
 
- Governments in the U.S. and elsewhere are placing greater emphasis on securing supplies of metals and other critical materials, aiming to reduce reliance on other countries, including geopolitical rivals, for inputs tied to national security.
+ CONTACT:Frederic S. FoxKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8566ffox@kaplanfox.com
 
- Private capital is following. In October 2025, JPMorgan Chase & Co. launched its Security and Resiliency Initiative, a $1.5 trillion, 10-year plan to finance and invest in industries tied to economic security, from critical minerals and advanced manufacturing to energy and nuclear power. As part of the initiative, the bank said it would make up to $10 billion in direct equity and venture capital investments, according to a JPMorganChase press release.7
+ Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
 
- Mining companies sit at the start of that supply chain, extracting the commodities used in AI data centers, defense systems and the energy sector. Unlike downstream technology or auto stocks, miners are tied more directly to the underlying materials.
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- The Cyclicality of Gold and Silver Markets
-
- Commodity markets, precious metals included, have a long history of price volatility. They also tend to be cyclical, moving through periods of boom and bust. Gold and silver prices, while below their record highs, remain well above where they were three years ago.
-
- Ways to Gain Exposure to Precious Metals
-
- Mining stocks are one way investors seek exposure to gold and silver. Because the industry is cyclical and operationally complex, Sprott said in an Oct. 20 webcast that active management and careful company selection are critical in a sector where returns can vary widely from one stock to the next.
-
- "A lot of you have probably heard that gold miners have been cheap for the past decade. For much of that time, it was a trap," said Justin Tolman, managing partner at Sprott and senior portfolio manager and economic geologist at Sprott Asset Management USA. "They took on too much debt for overpriced acquisitions and projects that ran over budget."
-
- Tolman said valuations remain below prior cycles even as gold prices sit well above the levels miners use to plan their businesses. While gold ETFs drew heavy inflows in recent years, he said, investors pulled money out of miner funds. "For the first time in a long time, there are good businesses today," he said.
-
- Tolman returned to the theme in a Nov. 12 interview on Sprott's Metals in Motion series, pointing to the industry's stronger financial position. "As an industry, we're net cash right now; we're buying back stock at a level I've never seen before," he said.
-
- Metals don't always move in tandem. Gold, silver and copper all fall within the broader mining sector, but each follows its own supply-and-demand fundamentals and cycles.
-
- "The macroeconomic drivers that have caused the gold price to double since the start of 2024 remain in place and active," Tolman said, pointing to rising global debt, currency debasement and the rise of real assets. "But here and now, the immediate backdrop is a tug-of-war between tight financial conditions and strong underlying demand."
-
- With 10-year Treasury yields near 5% and the U.S. dollar at its highest level since early 2025, Tolman said the opportunity cost of holding metals that don't pay income has risen, a cyclical headwind for prices. "But on the other side, the dip is being bought," he said, noting that gold ETFs took in a record $31 billion in the third quarter.
-
- Sprott's Gold and Silver Funds
-
- For investors interested in mining equities, Sprott offers several ETFs focused on the gold and silver mining sector:
-
- * The Sprott Active Gold & Silver Miners ETF (NASDAQ: GBUG) is an actively managed ETF that seeks long-term capital appreciation by investing in gold- and silver-focused companies engaged in exploration, development and mining, as well as royalty and streaming companies that finance gold and silver assets. Sprott describes the fund's strategy as value-oriented and contrarian.
-* The Sprott Gold Miners ETF (NYSE: SGDM) provides exposure to larger gold mining companies by tracking a rules-based, factor-driven index that emphasizes revenue growth, free cash flow yield and lower long-term debt-to-equity ratios, according to Sprott.
-* The Sprott Junior Gold Miners ETF (NYSE: SGDJ) tracks an index of small-cap gold companies, including junior producers, developers and exploration companies.
-* The Sprott Silver Miners & Physical Silver ETF (NASDAQ: SLVR) invests in a combination of silver mining companies and physical silver. The fund provides exposure to the silver sector through both mining equities and physical silver holdings.
-* For investors who prefer physical metal to mining stocks, Sprott offers two closed-end trusts. The Sprott Physical Gold Trust (NYSE: PHYS) holds unencumbered, fully allocated physical gold bullion stored at the Royal Canadian Mint. The Sprott Physical Silver Trust (NYSE: PSLV) offers exposure to physical silver without the logistics of personal storage. According to Sprott, PSLV is 100% backed by fully allocated London Good Delivery silver bars, unlike some exchange-traded products that may use derivatives or leasing arrangements.
-
- As markets focus more on financial stability, industrial development and resource security, gold and silver remain part of many investors' conversations.
-
- Featured image from Shutterstock.
-
- This content was originally published on Benzinga. Read further disclosures here.
-
- This post contains sponsored content and was created in collaboration with a third-party partner. Benzinga is a publisher and does not provide personalized investment advice or act as a broker or dealer. This content is for informational purposes only and is not intended to be investing advice or an offer or solicitation to buy or sell any security.
-
- All investments involve risk, including the potential loss of principal. Past performance is not indicative of future results.
-
- IMPORTANT DISCLOSURES
-
- Past performance does not guarantee future results. This material is provided for informational purposes only and is not intended as investment advice. References to specific investment products are provided for illustrative purposes only and are not intended as a recommendation of any particular investment product. This material discusses a range of potential economic scenarios that could arise if current geopolitical conditions persist or deteriorate. These scenarios, including those expressed in the present or future tense, are illustrative only and should not be viewed as predictive, promissory or guaranteed.
-
- Investing involves risk, including possible loss of principal. Any products mentioned are non-diversified, and investments in natural resources and precious metals may be subject to greater volatility and commodity price, economic, political and regulatory risks.
-
- Physical Trusts
-
- Sprott Asset Management LP is the investment manager to the Sprott Physical Bullion Trusts (the “Trusts”). Important information about the Trusts, including the investment objectives and strategies, purchase options, applicable management fees, and expenses, is contained in the prospectus. Please read the document carefully before investing. You will usually pay brokerage fees to your dealer if you purchase or sell units of the Trusts on the Toronto Stock Exchange (“TSX”) or the New York Stock Exchange (“NYSE”). If the units are purchased or sold on the TSX or the NYSE, investors may pay more than the current net asset value when buying units or shares of the Trusts and may receive less than the current net asset value when selling them. Investment funds are not guaranteed, their values change frequently.
-
- Exchange-Traded Funds
-
- An investor should consider the investment objectives, risks, charges and expenses of each fund carefully before investing. To obtain a fund’s Prospectus, which contains this and other information, contact your financial professional, call 1.888.622.1813 or visit SprottETFs.com. Read the Prospectus carefully before investing.
-
- Exchange Traded Funds (ETFs) are considered to have continuous liquidity because they allow for an individual to trade throughout the day, which may indicate higher transaction costs and result in higher taxes when fund shares are held in a taxable account.
-
- Diversification does not protect against loss. The funds are non-diversified and can invest a greater portion of assets in securities of individual issuers, particularly those in the natural resources and/or precious metals industry, which may experience greater price volatility. Relative to other sectors, natural resources and precious metals investments have higher headline risk and are more sensitive to changes in economic data, political or regulatory events, and underlying commodity price fluctuations. Risks related to extraction, storage and liquidity should also be considered.
-
- Gold and precious metals are referred to with terms of art like "store of value," "safe haven" and "safe asset." These terms should not be construed to guarantee any form of investment safety. While “safe” assets like gold, Treasuries, money market funds and cash generally do not carry a high risk of loss relative to other asset classes, any asset may lose value, which may involve the complete loss of invested principal.
-
- Shares are not individually redeemable. Investors buy and sell shares of the funds on a secondary market. Only “authorized participants” may trade directly with the fund, typically in blocks of 10,000 shares.
-
- Sprott Asset Management USA, Inc. is the Investment Adviser to the Sprott ETFs. ALPS Distributors, Inc. is the Distributor for the Sprott ETFs and is a registered broker-dealer and FINRA Member. ALPS Distributors, Inc. is not affiliated with Sprott Asset Management USA, Inc.
-
- Sources
-
- 1 "Gold Demand Trends: Q3 2026," World Gold Council.
-
- 2 June 2026, Bank for International Settlements.
-
- 3 "How the World's Gold Reserves Are Changing," data from The Gold Bullion Company.
-
- 4 "2026 Gold and Gold Equity Outlook," BlackRock.
-
- 5 "2026 Silver Deficit Forecast Shrinks; Tightness Eases," Nov. 13, 2026, GoldSilver.
-
- 6 Sept. 15, 2026, GoldSilver.
-
- 7 "JPMorganChase launches $1.5 trillion Security and Resiliency Initiative to boost critical industries," Oct. 13, 2025, JPMorganChase.
-
-View the original release on www.newmediawire.com 
+ https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/gold-silver-play-a-much-larger-role-than-portfolio-diversification-here-s-what-investors-may-want-to-know-and-how-to-gain-access-through-sprott-7092086)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-alerts-investors-freedom-holding-corp-nasdaq-frhc-is-under-investigation-for-potential-securities-law-violations-7092099)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/gold-and-silver-demand-holds-strong-as-central-banks-and-industry-drive-growth/087d734ea42059aff4a01a2690a4ee04) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-frhc-after-sec-fraud-charges/6e76cc727f2d08714f09e163e770e023) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2135823148167610809)
+Pickup - [https://x.com](https://twitter.com/i/status/2135872235793424392)
+
+Pickup - [https://x.com](https://twitter.com/i/status/2135872237626339553)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/23/barnskeC.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/23/lushGo71.webp)
