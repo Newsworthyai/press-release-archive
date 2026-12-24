@@ -1,58 +1,106 @@
-# Kaplan Fox Reminds Investors of Stryker Corporation (NYSE: SYK) to a Securities Class Action Deadline Contact the Firm Before February 22, 2027
+# Glow Holdings Plans to Expand Quantum Stratos Mining Platform into Fleet Management and Heavy Equipment Analytics
 
-NEW YORK, NY - December 24, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Stryker Corporation (“Stryker” or the “Company”) (NYSE: SYK) on behalf of investors that purchased or otherwise acquired Stryker common stock between April 10, 2026 and September 7, 2026 (the “Class Period”).
+LAS VEGAS, NV - December 24, 2026 (NEWMEDIAWIRE) - Glow Holdings, Inc. (OTCID: GLOH) (“Glow” or the “Company”), a technology holding company focused on the acquisition, modernization, development, and commercialization of software technologies and intellectual property, today provided additional detail on its plans to develop fleet management and heavy equipment monitoring capabilities for its Quantum Stratos mining software platform. The proposed system would bring data from excavators, haul trucks and other mining equipment into a centralized dashboard, with the goal of helping mining operators reduce equipment downtime and fuel consumption.
 
- CLICK HERE TO JOIN THE CASE
+ Building upon the Quantum Stratos platform’s existing technology architecture and its previously outlined Q-SAFETY development strategy, Glow intends to expand the platform’s capabilities into fleet management, equipment telemetry, maintenance planning and operational analytics. The software acquired on December 15, 2026 is designed for geological imagery analysis, geospatial intelligence and digital mapping. The initiative would extend the platform’s intended applications beyond mineral deposit evaluation and into day-to-day mining operations by incorporating data from the machines that dig, haul and process the material.
 
- If you are an investor in Stryker and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ As part of its broader artificial intelligence (“AI”) development strategy, Glow intends to explore how AI-assisted analytics could complement conventional equipment monitoring and reporting tools within Quantum Stratos. The focus would be on identifying patterns in equipment performance and operating data that may help operators recognize early signs of mechanical issues, identify operational inefficiencies and make more informed decisions.
 
- ![](http://newmediawire.s3.amazonaws.com/6b2c8a68da846f752dd2ee61_1)
+ “In mining, every hour a machine is down matters, and so does every gallon of fuel,” said Daniela Carolina Mujica Chacon, President and Chief Executive Officer of Glow Holdings. “We want Quantum Stratos to help operators understand both the ground they are mining and the equipment they are using to mine it. There is development and testing ahead of us, and we intend to build this around the practical needs of the people running these sites.”
 
- DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than February 22, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
+ Planned Technology Development
 
- Stryker is a global medical device company. According to the complaint, in February 2025, Stryker acquired Inari Medical, Inc. (“Inari”) for approximately $4.9 billion. Inari’s devices, which physicians use to remove potentially life-threatening blood clots, are part of Stryker’s Peripheral Vascular (“PV”) business. On March 11, 2026, Stryker disclosed a cyberattack (the “Cyberattack”) that disrupted its information technology systems worldwide. In response, Stryker suspended manufacturing operations, including at the plant that produced most of Inari’s devices.
+ The system is being planned for heavy off-road machinery working in remote and rugged conditions. Glow has three primary goals:
 
- According to the Complaint, Defendants’ statements during the Class Period about Stryker’s recovery from the Cyberattack and its ability to produce and supply Inari devices were materially false and misleading when made because they failed to disclose that (i) Stryker continued to experience significant difficulties integrating Inari’s operations, including unresolved deficiencies in manufacturing processes and systems, (ii) the Cyberattack exacerbated these integration problems, significantly impairing Stryker’s ability to restore production at Inari’s primary manufacturing facility, and (iii) these production constraints impaired Stryker’s ability to meet customer demand and replenish inventories, exposing the Company to substantial backorders, lost sales, and market share losses.
+ * More uptime. Analyze equipment performance data to help operators identify potential issues and plan maintenance more effectively.
+* Smarter haulage. Analyze vehicle movement and site conditions to recommend more efficient routes.
+* Lower fuel use. Show operators where idling, routing or equipment performance may be adding to fuel consumption.
 
- The truth allegedly began to emerge after the market closed on July 30, 2026 in connection with Stryker’s announcement of financial results for the second quarter of 2026. During the earnings call, Stryker allegedly disclosed that production problems at the single manufacturing facility responsible for producing most of Inari’s products had caused significant supply disruption in Stryker’s PV business. The disruption allegedly resulted in substantial backorders and lost sales during the quarter and contributed to a 6.7% year-over-year decline in U.S. Vascular organic sales. On this news, Stryker shares fell $22.34 per share, or 6.4%, to close at $325.70 on July 31, 2026.
+ Strategic and Commercial Opportunities
 
- Then, on September 8, 2026, according to the complaint, Stryker disclosed that the same supply disruption had persisted longer than expected and would likely extend into the fourth quarter. The resulting shortages continued to impair Stryker’s ability to supply existing customers and win new business. On this news, Stryker shares fell $26.70 per share, or 8.8%, to close at $276.43 on September 8, 2026.
+ Glow believes that bringing geological and equipment data together could extend the potential applications of Quantum Stratos across more stages of a mining operation, from evaluating a deposit to managing an equipment fleet. The expansion could broaden the platform’s addressable market and, if successfully developed and commercialized, create additional opportunities for software licensing, subscription-based services and enterprise-level technology solutions.
 
- CLICK HERE TO LEARN MORE
+ Dayker Jose Corrales Voscan, the founder of Quantum Stratos Innovaciones, C.A. and Glow’s Chief Operating Officer, leads the platform’s development, technical validation and planned commercialization. Mr. Corrales is an industrial engineer with experience in mining project evaluation, mineral deposit analysis and operational planning.
 
- WHY CONTACT KAPLAN FOX?
+ “Connecting geological intelligence with equipment and operational data represents a natural evolution of the Quantum Stratos platform,” said Dayker Jose Corrales Voscan, Chief Operating Officer of Glow Holdings. “Our objective is to develop practical technology solutions that help mining operators better understand equipment performance, improve operational efficiency and make more informed decisions. We see opportunities for advanced analytics and targeted AI applications to support that objective.”
 
- Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
+ Development Path and Target Markets
 
- Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
+ Glow intends to advance the initiative through technical evaluation, software design, development and testing, including the evaluation of AI applications suited to the mining industry. The proposed fleet management and telemetry capabilities remain development objectives and are not yet commercially available. Development of these capabilities will require additional capital, and their performance remains subject to testing and validation. The Company’s technology operations remain in the pre-commercialization stage and have not yet generated revenue.
 
- For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
+ The Company intends to evaluate opportunities in the United States and Latin America, including mining operations in Venezuela. Activity involving Venezuela is subject to U.S. sanctions, export controls and other applicable law, and may require authorizations that the Company may not obtain.
 
- This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
+ About Glow Holdings, Inc.
 
- If you have any questions about this Notice, your rights, or your interests, please contact:
+ Glow Holdings, Inc. (OTCID: GLOH) is a Nevada-incorporated technology holding company focused on the acquisition, modernization, development and commercialization of software technologies and intellectual property. Through its Acquire. Modernize. Scale. strategy, the Company seeks to build a diversified portfolio of technology platforms with applications across artificial intelligence, intelligent automation, enterprise software, industrial technologies, operational analytics and systems integration. Glow’s growth strategy combines technology development, strategic acquisitions and international market expansion, with a geographic focus on the United States and Latin America. The Company is subject to the periodic reporting requirements of the Securities Exchange Act of 1934. Its public filings are available through the SEC’s EDGAR database at www.sec.gov under CIK 0001114859.
 
- CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
+ For additional information, visit www.glowholdingsinc.com.
 
- Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
+ Forward-Looking Statements
 
- Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
+ This press release contains forward-looking statements concerning the Company’s business and growth strategy, the Quantum Stratos technology platform, intended fleet management, equipment telemetry and operational analytics capabilities, potential operational benefits, the evaluation and potential development of artificial intelligence applications, commercialization plans, prospective revenue models and international market expansion.
 
- https://www.kaplanfox.com/case/stryker-syk-class-action/ 
+ These statements reflect management’s current expectations and assumptions and are subject to risks and uncertainties that may cause actual results to differ materially from those expressed or implied. Such risks include, among others, the Company’s early-stage technology operations, lack of revenue from its technology operations, limited financial resources, availability of capital, and substantial doubt regarding its ability to continue as a going concern.
+
+ Other risks include technology functionality and development, availability and quality of equipment data, reliability of analytical and potential AI-assisted tools, dependence on third-party hardware, equipment manufacturers, cloud services and connectivity, cybersecurity, data protection and operational safety, retention of key personnel, intellectual property ownership, protection and recordation, market acceptance, competition, potential shareholder dilution, limited trading and volatility of the Company’s common stock, international operating risks, political and economic conditions in Venezuela, and applicable U.S. sanctions, export control and other legal requirements.
+
+ There can be no assurance that the proposed capabilities will be successfully developed or perform as intended, or that the Company will achieve its technology development, commercialization or revenue objectives.
+
+ Quantum Stratos is intended to provide decision-support tools and does not replace the professional judgment of qualified geologists, engineers, equipment operators or other technical specialists, or established operational safety and maintenance procedures. The Company does not report or make claims concerning mineral discoveries, mineral resources or mineral reserves.
+
+ Additional information concerning these and other risks is contained in the Company’s filings with the U.S. Securities and Exchange Commission, including its applicable prospectus and prospectus supplements. Information contained on the Company’s websites is not incorporated by reference into this press release.
+
+ Forward-looking statements speak only as of the date of this release, and the Company undertakes no obligation to update them except as required by applicable law.
+
+ No Offer or Solicitation
+
+ This press release is for informational purposes only and does not constitute an offer to sell or a solicitation of an offer to purchase any securities. Any registered offering of the Company’s securities is made only by means of the applicable prospectus available through the SEC’s EDGAR database.
+
+ Company Contact
+
+ Glow Holdings, Inc.732 S. 6th Street, Suite RLas Vegas, Nevada 89101Telephone: (432) 200-4958Email: ir@glowholdingsinc.com
+
+View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-reminds-investors-of-stryker-corporation-nyse-syk-to-a-securities-class-action-deadline-contact-the-firm-before-february-22-2027-7092103)
+[Original/Source Press Release](https://www.newmediawire.com/news/glow-holdings-plans-to-expand-quantum-stratos-mining-platform-into-fleet-management-and-heavy-equipment-analytics-7092106)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/stryker-hit-with-class-action-over-inari-supply-disruptions/e907e8e23602b84170eb3b7e2639c822) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/glow-holdings-to-expand-quantum-stratos-into-fleet-management/f445b67560ac4d0806a75b02c6aa2529) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2136045965794517154)
+Pickup - [https://x.com](https://twitter.com/i/status/2136110157771813200)
+
+Pickup - [https://x.com](https://twitter.com/i/status/2136110160145756210)
+
+Pickup - [https://x.com](https://twitter.com/i/status/2136110161450213764)
+
+Pickup - [https://advos.io/en](https://advos.io/en/glow-holdings-plans-to-expand-quantum-stratos-platform-into-fleet-management-and-heavy-equipment-analytics)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/glow-holdings-to-expand-quantum-stratos-into-fleet-management-and-heavy-equipment-analytics)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/glow-holdings-expands-quantum-stratos-mining-platform-into-fleet-management-and-heavy-equipment-analytics)
+
+Pickup - [https://burstable.news](https://burstable.news/news/glow-holdings-to-extend-quantum-stratos-mining-platform-into-fleet-management-and-heavy-equipment-analytics)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/glow-holdings-ampliara-la-plataforma-minera-quantum-stratos-a-la-gestion-de-flotas-y-analitica-de-equipos-pesados)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/glow-holdings-to-expand-quantum-stratos-platform-into-mining-fleet-management-and-equipment-analytics)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/glow-holdings-seeks-to-extend-quantum-stratos-mining-software-into-fleet-management-and-equipment-analytics)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/glow-holdings-aims-to-extend-quantum-stratos-platform-into-fleet-management-and-heavy-equipment-analytics)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/glow-holdings-plans-to-expand-quantum-stratos-platform-into-fleet-management-and-heavy-equipment-analytics)
+
+Pickup - [https://mining.in-focus.news/mining-news](https://mining.in-focus.news/mining-news/glow-holdings-plans-fleet-management-equipment-analytics-expansion-for-quantum-stratos-mining-platform)
+
+Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/glow-holdings-plans-to-expand-quantum-stratos-mining-platform-into-fleet-management-and-heavy-equipment-analytics)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/24/elleItDH.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/24/rainjVFp.webp)
