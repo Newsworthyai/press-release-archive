@@ -1,22 +1,20 @@
-# Kaplan Fox Encourages Investors of Stryker Corporation (NYSE: SYK) to Contact the Firm Before Lead Plaintiff Deadline on February 22, 2027
+# Kaplan Fox is Investigating Whether Freedom Holding Corp. (NASDAQ: FRHC) Made Misleading Statements to Investors
 
-NEW YORK, NY - December 24, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Stryker Corporation (“Stryker” or the “Company”) (NYSE: SYK) on behalf of investors that purchased or otherwise acquired Stryker common stock between April 10, 2026 and September 7, 2026 (the “Class Period”).
+NEW YORK, NY - December 24, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
 
- CLICK HERE TO JOIN THE CASE
+ CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
 
- If you are an investor in Stryker and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing ffox@kaplanfox.com or by calling (212) 329-8566.
 
- ![](http://newmediawire.s3.amazonaws.com/6b2c8a68da846f752dd2ee61_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
 
- DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than February 22, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
+ On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
 
- Stryker is a global medical device company. According to the complaint, in February 2025, Stryker acquired Inari Medical, Inc. (“Inari”) for approximately $4.9 billion. Inari’s devices, which physicians use to remove potentially life-threatening blood clots, are part of Stryker’s Peripheral Vascular (“PV”) business. On March 11, 2026, Stryker disclosed a cyberattack (the “Cyberattack”) that disrupted its information technology systems worldwide. In response, Stryker suspended manufacturing operations, including at the plant that produced most of Inari’s devices.
+ According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
 
- According to the Complaint, Defendants’ statements during the Class Period about Stryker’s recovery from the Cyberattack and its ability to produce and supply Inari devices were materially false and misleading when made because they failed to disclose that (i) Stryker continued to experience significant difficulties integrating Inari’s operations, including unresolved deficiencies in manufacturing processes and systems, (ii) the Cyberattack exacerbated these integration problems, significantly impairing Stryker’s ability to restore production at Inari’s primary manufacturing facility, and (iii) these production constraints impaired Stryker’s ability to meet customer demand and replenish inventories, exposing the Company to substantial backorders, lost sales, and market share losses.
+ As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
 
- The truth allegedly began to emerge after the market closed on July 30, 2026 in connection with Stryker’s announcement of financial results for the second quarter of 2026. During the earnings call, Stryker allegedly disclosed that production problems at the single manufacturing facility responsible for producing most of Inari’s products had caused significant supply disruption in Stryker’s PV business. The disruption allegedly resulted in substantial backorders and lost sales during the quarter and contributed to a 6.7% year-over-year decline in U.S. Vascular organic sales. On this news, Stryker shares fell $22.34 per share, or 6.4%, to close at $325.70 on July 31, 2026.
-
- Then, on September 8, 2026, according to the complaint, Stryker disclosed that the same supply disruption had persisted longer than expected and would likely extend into the fourth quarter. The resulting shortages continued to impair Stryker’s ability to supply existing customers and win new business. On this news, Stryker shares fell $26.70 per share, or 8.8%, to close at $276.43 on September 8, 2026.
+ On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
 
  CLICK HERE TO LEARN MORE
 
@@ -30,31 +28,31 @@ NEW YORK, NY - December 24, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP an
 
  This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
- If you have any questions about this Notice, your rights, or your interests, please contact:
+ If you have any questions about this investigation, please contact:
 
- CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
+ CONTACT:Frederic S. FoxKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8566ffox@kaplanfox.com
 
  Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
 
  Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- https://www.kaplanfox.com/case/stryker-syk-class-action/ 
+ https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/
+
+View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-investors-of-stryker-corporation-nyse-syk-to-contact-the-firm-before-lead-plaintiff-deadline-on-february-22-2027-7092114)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-is-investigating-whether-freedom-holding-corp-nasdaq-frhc-made-misleading-statements-to-investors-7092120)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/stryker-faces-class-action-over-cyberattack-disclosures/b23f4c742d9683774439404460831c83) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-frhc-after-sec-fraud-charges/9a5249afec36bdb274ff26b1fc8233ac) 
 
 
-Pickup - [https://x.com](https://twitter.com/i/status/2136174347056201776)
-
-Pickup - [https://x.com](https://twitter.com/i/status/2136174349191205262)
+Pickup - [https://x.com](https://twitter.com/i/status/2136230983078732079)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/24/yawnxDYB.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/24/lilyGkeX.webp)
