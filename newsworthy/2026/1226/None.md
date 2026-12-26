@@ -1,96 +1,98 @@
-# Travel Is a Luxury Americans Won't Give Up | Business of Travel Founder Larry Woods, Boerne, Texas
+# Small Business Success in Fredericksburg: President and CEO Jim Mikula, Fredericksburg, Texas
 
-In an episode of The Building Texas Show, host Justin McKenzie sits down in Boerne, Texas, with Business of Travel Founder Larry Woods, Boerne, Texas, a second-time guest and the former Director of Visit Boerne, to talk about why tourism is big business for Texas towns of every size.
+In an episode of The Building Texas Show, Small Business Success in Fredericksburg | President and CEO Jim Mikula, Fredericksburg, Texas, host Justin McKenzie sits down in Fredericksburg, Texas, with Jim Mikula, President and CEO of the Fredericksburg Chamber of Commerce, to talk about how the Hill Country town's small businesses, schools and employers are growing together. The full conversation, Episode 204 of the show, is also on YouTube.
 
- Woods describes the business of travel as the economic impact visitors leave behind. "People come and they just leave a lot of money behind in your community, which helps your community and the people that live there," he says. "It's a very big business. Especially in the state of Texas." McKenzie notes that hotel occupancy tax in towns such as Glen Rose, Boerne and Fredericksburg is money invested in the community that does not come directly from local taxpayers.
+ McKenzie opens by noting that "business is booming in Fredericksburg," and Mikula points to two new hotels: a Kimpton hotel under construction on the west side of town and a Waldorf Astoria going through the city's approval process. Mikula says the town's sales tax numbers are up year over year, "right around six and a half percent growth year over year," though he adds that the growth is not spread evenly across the economy. He ties part of the gain to Texans traveling closer to home as the cost of gas and flying has gone up. "Our tourism numbers are up for that," he says. Of this summer, he says, "June and July of this year ... we set records for both occupancy and average rate across the lodging industry in Gillespie County."
 
- Woods now works mainly with destination marketing organizations, such as Visit Fredericksburg and Visit Boerne, and with several economic development corporations. One city he is working with, he says, is booming but has no hotel, while nearby communities benefit from hotel occupancy tax and tourism jobs. His website, Business of Travel, says that as Director of Visit Boerne he led the strategic vision, destination development and brand positioning for the Hill Country community.
+ A regional Hill Country economy
 
- Finding the right visitors
+ Mikula says the economies of the Hill Country are becoming more interrelated, naming Kerrville, Boerne, Johnson City and Dripping Springs alongside Fredericksburg. "Right now it's roughly 60% of our workers in Fredericksburg live outside Gillespie County," he says, adding that many of those workers return home to Comfort, Kerrville, Harper and Stonewall. McKenzie says he believes "the region succeeds together much quicker than it would individually."
 
- Woods says visitor data, and now AI, let destinations learn where travelers come from, how far they travel and how much they spend. If a car show is coming to Boerne, he says, "We can find out who the car enthusiasts are" in Dallas, Houston and Austin and bring them to town.
+ Growing talent at home
 
- He traces one of his guiding ideas to a national conference call early in the COVID period: "Travel is a luxury that Americans aren't willing to give up. Regardless of what's going on in the world, they have a need to get in their car and go somewhere." He says travelers want to get outside and that history tourism keeps growing, so towns with a museum should let people know about it.
+ Mikula points to local employers and schools building a workforce in Fredericksburg. Security State Bank and Trust, he says, started hiring young adults right out of high school and training them in banking, and Schreiner University in Kerrville has expanded its footprint into Fredericksburg. McKenzie highlights career paths at CTEC, Central Texas Electric Cooperative.
 
- Tell your story
+ Much of the conversation turns to career and technical education at Fredericksburg High School. Mikula says he started the school's culinary program in 2017. "And there we started with 22 students, and now there's over 300 students across all four grades in that program," he says. He describes bringing in a speaker every week, such as a chef or a restaurant owner, and says one shy freshman later made a presentation to the school board. Mikula says roughly eleven hundred students attend the high school and "over nine hundred of them are enrolled in one CTE program or another." He also describes the INCubatoredu program as a maturing opportunity for high school students, and says he hopes some of them "will stick around and put their ideas to work and start some good companies here in Fredericksburg." The lesson he draws: "it's a lesson I would like to see the school districts across the state embrace the chambers of commerce, get the businessmen and women into the classrooms, interacting with the students and help them with their maturation process."
 
- Woods says advocacy, a word that puzzled him when he left the corporate world for city government, comes down to "just letting people know what you're doing." He tells people, "if you don't tell your story somebody else is," because "you have ownership of it." He also points to an article he wrote arguing that a person's reputation is greater than their resume.
+ Helping small businesses reach year five and six
 
- McKenzie adds that every resident is part of a community's first impression, and that the welcome visitors get on Main Street can lead to business and economic development, "because those site selectors always visit the city as a tourist first." Woods says tourism means a town never knows "who our next customer is gonna be."
+ Mikula says the Chamber recruits business owners into the schools one conversation at a time. "I talk to bank presidents, I talk to different business owners and explain to them what's happening at the high school and we do it on a one on one basis," he says. He describes small businesses as stretched thin, with an owner who is also "the director of marketing, the controller, the HR person." The Chamber's role, he says, is to find resources and connect them to those businesses. It works with the Small Business Administration and the small business center out of UT San Antonio, he says, and he traveled to San Antonio to meet with them.
 
- Boerne's hotel rooms and 101 things to do
+ The Chamber has also learned how its members learn best. Mikula says members do better when they are in front of each other, learning from each other in a live situation, and that video training doesn't work as well for the Chamber's small businesses. He says the Chamber plans a networking breakfast one Friday a month, matching different industries to talk about how they can support each other.
 
- Woods says Boerne has about 635 hotel rooms that bring in $15 million to $16 million in hotel revenue, and that visitors spend about $120 a night per occupied room on food, gas and souvenirs, which he puts at another $13 million to $14 million, or "thirty some odd million dollars" for the community. McKenzie encourages residents to plan staycations and to stop into their local visitor centers, and Woods agrees. During COVID, he says, the Visit Boerne team built a list of 101 things to do in and around Boerne, most of them free, plus one-, two- and three-day itineraries for food and drink, family fun and history. Trip ideas are on the Visit Boerne page.
+ Mikula says that when he began running the Chamber, he thought it needed committees on issues such as child care, affordable housing and internet access. "And last year we realized that," he says. "We really have one thing we need to do really, really well. We have to help all our small businesses succeed. So we have to find a way to get every small business that is starting, get them to their fifth, sixth year so that they'll stay in business." If small businesses stay in business, he says, hiring, retention and customer service will be better, and "as a community, we we can all be successful together."
 
- Woods says he is getting more calls from economic development leaders and from heads of small convention and visitors bureaus, including one-person shops that do the same work as larger teams without the support. He also talks about mentoring newer destination marketers, including through Destinations Texas.
+ McKenzie thanks Mikula for connecting him with the incubator program and the school district, and for "the way that you're building Texas." Mikula answers, "It's not one thing, it's a lot of things done really well that create the success that we have here in Fredericksburg," and says the Chamber will keep its focus on small businesses and on workforce development at the high school, "because that's our future."
 
- Woods says Texas has "a lot of things to do" and calls it "a great place to visit."
+ Related episodes: Inside Fredericksburg ISD's INCubatoredu Program and Iteration Under Pressure: Why This Texas High School's Fail Forward Method Works.
 
- Watch the full episode, "Travel Is a Luxury Americans Won't Give Up | Larry Woods, Boerne, Texas," on YouTube at https://www.youtube.com/watch?v=NfPOYiHjK5U. His first visit to the show is Visit Boerne, Larry Woods.
+ Watch and listen: the full episode is on The Building Texas Show episode page and on YouTube. Subscribe to The Building Texas Show on YouTube for new episodes every week.
 
- About The Building Texas Show The Building Texas Show, hosted by Justin McKenzie, tells the stories of the founders, community leaders and projects shaping Texas, from economic development and small business to conservation and education. New episodes publish weekly on YouTube and all major podcast platforms, with highlights on Facebook, Instagram and LinkedIn at @thebuildingtexasshow. Watch, listen and subscribe at www.buildingtexasshow.com and https://www.youtube.com/@thebuildingtexasshow. 
+ About The Building Texas Show
+
+ The Building Texas Show, hosted by Justin McKenzie, tells the stories of the founders, community leaders and projects shaping Texas, from economic development and small business to conservation and education. New episodes publish weekly on YouTube and all major podcast platforms, with highlights on Facebook, Instagram and LinkedIn at @thebuildingtexasshow. Watch, listen and subscribe at www.buildingtexasshow.com and https://www.youtube.com/@thebuildingtexasshow. 
 
 ---
 
-[Original/Source Press Release](https://newsworthy.ai/news/202612263304/travel-is-a-luxury-americans-wont-give-up-or-business-of-travel-founder-larry-woods-boerne-texas)
+[Original/Source Press Release](https://newsworthy.ai/news/202612263284/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/tourism-texas-s-secret-economic-engine/1130bcc32e181d8d12c2605fc769a2f9) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/fredericksburg-chamber-ceo-on-small-business-success-in-texas-hill-country/235f7e664e2d4f97ea4d8e6a3de4c5a2) 
 
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://advos.io/en](https://advos.io/en/fredericksburg-chamber-ceo-details-small-business-and-workforce-strategy-on-the-building-texas-show)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/fredericksburg-chamber-ceo-highlights-small-business-and-workforce-growth-on-the-building-texas-show)
 
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://lametrowire.com](https://lametrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/fredericksburg-chamber-ceo-highlights-small-business-and-workforce-growth)
 
-Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://buildingtexasshow.com](https://buildingtexasshow.com/news/fredericksburg-chamber-ceo-jim-mikula-on-small-business-success-and-workforce-development)
 
-Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://sametrowire.com](https://sametrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/newsworthy/travel-is-a-luxury-americans-wont-give-up-business-of-travel-founder-larry-woods-boerne-texas)
+Pickup - [https://news.buildingtexasshow.com/noticias](https://news.buildingtexasshow.com/noticias/jim-mikula-ceo-de-la-camara-de-fredericksburg-sobre-el-exito-de-las-pequenas-empresas-y-el-desarrollo-de-la-fuerza-laboral)
 
-Pickup - [https://advos.io/en](https://advos.io/en/tourism-expert-travel-is-a-luxury-americans-wont-give-up-and-texas-towns-reap-the-rewards)
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/tourism-as-economic-engine-larry-woods-on-why-travel-spending-matters-for-texas-towns)
+Pickup - [https://burstable.news](https://burstable.news/news/fredericksburg-chamber-chief-ties-small-business-success-to-schools-workforce-pipeline)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/tourism-expert-travel-is-a-luxury-americans-wont-give-up)
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://buildingtexasshow.com](https://buildingtexasshow.com/news/larry-woods-tourism-is-big-business-for-texas-towns)
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://news.buildingtexasshow.com/noticias](https://news.buildingtexasshow.com/noticias/larry-woods-el-turismo-es-un-gran-negocio-para-las-ciudades-de-texas)
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/fredericksburgs-kammerchef-bringt-erfolg-kleiner-unternehmen-mit-schulen-und-fachkraftenachwuchs-in-verbindung)
 
-Pickup - [https://burstable.news](https://burstable.news/news/tourism-as-economic-engine-larry-woods-on-why-travel-spending-matters-for-texas-towns)
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/el-presidente-de-la-camara-de-fredericksburg-vincula-el-exito-de-las-pequenas-empresas-con-las-escuelas-y-la-cantera-de-talento)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/tourismus-als-wirtschaftsmotor-larry-woods-daruber-warum-reiseausgaben-fur-texanische-stadte-wichtig-sind)
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/le-president-de-la-chambre-de-commerce-de-fredericksburg-lie-la-reussite-des-petites-entreprises-aux-ecoles-et-au-vivier-de-talents)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/el-turismo-como-motor-economico-larry-woods-explica-por-que-el-gasto-en-viajes-importa-para-las-ciudades-de-texas)
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/presidente-da-camara-de-fredericksburg-associa-sucesso-das-pequenas-empresas-a-escolas-e-pipeline-de-mao-de-obra)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/le-tourisme-comme-moteur-economique-larry-woods-explique-pourquoi-les-depenses-de-voyage-comptent-pour-les-villes-du-texas)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/fredericksburg-chamber-ceo-details-how-small-businesses-schools-and-employers-are-growing-together)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/turismo-como-motor-economico-larry-woods-explica-por-que-os-gastos-com-viagens-importam-para-as-cidades-do-texas)
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/fredericksburg-chamber-ceo-outlines-strategy-to-help-small-businesses-reach-fifth-year)
 
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/tourism-as-economic-engine-larry-woods-highlights-visitor-spending-and-destination-marketing-on-the-building-texas-show)
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
 
-Pickup - [https://podcastpr.news](https://podcastpr.news/news/larry-woods-on-why-tourism-is-big-business-for-texas-towns)
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/newsworthy/small-business-success-in-fredericksburg-president-and-ceo-jim-mikula-fredericksburg-texas)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/26/leanvTya.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newsworthy/qrcode/2612/26/xeno_i8v.webp)
