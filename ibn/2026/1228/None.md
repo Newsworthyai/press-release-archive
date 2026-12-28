@@ -1,42 +1,94 @@
-# InvestorNewsBreaks – Tonix Pharmaceuticals Holding Corp. (NASDAQ: TNXP) Expands TONMYA(R) Payer Coverage to 222 Million U.S. Lives
+# Regentis Biomaterials Advances GelrinC Toward Key Phase III Clinical Milestones
 
-Tonix Pharmaceuticals (NASDAQ: TNXP), a fully integrated, commercial-stage biopharmaceutical company, announced an agreement with a leading pharmacy benefit manager (“PBM”) for TONMYA(R) (cyclobenzaprine HCl sublingual tablets) for the treatment of fibromyalgia in adults. Effective immediately, the agreement adds approximately 16 million commercial and government covered lives, bringing total payer coverage to approximately 222 million lives, or 71% of total U.S. covered lives.
+* Regentis has enrolled 47 of the 80 patients and 43 have completed a two year follow up for its pivotal Phase III GelrinC study.
+* An expanded U.S. and European site network and a new global support team aim to accelerate enrollment.
+* Regentis launched an extended clinical follow-up program to evaluate GelrinC’s long-term durability, initiating its FDA Premarket Approval (“PMA”) submission process by the end of 2027.
 
- Commercial payer coverage now reaches approximately 101 million lives, or 55% of U.S. commercial covered lives, while Medicare coverage reaches approximately 48 million lives, or 88% of Medicare covered lives. TONMYA is also covered by Medicaid in nearly all states. Coverage remains subject to applicable plan terms and utilization management requirements.
+ Regentis Biomaterials Ltd. (NYSE American: RGNT) is developing its lead regenerative medicine product, GelrinC, an investigational cell-free hydrogel implant designed to repair focal cartilage defects in the knee. The company is advancing a pivotal Phase III clinical study intended to support a PMA application to the U.S. Food and Drug Administration (“FDA”).
 
- To view the full press release, visit https://ibn.fm/jEbqQ
+ Building Momentum in the Pivotal Study
 
- Tonix Pharmaceuticals Holding Corp.
+ During the first half of 2026, Regentis expanded its U.S. network of orthopedic centers for its pivotal Phase III SAGE study and…
 
- Tonix Pharmaceuticals is a fully-integrated, commercial-stage biotechnology company focused on central nervous system (CNS) and immunology treatments in areas of high unmet medical need. TONMYA(TM) (cyclobenzaprine HCl sublingual tablets 2.8mg), the Company’s recently approved flagship medicine, is the first new treatment for fibromyalgia in more than 15 years. Tonix’s CNS commercial infrastructure supports its marketed products, including its acute migraine products, Zembrace(R) SymTouch(R) and Tosymra(R). Tonix is maximizing the science behind TONMYA in Phase 2 clinical trials to evaluate its potential in major depressive disorder and acute stress disorder. In addition, the company’s CNS portfolio includes TNX-2900, which is Phase 2 ready for the treatment of Prader-Willi syndrome, a rare disease. Tonix is also advancing a pipeline of immunology programs, including monoclonal antibody TNX-4800 for Lyme disease prophylaxis and TNX-1500, a third-generation CD40 ligand inhibitor for the prevention of kidney transplant rejection.
+ Read More>>
 
- Tonix’s product development candidates are investigational new drugs or biologics; their efficacy and safety have not been established and have not been approved for any indication.
+ NOTE TO INVESTORS: The latest news and updates relating to RGNT are available in the company’s newsroom at https://nnw.fm/RGNT
 
- NOTE TO INVESTORS: The latest news and updates relating to TNXP are available in the company’s newsroom at https://ibn.fm/TNXP
+ This content was disseminated on behalf of (NYSE American: RGNT) as part of a paid marketing engagement with IBN.Ai.
 
- About InvestorWire
+ RGNT: IBN will receive $30,000 per quarter for a total of 180 days from RGNT for coverage via IBN.
 
- InvestorWire (“IW”) is a specialized communications platform with a focus on advanced wire-grade press release syndication for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, IW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, IW brings its clients unparalleled recognition and brand awareness. IW is where breaking news, insightful content and actionable information converge.
+ Please see full terms of use and disclaimers on the IBN website applicable to all content provided by BMW, wherever published or re-published: https://www.BioMedWire.com/Disclaimer.
 
- For more information, please visit https://www.InvestorWire.com
+ About NetworkNewsWire
 
- Please see full terms of use and disclaimers on the InvestorWire website applicable to all content provided by IW, wherever published or re-published: https://www.InvestorWire.com/Disclaimer
+ NetworkNewsWire (“NNW”) is a specialized communications platform with a focus on financial news and content distribution for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, NNW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, NNW brings its clients unparalleled recognition and brand awareness. NNW is where breaking news, insightful content and actionable information converge.
 
- InvestorWireAustin, Texaswww.InvestorWire.com512.354.7000 OfficeEditor@InvestorWire.com
+ To receive SMS text alerts from NetworkNewsWire, text “STOCKS” to 888-902-4192 (U.S. Mobile Phones Only)
 
- InvestorWire is powered by IBN 
+ For more information, please visit https://www.NetworkNewsWire.com
+
+ Please see full terms of use and disclaimers on the NetworkNewsWire website applicable to all content provided by NNW, wherever published or re-published: https://www.NetworkNewsWire.com/Disclaimer
+
+ NetworkNewsWireAustin, Texaswww.NetworkNewsWire.com512.354.7000 OfficeEditor@NetworkNewsWire.com
+
+ NetworkNewsWire is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/iw/investornewsbreaks-tonix-pharmaceuticals-holding-corp-nasdaq-tnxp-expands-tonmyar-payer-coverage-to-222-million-u-s-lives/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/tonix-pharma-expands-tonmya-coverage-to-222-million-u-s-lives/0e66a7b0a16ebadf7783cf3e1b80d5e4) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/regentis-advances-gelrinc-knee-cartilage-trial-toward-fda-approval/922c8f656e776b44755ae90a7468339d) 
 
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://advos.io/en](https://advos.io/en/regentis-biomaterials-advances-gelrinc-toward-phase-iii-milestones-with-47-of-80-patients-enrolled)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/regentis-biomaterials-nears-key-phase-iii-milestones-for-gelrinc-knee-cartilage-repair)
+
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/regentis-biomaterials-nears-key-phase-iii-milestones-for-gelrinc-knee-cartilage-repair)
+
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://burstable.news](https://burstable.news/news/regentis-biomaterials-nears-phase-iii-milestones-for-gelrinc-knee-cartilage-implant)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/regentis-biomaterials-steht-kurz-vor-meilensteinen-der-phase-iii-fur-das-gelrinc-knorpelimplantat)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/regentis-biomaterials-se-acerca-a-los-hitos-de-la-fase-iii-para-el-implante-de-cartilago-de-rodilla-gelrinc)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/regentis-biomaterials-approche-des-etapes-cles-de-la-phase-iii-pour-limplant-cartilagineux-du-genou-gelrinc)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/regentis-biomaterials-se-aproxima-de-marcos-da-fase-iii-para-o-implante-de-cartilagem-do-joelho-gelrinc)
+
+Pickup - [https://health.in-focus.news/health-news](https://health.in-focus.news/health-news/regentis-advances-gelrinc-knee-cartilage-repair-toward-phase-iii-milestones)
+
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/28/archv_Pg.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/28/pendA4WH.webp)
