@@ -1,58 +1,54 @@
-# NeuroThera Announces Renewal of Israeli Medical Cannabis Agency License for Ongoing SCI-210 Clinical Trial in Children With Autism
+# Kaplan Fox Advises Freedom Holding Corp. (NASDAQ: FRHC) Investors to Contact the Firm About a Potential Securities Claim
 
-License Renewal for 2027 Enables the Continued Conduct of the Clinical Trial, with 26 Children Enrolled to Date
+NEW YORK, NY - December 29, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
 
- TORONTO, ONTARIO - December 29, 2026 (NEWMEDIAWIRE) - NeuroThera Labs Inc. (TSXV: NTLX) (the "Company" or "NeuroThera"), a clinical-stage biotech company, today announced that the Israeli Medical Cannabis Agency ("IMCA") of the Israeli Ministry of Health has renewed the Company’s license for 2027, enabling the continued conduct of its ongoing clinical trial evaluating SCI-210 in children with autism spectrum disorder ("ASD").
+ CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
 
- The IMCA (YAKAR) is Israel’s official governmental authority overseeing the regulation, licensing, and research of medical cannabis. Operating under the Ministry of Health, it plays a central regulatory role in Israel’s medical cannabis sector.
+ If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing ffox@kaplanfox.com or by calling (212) 329-8566.
 
- The renewed license supports the continued progression of NeuroThera's clinical trial, which is being conducted at Soroka Medical Center in Israel. The Company previously announced that 26 children had been enrolled in the study, which is targeting a total enrollment of 60 children between the ages of five and 18. Each participant undergoes a 22-week treatment period.
+ ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
 
- SCI-210 is a proprietary novel combination of cannabidiol ("CBD") and CannAmide™, NeuroThera's proprietary Palmitoylethanolamide ("PEA")-based formulation. The treatment is being evaluated for its potential to alleviate symptoms associated with ASD and to determine whether the combination of the two compounds offers advantages over CBD monotherapy.
+ On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
 
- The ongoing clinical trial is a double-blind, randomized, placebo-controlled study designed to evaluate the safety and efficacy of SCI-210 compared with CBD monotherapy. The study's primary efficacy endpoints include the Aberrant Behavior Checklist-Community ("ABC-C") parent questionnaire, the Clinical Global Impressions-Improvement ("CGI-I") assessment conducted by a clinician, and the determination of an optimal therapeutic dose.
+ According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
 
- The clinical trial was designed in collaboration with Israel's National Autism Research Center, a leading authority on autism research in Israel. The ongoing study represents an important component of NeuroThera's SCI-210 clinical program, as the Company continues to evaluate the potential of its proprietary combination treatment for children with ASD.
+ As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
 
- Subject to successful completion of the clinical development program and receipt of applicable regulatory approvals, NeuroThera intends to pursue the commercialization of SCI-210, initially in Israel and subsequently in additional markets.
+ On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
 
- About NeuroThera Labs Inc.
+ CLICK HERE TO LEARN MORE
 
- NeuroTheraLabsInc.(TSXV:NTLX)is a clinical-stage pharmaceutical company focused on developing novel therapeutics for central nervous system disorders and other underserved health conditions through collaborations and innovative combinations.
+ WHY CONTACT KAPLAN FOX?
 
- For further information, please contact:
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
 
- MichalEfratyIRManagerNeuroThera Labs Inc.Telephone:+972-3-7617108Email:michal@efraty.com
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
 
- Neither the TSXV nor its Regulation Services Provider (as that term is defined in the policies of the TSXV) accepts responsibility for the adequacy or accuracy of this release.
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
 
- Cautionary Notice on Forward-Looking Statements
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
 
- This news release contains statements that constitute "forward-looking information" within the meaning of applicable Canadian securities legislation. All statements, other than statements of historical fact, are forward-looking information and are based on expectations, estimates and projections as at the date of this news release.
+ If you have any questions about this investigation, please contact:
 
- Forward-looking information in this news release includes statements regarding: the continued conduct and completion of the clinical trial evaluating SCI-210, anticipated patient enrollment, the potential therapeutic benefits of SCI-210 and its potential advantages over CBD monotherapy, and the Company's plans to pursue commercialization of SCI-210 in Israel and additional markets..
+ CONTACT:Frederic S. FoxKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8566ffox@kaplanfox.com
 
- These statements are not guarantees of future performance and undue reliance should not be placed on them. Such forward-looking information necessarily involves known and unknown risks and uncertainties, which may cause the Company's actual performance and results to differ materially from any projections of future performance or results expressed or implied by such forward-looking information. Such factors include, without limitation: the Company's ability to recruit and retain study participants and complete the clinical trial, uncertainties regarding the safety and efficacy of SCI-210 and the outcome of the clinical trial, the ability to obtain and maintain required regulatory approvals and licenses, the availability of sufficient funding, uncertainties relating to the commercialization of SCI-210; and the other risks described in the Company's continuous disclosure documents filed on SEDAR+ (www.sedarplus.ca).
+ Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
 
- The Company does not undertake any obligation to update or revise any forward-looking information, except as required by applicable securities laws.
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
-View the original release on www.newmediawire.com 
+ https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/neurothera-announces-renewal-of-israeli-medical-cannabis-agency-license-for-ongoing-sci-210-clinical-trial-in-children-with-autism-7092149)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-advises-freedom-holding-corp-nasdaq-frhc-investors-to-contact-the-firm-about-a-potential-securities-claim-7092159)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/neurothera-secures-2027-israeli-license-for-autism-trial-of-sci-210/36beb95728cc05c0e67eeb451dddd610) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-frhc-after-sec-fraud-charges/2e50ae3445ea17156d3b0575a3a40e72) 
 
-
-Pickup - [https://advos.io/en](https://advos.io/en/neurothera-secures-2027-israeli-license-to-continue-cannabis-based-autism-trial)
-
-Pickup - [https://cannabis.in-focus.news](https://cannabis.in-focus.news/neurothera-secures-2027-israeli-medical-cannabis-license-renewal-for-sci-210-pediatric-autism-trial)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/29/quaygk38.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/29/hushl57a.webp)
