@@ -1,94 +1,86 @@
-# Regentis Biomaterials Advances GelrinC Toward Key Phase III Clinical Milestones
+# China Vows to Retaliate Against US Measures to Restrict Tech Exports
 
-* Regentis has enrolled 47 of the 80 patients and 43 have completed a two year follow up for its pivotal Phase III GelrinC study.
-* An expanded U.S. and European site network and a new global support team aim to accelerate enrollment.
-* Regentis launched an extended clinical follow-up program to evaluate GelrinC’s long-term durability, initiating its FDA Premarket Approval (“PMA”) submission process by the end of 2027.
+China has warned Washington that it will respond firmly to new restrictions targeting its access to sophisticated artificial intelligence chips after U.S. lawmakers advanced legislation aimed at preventing sensitive semiconductor technology from reaching Beijing.
 
- Regentis Biomaterials Ltd. (NYSE American: RGNT) is developing its lead regenerative medicine product, GelrinC, an investigational cell-free hydrogel implant designed to repair focal cartilage defects in the knee. The company is advancing a pivotal Phase III clinical study intended to support a PMA application to the U.S. Food and Drug Administration (“FDA”).
-
- Building Momentum in the Pivotal Study
-
- During the first half of 2026, Regentis expanded its U.S. network of orthopedic centers for its pivotal Phase III SAGE study and…
+ As the tech rivalry between Washington and Beijing escalates, technology firms like D-Wave Quantum Inc. (NASDAQ: QBTS) are likely to grow increasingly concerned by the export restrictions that are becoming broader with each new…
 
  Read More>>
 
- NOTE TO INVESTORS: The latest news and updates relating to RGNT are available in the company’s newsroom at https://nnw.fm/RGNT
+ About AINewsWire
 
- This content was disseminated on behalf of (NYSE American: RGNT) as part of a paid marketing engagement with IBN.Ai.
+ AINewsWire (“AINW”) is a specialized communications platform with a focus on the latest advancements in artificial intelligence (“AI”), including the technologies, trends and trailblazers driving innovation forward. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, AINW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists, and the general public. By cutting through the overload of information in today’s market, AINW brings its clients unparalleled recognition and brand awareness.
 
- RGNT: IBN will receive $30,000 per quarter for a total of 180 days from RGNT for coverage via IBN.
+ AINW is where breaking news, insightful content and actionable information converge.
 
- Please see full terms of use and disclaimers on the IBN website applicable to all content provided by BMW, wherever published or re-published: https://www.BioMedWire.com/Disclaimer.
+ To receive SMS alerts from AINewsWire, text “AI” to 888-902-4192 (U.S. Mobile Phones Only)
 
- About NetworkNewsWire
+ For more information, please visit www.AINewsWire.com
 
- NetworkNewsWire (“NNW”) is a specialized communications platform with a focus on financial news and content distribution for private and public companies and the investment community. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, NNW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, NNW brings its clients unparalleled recognition and brand awareness. NNW is where breaking news, insightful content and actionable information converge.
+ Please see full terms of use and disclaimers on the AINewsWire website applicable to all content provided by AINW, wherever published or re-published: https://www.AINewsWire.com/Disclaimer
 
- To receive SMS text alerts from NetworkNewsWire, text “STOCKS” to 888-902-4192 (U.S. Mobile Phones Only)
+ AINewsWireAustin, Texaswww.AINewsWire.com512.354.7000 OfficeEditor@AINewsWire.com
 
- For more information, please visit https://www.NetworkNewsWire.com
-
- Please see full terms of use and disclaimers on the NetworkNewsWire website applicable to all content provided by NNW, wherever published or re-published: https://www.NetworkNewsWire.com/Disclaimer
-
- NetworkNewsWireAustin, Texaswww.NetworkNewsWire.com512.354.7000 OfficeEditor@NetworkNewsWire.com
-
- NetworkNewsWire is powered by IBN 
+ AINewsWire is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/nnw/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/ainw/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/regentis-advances-gelrinc-knee-cartilage-trial-toward-fda-approval/922c8f656e776b44755ae90a7468339d) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/china-vows-firm-response-to-u-s-ai-chip-restrictions/e8b0a305c80e07c36582d3caba0c348a) 
 
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://advos.io/en](https://advos.io/en/china-vows-firm-response-to-us-tech-export-restrictions-as-ai-chip-rivalry-escalates)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/chinas-vow-to-retaliate-against-us-tech-export-curbs-signals-widening-chip-war)
 
-Pickup - [https://advos.io/en](https://advos.io/en/regentis-biomaterials-advances-gelrinc-toward-phase-iii-milestones-with-47-of-80-patients-enrolled)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/chinas-vow-to-retaliate-against-us-tech-export-curbs-signals-wider-risk-for-ai-chip-firms)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://burstable.news](https://burstable.news/news/china-warns-of-firm-retaliation-against-us-tech-export-restrictions)
 
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/china-droht-mit-entschlossener-vergeltung-gegen-us-technologie-exportbeschrankungen)
 
-Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/china-advierte-de-una-firme-represalia-contra-las-restricciones-estadounidenses-a-la-exportacion-de-tecnologia)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/regentis-biomaterials-nears-key-phase-iii-milestones-for-gelrinc-knee-cartilage-repair)
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/la-chine-avertit-dune-riposte-ferme-aux-restrictions-americaines-sur-les-exportations-technologiques)
 
-Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/china-ameaca-com-retaliacao-firme-contra-restricoes-dos-eua-a-exportacao-de-tecnologia)
 
-Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/chinas-vow-to-retaliate-against-us-tech-export-curbs-signals-wider-risks-for-ai-chip-firms)
 
-Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://news.trinzik.ai/frontier-tech-news](https://news.trinzik.ai/frontier-tech-news/chinas-vow-to-retaliate-against-us-ai-chip-restrictions-signals-escalating-tech-rivalry)
 
-Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/regentis-biomaterials-nears-key-phase-iii-milestones-for-gelrinc-knee-cartilage-repair)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://burstable.news](https://burstable.news/news/regentis-biomaterials-nears-phase-iii-milestones-for-gelrinc-knee-cartilage-implant)
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/regentis-biomaterials-steht-kurz-vor-meilensteinen-der-phase-iii-fur-das-gelrinc-knorpelimplantat)
+Pickup - [https://houstonmetrowire.com](https://houstonmetrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/regentis-biomaterials-se-acerca-a-los-hitos-de-la-fase-iii-para-el-implante-de-cartilago-de-rodilla-gelrinc)
+Pickup - [https://lametrowire.com](https://lametrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/regentis-biomaterials-approche-des-etapes-cles-de-la-phase-iii-pour-limplant-cartilagineux-du-genou-gelrinc)
+Pickup - [https://miamimetrowire.com](https://miamimetrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/regentis-biomaterials-se-aproxima-de-marcos-da-fase-iii-para-o-implante-de-cartilagem-do-joelho-gelrinc)
+Pickup - [https://nymetrowire.com](https://nymetrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://health.in-focus.news/health-news](https://health.in-focus.news/health-news/regentis-advances-gelrinc-knee-cartilage-repair-toward-phase-iii-milestones)
+Pickup - [https://phillymetrowire.com](https://phillymetrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://phoenixmetrowire.com](https://phoenixmetrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
 
-Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/regentis-biomaterials-advances-gelrinc-toward-key-phase-iii-clinical-milestones)
+Pickup - [https://sametrowire.com](https://sametrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
+
+Pickup - [https://sdmetrowire.com](https://sdmetrowire.com/pr/ibn/china-vows-to-retaliate-against-us-measures-to-restrict-tech-exports)
+
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/28/china-vows-firm-response-to-us-tech-export-restrictions-as-ai-chip-tensions-escalate/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/28/pendA4WH.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/28/zealApTf.webp)
