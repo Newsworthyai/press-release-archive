@@ -1,0 +1,18 @@
+# Tibetan motifs woven into cashmere shawls as regional ties open markets at home and abroad
+
+BEIJING, CHINA – [Media OutReach Newswire](https://www.media-outreach.com/) – 29 December 2026 – Cashmere scarves and shawls featuring traditional Tibetan patterns in contemporary colors and styles have made their way to international exhibitions in Paris and Shanghai. The lightweight, soft accessories are made using a centuries-old weaving technique from southwest China's Xizang Autonomous Region.    At the 48th WorldSkills Competition in Shanghai in September 2026, Gesang Dolma and Yangji, both from Gyangze County in Xizang, demonstrated how pulu, a traditional Tibetan woolen fabric, is made. Gesang Dolma spun cashmere into yarn by hand as Yangji worked the loom. Among the pieces they brought to Shanghai were several woven entirely from handspun yarn.   Tibetans have woven pulu for more than 1,000 years, traditionally using it to make clothing. In recent years, a Shanghai assistance program has helped artisans in Gyangze modify their looms, experiment with finer fibers and update their designs, opening up new markets for their products and creating jobs for local women.   Gesang Dolma, who runs the Ajia Gesang workshop in Gyangze, used to weave traditional Tibetan rugs at home. In 2020, she started a rug-weaving cooperative, but earnings were unpredictable.   In the spring of 2023, officials working on Shanghai's assistance program arranged for a group of 14 artisans, including Gesang Dolma, to travel to Shanghai for training. Her biggest concern was whether there would be buyers for what she learned to make.   "I kept thinking, what's the point of learning how to do this if we don't get any orders?" she recalled.   After a month of training in Shanghai, Gesang Dolma spent another three months practicing back in Gyangze. With support from the program, the weavers adapted their looms to work with fine cashmere in place of coarse wool. They kept the traditional weaving techniques and patterns, introducing new colors and styles to suit contemporary tastes.   In 2023, Gesang Dolma's rug-weaving cooperative became the Ajia Gesang workshop. Ajia means "older sister" in Tibetan.   In January 2024, Gesang Dolma and Yangji traveled to Paris to exhibit and sell their handwoven textiles. Gesang Dolma still remembers the reaction from visitors.   "They'd look at what we'd made and say how impressive it was. They'd give us a thumbs-up and say, 'Beautiful, beautiful,'" she said. "I was so happy. I'd never imagined people would value a craft like ours so highly."   The workshop now sells its products elsewhere in China and overseas. As its market has grown, more local women have taken up weaving at the workshop, where they are paid by the piece. Gesang Dolma said those who produce the most can earn between 7,000 and 8,000 yuan a month.   As demand for Gyangze's handwoven textiles grows, Gesang Dolma hopes more local women and young people will be able to make a living close to home practicing a craft passed down for generations.   Hashtag: #ChinaNewsServiceThe issuer is solely responsible for the content of this announcement. 
+
+---
+
+[Original/Source Press Release](https://www.media-outreach.com/news/china/2026/12/29/510190/)
+                    
+
+[Newsramp.com TLDR](https://newsramp.com/curated-news/tibetan-cashmere-weaves-a-global-future/42ef58b0509becc2ac9dfd04deb5b263) 
+
+ 
+
+ 
+
+
+
+![Blockchain Registration](https://cdn.newsramp.app/mediaoutreach/qrcode/2612/29/pave8JGK.webp)
