@@ -1,46 +1,70 @@
-# Crown Lengthening in St. George: Gummy Smiles and Crown Prep at SWOSA
+# A Deep Dive Into The Early Journey of Pool Planning with Longevity Pools
 
-St. George Periodontics Office Offers Crown Lengthening for Gummy Smiles and Restorations
+Longevity Pools Highlights the Importance of Detailed Planning Before Pool Construction Begins
 
- St. George, United States - December 30, 2026 / Southwest Oral Surgical Arts /
+ Oklahoma City, United States - December 30, 2026 / Longevity Pools /
 
- Southwest Oral Surgical Arts (SWOSA), with two offices in St. George and one in Cedar City, Utah, is sharing what patients can expect from crown lengthening in St. George, UT. The periodontal procedure is used for two reasons: to reduce a gummy smile or an uneven gum line, and to make a tooth long enough to support a crown or bridge.
+ The Oklahoma pool company emphasizes site assessments, design decisions, budgeting, and construction scheduling to help homeowners prepare for residential swimming pool projects.
 
-Treating a Gummy SmileA gum line that is uneven or sits too low can make teeth look short, disproportionate or even crooked. Often the teeth are not short at all; extra gum tissue simply covers more of them. In aesthetic crown lengthening, excess gum tissue is removed to expose more of each tooth, and the gum line is then sculpted to suit the smile.
+OKLAHOMA CITY, Okla., December 21, 2026 — Longevity Pools is highlighting the importance of developing detailed custom pool construction plans before excavation begins. The company encourages Oklahoma homeowners considering custom pools to evaluate property conditions, design requirements, and construction budgets during the initial planning stages. Addressing these factors early can help reduce unexpected expenses, prevent avoidable delays, and establish realistic expectations throughout the construction process.
 
-Preparing a Tooth for a CrownSometimes a crown or bridge is recommended but there is not enough tooth above the gums for it to last. Common reasons include a tooth that is severely broken down, excess gum tissue, decay below the gum line, or a crown or filling that has come off several times because too little tooth structure remains. In these cases a general dentist may refer the patient to a periodontist in St. George, UT for crown lengthening first. The crown itself is then placed by the patient's general dentist.
+With winter providing an opportunity to prepare for upcoming construction projects, homeowners can use this period to explore pool designs, compare materials, and identify potential challenges before the warmer months arrive.
 
-What the Procedure InvolvesTreatment starts with a consultation in which the periodontist evaluates the smile, listens to the patient's concerns and goals, and explains the treatment plan in detail. On the day of treatment the area is numbed with local anesthetic, the excess gum tissue is reduced, and a new gum line is shaped. SWOSA uses soft tissue lasers to help decrease discomfort. Crown lengthening done to make room for one or more crowns follows a similar process.
+Site Assessments Establish the Foundation for Pool ConstructionEvery property presents different construction requirements. Soil composition, backyard accessibility, existing landscaping, utility locations, and drainage conditions can influence where a swimming pool can be installed and how construction progresses.
 
-Healing and AftercareSome soreness, swelling or sensitivity after the procedure is normal, and medication may be prescribed to support healing and manage discomfort. For the first few days, patients are advised to eat cold, soft foods, rinse with a medicated mouthwash, and avoid crunchy foods and hard brushing. Healing times vary from patient to patient.
+Professional pool builders can identify potential site limitations before finalizing a design. Evaluating these conditions early helps determine excavation requirements, equipment access, and whether additional site preparation may be necessary.
 
-Patients who want to know whether crown lengthening fits their situation can request a consultation through the practice's page on crown lengthening and periodontics in St. George, UT.
+Oklahoma's expansive clay soils and seasonal moisture fluctuations make property assessments particularly relevant. Changes in soil moisture can cause ground movement, which should be considered when planning permanent outdoor structures.
 
-About Southwest Oral Surgical ArtsSouthwest Oral Surgical Arts is an oral surgery and periodontal practice with offices at 368 E Riverside Dr., Ste #7 and 1308 E 900 South, Ste A in St. George, and 415 N Main St., Ste #204 in Cedar City, Utah. Phone numbers: Riverside Dr. (435) 688-1344, 900 South (435) 673-1554, Cedar City (435) 867-1474.
+Detailed Designs Help Homeowners Establish Realistic BudgetsThe cost of building a swimming pool extends beyond its dimensions and construction materials. Equipment, finishes, lighting, decking, and surrounding outdoor features can influence the overall project budget.
 
-Learn more at Southwest Oral Surgical Arts
+Longevity Pools encourages homeowners to establish their priorities before approving construction plans. Identifying essential features and optional additions allows families to evaluate expenses and make informed decisions about their investment.
 
- [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/UmKuTiRdK9ePM8NN12z7KBgDcGalrA7P5Z62FB75.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/REnazu9X7JBB0DBhGOEpiLk9tU1fgHHUNa1RQIRq.jpg) [](https://swosa.com) Contact Information:
+Working with a pool company during the design phase also provides opportunities to compare construction materials, maintenance requirements, and long-term ownership costs. These discussions can help homeowners develop plans that reflect their financial expectations and intended use of the space.
 
- Southwest Oral Surgical Arts
+Construction Planning Helps Reduce Scheduling ComplicationsResidential pool installations involve multiple construction stages, including excavation, structural work, plumbing, electrical connections, and finishing. Each phase requires coordination between contractors, equipment suppliers, and other professionals involved in the project.
+
+Municipal permitting and inspection requirements can also influence construction schedules. Addressing these responsibilities before work begins helps establish a more realistic timeline.
+
+"Decisions about pool placement, materials, and surrounding features can affect several stages of construction. Resolving those details before excavation begins gives homeowners and contractors a clearer understanding of the project's requirements," said the Founder of Longevity Pools.
+
+Custom Pool Planning Extends Beyond the Swimming AreaLongevity Pools emphasizes the importance of considering the entire backyard when developing plans for custom pools. Outdoor kitchens, patios, seating areas, and landscaping can influence pool placement and the property's overall functionality.
+
+Coordinating these elements during the initial design phase can help prevent conflicts between future improvements and existing construction. It also allows homeowners to establish priorities for projects that may be completed in separate stages.
+
+By encouraging detailed preparation, Longevity Pools aims to help Oklahoma homeowners approach pool construction with a clearer understanding of project requirements, financial considerations, and long-term outdoor living goals.
+
+About Longevity Pools
+
+Longevity Pools was founded by Shannon, a seasoned entrepreneur with 25 years of experience in the landscaping industry, driven by a vision to redefine excellence in the luxury pool business. Specializing in pool construction, outdoor renovations, and pergola installation, Longevity Pools combines expert craftsmanship with an unwavering commitment to quality and precision.
+
+Contact name: Shannon Long
+
+Email: shannon@longevitypools.com
+
+ [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/1B50t8HQCd5FWWQHNs9RLHI5Ew4ZacLFclyioNq5.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/pinIXvTGm5vFUgRvNszMVYdQDIOuTN5ldUBIBXOB.png) [](https://longevitypools.com/) Contact Information:
+
+ Longevity Pools
 
  
 
-368 E Riverside Dr., Ste #7  St. George, UT 84790United States
+Oklahoma City, OK United States
 
- Laralee Reber (435) 688-1344 https://swosa.com 
+ Shannon Long https://longevitypools.com/ 
 
 ---
 
-[Original/Source Press Release](https://mediawiretoday.com/crown-lengthening-in-st-george-gummy-smiles-and-crown-prep-at-swosa-459212)
+[Original/Source Press Release](https://mediawiretoday.com/a-deep-dive-into-the-early-journey-of-pool-planning-with-longevity-pools-459279)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/southwest-oral-surgical-arts-offers-crown-lengthening-for-gummy-smiles/d7e0796f395a7fa46f06cad72b6b174a) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/longevity-pools-plan-before-you-dig-for-a-smoother-pool-project/4ecbe1bb09eb6092ffa01a2abe52c9a6) 
 
+
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/30/longevity-pools-urges-oklahoma-homeowners-to-plan-pool-projects-before-excavation/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/30/markgmTl.webp)
+![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/30/apexczhG.webp)
