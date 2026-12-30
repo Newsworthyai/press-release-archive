@@ -1,4 +1,4 @@
-# Kaplan Fox Encourages Investors of Applied Aerospace &amp; Defense, Inc. (NYSE: AADX) to Contact the Firm to Learn About Their Legal Rights
+# Kaplan Fox Reminds Investors of Applied Aerospace &amp; Defense, Inc. (NYSE: AADX) to a Securities Class Action Deadline Contact the Firm Before February 22, 2027
 
 NEW YORK, NY - December 29, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Applied Aerospace & Defense, Inc. (“Applied” or the “Company”) (NYSE: AADX) on behalf of investors that purchased or otherwise acquired Applied common stock pursuant and/or traceable to the registration statement and prospectus (collectively, the “Registration Statement”) issued in connection with the Company’s June 3, 2026 initial public offering (the “IPO”).
 
@@ -34,61 +34,57 @@ NEW YORK, NY - December 29, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP an
 
  Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- https://www.kaplanfox.com/case/applied-aerospace-and-defense-aadx-class-action/
-
-View the original release on www.newmediawire.com 
+ https://www.kaplanfox.com/case/applied-aerospace-and-defense-aadx-class-action/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-investors-of-applied-aerospace-defense-inc-nyse-aadx-to-contact-the-firm-to-learn-about-their-legal-rights-7092176)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-reminds-investors-of-applied-aerospace-defense-inc-nyse-aadx-to-a-securities-class-action-deadline-contact-the-firm-before-february-22-2027-7092178)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-applied-aerospace-defense-aadx/eaae20466eeb43b8e9a322513465139a) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo/26c6e2f4a36d8b4e98845b3af545764d) 
 
 
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/29/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo-disclosures/)
+Pickup - [https://advos.io/en](https://advos.io/en/applied-aerospace-defense-faces-securities-class-action-over-ipo-disclosures)
 
-Pickup - [https://advos.io/en](https://advos.io/en/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo-disclosures)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/applied-aerospace-defense-faces-securities-class-action-over-ipo-disclosures)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/applied-aerospace-defense-faces-securities-class-action-over-june-2026-ipo-disclosures)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/kaplan-fox-sets-february-2027-lead-plaintiff-deadline-in-applied-aerospace-defense-ipo-securities-class-action)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/applied-aerospace-defense-ipo-faces-class-action-over-alleged-supply-chain-and-approval-misstatements)
+Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/kaplan-fox-sets-february-2027-lead-plaintiff-deadline-in-applied-aerospace-ipo-securities-class-action)
 
-Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/applied-aerospace-ipo-faces-class-action-over-alleged-supply-chain-and-approval-misstatements)
+Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-sets-february-2027-lead-plaintiff-deadline-in-applied-aerospace-defense-securities-class-action)
 
-Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-announces-class-action-against-applied-aerospace-defense-inc-nyse-aadx-following-june-2026-ipo)
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-setzt-frist-fur-hauptklager-auf-februar-2027-in-sammelklage-gegen-applied-aerospace-defense-wegen-wertpapierbetrugs)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-kundigt-sammelklage-gegen-applied-aerospace-defense-inc-nyse-aadx-nach-dem-borsengang-im-juni-2026-an)
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-fija-para-el-22-de-febrero-de-2027-el-plazo-para-solicitar-ser-demandante-principal-en-la-accion-colectiva-de-valores-contra-applied-aerospace-defense)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-anuncia-una-demanda-colectiva-contra-applied-aerospace-defense-inc-nyse-aadx-tras-su-opi-de-junio-de-2026)
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-fixe-au-22-fevrier-2027-la-date-limite-pour-demander-le-statut-de-demandeur-principal-dans-laction-collective-en-valeurs-mobilieres-contre-applied-aerospace-defense)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-annonce-une-action-collective-contre-applied-aerospace-defense-inc-nyse-aadx-apres-lintroduction-en-bourse-de-juin-2026)
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-fixa-prazo-de-22-de-fevereiro-de-2027-para-pedido-de-autor-principal-em-acao-coletiva-de-valores-mobiliarios-contra-a-applied-aerospace-defense)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-anuncia-acao-coletiva-contra-applied-aerospace-defense-inc-nyse-aadx-apos-ipo-de-junho-de-2026)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/kaplan-fox-sets-february-2027-lead-plaintiff-deadline-in-applied-aerospace-class-action)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/applied-aerospace-defense-ipo-faces-class-action-over-alleged-supply-chain-and-approval-misstatements)
+Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/applied-aerospace-defense-investors-face-february-22-2027-lead-plaintiff-deadline-in-ipo-securities-class-action)
 
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/kaplan-fox-class-action-against-applied-aerospace-defense-alleges-ipo-misstatements-on-supply-chain-approvals)
+Pickup - [https://dcmetrowire.com](https://dcmetrowire.com/news/applied-aerospace-defense-faces-securities-class-action-over-june-ipo-disclosures)
 
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo-disclosures)
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-announces-securities-class-action-against-applied-aerospace-defense-deadline-approaching)
 
-Pickup - [https://news.jerseycitytribune.com/curated](https://news.jerseycitytribune.com/curated/applied-aerospace-defense-faces-class-action-over-ipo-disclosures)
+Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/kaplan-fox-pursues-securities-class-action-against-applied-aerospace-defense-over-june-2026-ipo)
 
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/kaplan-fox-files-securities-class-action-against-applied-aerospace-defense-over-june-2026-ipo)
+Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-kilsheimer-llp-announces-securities-class-action-against-applied-aerospace-defense-inc-nyse-aadx)
 
-Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo-disclosures)
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/applied-aerospace-investors-face-february-2027-lead-plaintiff-deadline-in-ipo-securities-class-action)
 
-Pickup - [https://news.newwarkherald.com/curated](https://news.newwarkherald.com/curated/applied-aerospace-defense-ipo-faces-class-action-over-alleged-supply-chain-and-approval-misstatements)
+Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/kaplan-fox-sets-february-2027-lead-plaintiff-deadline-in-applied-aerospace-defense-ipo-class-action)
 
-Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/applied-aerospace-ipo-faces-class-action-over-alleged-supply-chain-and-approval-misstatements)
+Pickup - [https://news.yonkersdailynews.com/curated](https://news.yonkersdailynews.com/curated/securities-class-action-against-applied-aerospace-defense-tests-ipo-disclosure-accuracy)
 
-Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/applied-aerospace-ipo-faces-class-action-over-alleged-supply-chain-and-approval-misstatements)
-
-Pickup - [https://news.yonkersdailynews.com/curated](https://news.yonkersdailynews.com/curated/class-action-against-applied-aerospace-defense-alleges-misleading-ipo-disclosures)
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/29/kaplan-fox-reminds-applied-aerospace-investors-of-february-2027-lead-plaintiff-deadline-in-securities-class-action/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/30/fastm9A4.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/30/cakewFLM.webp)

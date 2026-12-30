@@ -1,110 +1,46 @@
-# Keystone RV Center Expands Inventory With 2027 Keystone Bullet Models
+# Crown Lengthening in St. George: Gummy Smiles and Crown Prep at SWOSA
 
-Pennsylvania RV Dealership Expands Selection of New and Used RV Campers for Sale
+St. George Periodontics Office Offers Crown Lengthening for Gummy Smiles and Restorations
 
- Greencastle, United States - December 30, 2026 / Keystone RV Center /
+ St. George, United States - December 30, 2026 / Southwest Oral Surgical Arts /
 
- GREENCASTLE, PENNSYLVANIA, December 30, 2026 — Keystone RV Center, an RV dealership in Greencastle, Pennsylvania, has added new 2027 Keystone Bullet travel trailer models to its inventory listings. The lineup includes Bullet Classic and Bullet Crossfire floor plans, giving shoppers more options when comparing travel trailers with different sleeping capacities, layouts, and camping features.
+ Southwest Oral Surgical Arts (SWOSA), with two offices in St. George and one in Cedar City, Utah, is sharing what patients can expect from crown lengthening in St. George, UT. The periodontal procedure is used for two reasons: to reduce a gummy smile or an uneven gum line, and to make a tooth long enough to support a crown or bridge.
 
-The new inventory listings include the 2027 Keystone Bullet Classic 21RKC and several Bullet Crossfire models, including the 2290BH, 234RBK, 259REV, and 267MRB. These models offer different configurations for family trips, weekend camping, and extended travel.
+Treating a Gummy SmileA gum line that is uneven or sits too low can make teeth look short, disproportionate or even crooked. Often the teeth are not short at all; extra gum tissue simply covers more of them. In aesthetic crown lengthening, excess gum tissue is removed to expose more of each tooth, and the gum line is then sculpted to suit the smile.
 
-![2027 Keystone Bullet Classic 21RKC](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/P3VJSadGwBNfv1WiqQtR1yXPiDCyl0CrUX92E4Ri.jpg)
+Preparing a Tooth for a CrownSometimes a crown or bridge is recommended but there is not enough tooth above the gums for it to last. Common reasons include a tooth that is severely broken down, excess gum tissue, decay below the gum line, or a crown or filling that has come off several times because too little tooth structure remains. In these cases a general dentist may refer the patient to a periodontist in St. George, UT for crown lengthening first. The crown itself is then placed by the patient's general dentist.
 
- New Keystone Bullet Models Offer Different Floor PlansThe 2027 Keystone Bullet lineup includes several configurations designed around different travel needs. Each model has its own combination of sleeping space, interior layout, and exterior amenities.
+What the Procedure InvolvesTreatment starts with a consultation in which the periodontist evaluates the smile, listens to the patient's concerns and goals, and explains the treatment plan in detail. On the day of treatment the area is numbed with local anesthetic, the excess gum tissue is reduced, and a new gum line is shaped. SWOSA uses soft tissue lasers to help decrease discomfort. Crown lengthening done to make room for one or more crowns follows a similar process.
 
-The Bullet Classic 21RKC measures approximately 25 feet and has a listed unloaded weight of 4,697 pounds. Its floor plan accommodates up to four sleepers and includes a walk-through bathroom.
+Healing and AftercareSome soreness, swelling or sensitivity after the procedure is normal, and medication may be prescribed to support healing and manage discomfort. For the first few days, patients are advised to eat cold, soft foods, rinse with a medicated mouthwash, and avoid crunchy foods and hard brushing. Healing times vary from patient to patient.
 
-The Bullet Crossfire 2290BH measures approximately 27 feet, weighs 5,745 pounds, and sleeps up to eight people. Its features include a bunkhouse and outdoor kitchen, making it an option for families who need additional sleeping space.
+Patients who want to know whether crown lengthening fits their situation can request a consultation through the practice's page on crown lengthening and periodontics in St. George, UT.
 
-Features Across the Listed ModelsOther models in the new inventory listings include:
+About Southwest Oral Surgical ArtsSouthwest Oral Surgical Arts is an oral surgery and periodontal practice with offices at 368 E Riverside Dr., Ste #7 and 1308 E 900 South, Ste A in St. George, and 415 N Main St., Ste #204 in Cedar City, Utah. Phone numbers: Riverside Dr. (435) 688-1344, 900 South (435) 673-1554, Cedar City (435) 867-1474.
 
-* Bullet Crossfire 234RBK: A floor plan for up to four sleepers, with an outdoor kitchen and front bedroom.
-* Bullet Crossfire 259REV: A layout for four sleepers with an outdoor kitchen and walk-through bathroom.
-* Bullet Crossfire 267MRB: A model for up to five sleepers, with an outdoor kitchen and two entry doors.
+Learn more at Southwest Oral Surgical Arts
 
-Buyers should contact the dealership to confirm arrival dates, current availability, specifications, and pricing.
+ [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/UmKuTiRdK9ePM8NN12z7KBgDcGalrA7P5Z62FB75.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/REnazu9X7JBB0DBhGOEpiLk9tU1fgHHUNa1RQIRq.jpg) [](https://swosa.com) Contact Information:
 
-The company offers new and used RV options for shoppers searching for Keystone RVs for sale in Pennsylvania.
-
-Used RVs Provide Additional Options for BuyersAlong with its new RV inventory, the company offers used recreational vehicles for shoppers comparing different models and floor plans. Its pre-owned inventory gives buyers additional choices across various RV types, including travel trailers, fifth wheels, toy haulers, and motorhomes.
-
-Exploring Pre-Owned Travel Trailers and MotorhomesBuyers considering used RVs can compare available models based on sleeping capacity, interior layouts, storage, and towing requirements. Pre-owned options may also appeal to shoppers looking for a particular RV type or floor plan.
-
-The dealership's online inventory allows shoppers to review listed used RVs and contact its team for details about individual units, condition, specifications, and availability.
-
-People searching for RV campers for sale in PA can review new and used inventory and contact the dealership about specific units.
-
-RV Sales, Service, and Parts SupportAlong with RV sales, the dealership provides service, repair, parts, and financing support. Buyers can contact its team for information about available inventory, maintenance requirements, and services for different RV brands and components. Its service department assists RV owners with repair and maintenance needs throughout their ownership.
-
-The parts department also provides access to components and supplies for various RV models.
-
-For shoppers comparing RV dealerships in Pennsylvania, these additional services provide options for RV ownership beyond the initial purchase.
-
-"Since 1989, we have built our dealership around a wide selection of recreational vehicles and personal customer service. With hundreds of RVs in our inventory and more than 268 years of combined RV experience, our team is committed to helping buyers find the right model and supporting them with sales, service, repairs, and parts," said the spokesperson at Keystone RV Center.
-
-![Keystone Bullet Classic 21RKC](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/x0Cjcvo7NQED1U3J1Q6ZuJQ3Z8yOqcZ1JqJ2Oi6I.jpg)
-
- About Keystone RV CenterKeystone RV Center is an independently owned and operated RV dealership in Greencastle, Pennsylvania. Established in 1989, the dealership has grown from a small operation into a large RV sales and service center. It offers new and used recreational vehicles, parts, repairs, and financing options. Its inventory includes travel trailers, fifth wheels, toy haulers, and motorhomes from several manufacturers.
-
-Media ContactPR Office
-
-Keystone RV Center
-
-15799 South Young Rd
-
-Greencastle, PA 17225, United States
-
-Phone: (717) 373-5041
-
-Contact page: https://www.keystonervcenter.com/contact-us
-
- [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/x0Cjcvo7NQED1U3J1Q6ZuJQ3Z8yOqcZ1JqJ2Oi6I.jpg) [](https://storage.googleapis.com/signal-genesys-press-releases-prod/images/P3VJSadGwBNfv1WiqQtR1yXPiDCyl0CrUX92E4Ri.jpg) [](https://www.keystonervcenter.com/) Contact Information:
-
- Keystone RV Center
+ Southwest Oral Surgical Arts
 
  
 
-15799 South Young Rd  Greencastle, PA 17225United States
+368 E Riverside Dr., Ste #7  St. George, UT 84790United States
 
- Public Relations (717) 373-5041 https://www.keystonervcenter.com/ 
+ Laralee Reber (435) 688-1344 https://swosa.com 
 
 ---
 
-[Original/Source Press Release](https://mediawiretoday.com/keystone-rv-center-expands-inventory-with-2027-keystone-bullet-models-457675)
+[Original/Source Press Release](https://mediawiretoday.com/crown-lengthening-in-st-george-gummy-smiles-and-crown-prep-at-swosa-459212)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/keystone-rv-center-adds-2027-bullet-travel-trailers-to-pa-inventory/271b0f1748823a1381fc6e1db28c5bd3) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/southwest-oral-surgical-arts-offers-crown-lengthening-for-gummy-smiles/d7e0796f395a7fa46f06cad72b6b174a) 
 
-
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/29/keystone-rv-center-adds-2027-bullet-models-to-inventory/)
-
-Pickup - [https://advos.io/en](https://advos.io/en/keystone-rv-center-adds-2027-bullet-models-to-inventory-expanding-options-for-pennsylvania-rv-buyers)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/keystone-rv-center-adds-2027-bullet-models-to-pennsylvania-inventory)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/keystone-rv-center-adds-2027-bullet-models-to-inventory-expanding-options-for-pennsylvania-rv-shoppers)
-
-Pickup - [https://burstable.news](https://burstable.news/news/keystone-rv-center-adds-2027-keystone-bullet-models-to-inventory)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/keystone-rv-center-erweitert-bestand-um-keystone-bullet-modelle-2027)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/keystone-rv-center-incorpora-los-modelos-keystone-bullet-2027-a-su-inventario)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/keystone-rv-center-ajoute-les-modeles-keystone-bullet-2027-a-son-inventaire)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/keystone-rv-center-adiciona-modelos-keystone-bullet-2027-ao-seu-estoque)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/keystone-rv-center-adds-2027-bullet-models-to-expand-travel-trailer-choices-in-pennsylvania)
-
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/keystone-rv-center-adds-2027-bullet-models-widening-choice-for-pennsylvania-rv-shoppers)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/keystone-rv-center-adds-2027-keystone-bullet-models-to-inventory-expanding-options-for-rv-buyers)
-
-Pickup - [https://news.philadelphianews.com/curated](https://news.philadelphianews.com/curated/keystone-rv-center-adds-2027-bullet-travel-trailers-expanding-choice-for-pennsylvania-rv-shoppers)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/30/moonIYrr.webp)
+![Blockchain Registration](https://cdn.newsramp.app/press-services/qrcode/2612/30/markgmTl.webp)
