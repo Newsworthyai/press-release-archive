@@ -1,50 +1,76 @@
-# KeyCrew Media Recognizes MCA Realty’s Tyler Mattox as an Expert Source on Small-Bay Industrial
+# KeyCrew Media Partners with Dee Agingu to Co-Produce Turks &amp; Caicos Luxury Beachfront Real Estate Coverage
 
-The partnership will feature Mattox, a principal of MCA Realty, Inc., as an expert voice across KeyCrew’s editorial network, deepening the company’s coverage of small- and mid-bay multi-tenant industrial real estate in the Western U.S.
+The partnership will feature Agingu, who has sold more than 400 properties over 26 years in Turks & Caicos, as an expert voice across KeyCrew’s editorial network, deepening the company’s coverage of luxury beachfront and oceanfront real estate in the Caribbean.
 
- NEWPORT BEACH, California, December 30, 2026 – KeyCrew Media, the expert-first real estate media company, has recognized Tyler Mattox, principal of MCA Realty, Inc., as an expert source on small- and mid-bay multi-tenant industrial real estate, value-add industrial investing, and the operation of multi-tenant business parks across the Western U.S., based on his demonstrated experience and on-the-ground market activity.
+ PROVIDENCIALES, Turks & Caicos Islands, December 30, 2026 – KeyCrew Media, the expert-first real estate media company, has selected Dee Agingu, a luxury real estate advisor in Turks & Caicos, as an expert source on beachfront and oceanfront villas, condominiums and development land in the Turks & Caicos market, based on her demonstrated experience and on-the-ground market activity. Agingu joins KeyCrew’s growing roster of expert sources across hundreds of markets worldwide.
 
- Through the partnership, KeyCrew’s team will work with Mattox to co-produce thought leadership and market insights on small-bay industrial real estate, published across KeyCrew Media’s portfolio of publications and distributed through its network of syndication partners, portals, and AI platforms.
+ Through the partnership, KeyCrew’s team will work with Agingu to co-produce dedicated thought leadership and market insights on Turks & Caicos luxury real estate, published across KeyCrew Media’s portfolio of publications and distributed through its network of syndication partners, portals, and AI platforms.
 
- Says Steve Marcinuk, Co-Founder and CEO of KeyCrew, “We’re excited to be working with Tyler and MCA Realty. Sharing his perspective on small-bay industrial with an open, non-paywalled audience of investors, advisors and brokers is exactly what this partnership does.”
+ “Dee has spent 26 years building client relationships that last for decades in one of the Caribbean’s most sought-after markets,” said Steve Marcinuk, Co-Founder and CEO of KeyCrew Media. “Her work has always spoken for itself. Our job is to bring her insight to buyers and sellers in the U.S., Canada and beyond.”
 
- Mattox is a principal of MCA Realty, Inc., a Newport Beach-based firm that buys, improves and operates small- and mid-bay multi-tenant industrial business parks across the Western U.S. and manages them through its own property management team. Earlier in his career, he rose to Senior Vice President at CBRE and later ran Mattox Property Services, an investment and development company that acquired underperforming properties.
+ Agingu arrived in Turks & Caicos 26 years ago and has since sold more than 400 properties, predominantly beachfront, with most of her sales now at $2 million and up. She served as president of the Turks & Caicos Real Estate Association from 2016 to 2018 and has been a member of REALM, a network of elite agents representing more than 40 brokerage brands worldwide, for over five years. She brought the buyer for the late musician Prince’s former estate at Turtle Tail on Providenciales, which sold in 2019 for $10.8 million. Her client relationships often span decades: one seller has sold eight properties with her, and one buyer has bought and sold with her five times.
 
- “Small-bay industrial is a very granular asset class, and a lot of what makes it work isn’t obvious from the outside,” said Tyler Mattox, principal of MCA Realty, Inc. “Working with KeyCrew Media is a chance to demonstrate our expertise and raise MCA’s profile with investors, tenants and brokers who are part of the industry.”
+ “My expertise comes from being on the ground in Turks & Caicos for 26 years,” said Dee Agingu. “I’m not a transactional agent who sells to someone and forgets about them. I keep in touch with my people, and when they’re ready to sell or upgrade, I’m their go-to.”
 
- Coverage is underway. KeyCrew’s first articles with Mattox look at who leases small-bay industrial space, why so little new small-bay product gets built in any market, and why these parks are managed more like apartment complexes than warehouses.
+ Coverage is underway. KeyCrew’s first articles with Agingu examine a 23-acre beachfront development parcel on North Caicos and what 26 years and 400 sales reveal about the Turks & Caicos luxury market. Ahead: Providenciales, where most of her sales have taken place, the coming of age of the islands’ condominium market, the difference between beachfront and oceanfront, and buying in Turks & Caicos from the U.S. and Canada.
 
- Mattox’s Areas of Expertise Include: Small- and Mid-Bay Multi-Tenant Industrial – Industrial-use buildings that are divided into smaller units for service businesses, construction trades, light manufacturing and small distributors.
+ Agingu’s Areas of Expertise Include: Luxury Beachfront & Oceanfront Villas – Single-family homes on the water, with a clear distinction between beachfront and oceanfront.
 
- Value-Add Industrial Investing – Identifying, underwriting and acquiring properties with deferred maintenance, under-market rents or other issues that can be addressed through capital improvements such as roofs, mechanical systems, paint and asphalt.
+ Beachfront Condominiums – A segment she has watched grow from modest beachfront buildings to five-star branded residences.
 
- Multi-Tenant Business Park Operations – Evaluating tenant credit, leasing and hands-on property management for parks with many small tenants.
+ Providenciales Luxury Real Estate – Her primary market and the site of most of her 400-plus sales.
 
- Western U.S. Industrial Markets – Land costs, site coverage and development economics in major metropolitan areas that span Texas to Washington state including Southern California.
+ North Caicos & Development Land – Beachfront parcels for resort developers and private buyers on the islands’ quieter north shore.
 
- About MCA Realty MCA Realty, Inc. is a real estate investment and management company based in Newport Beach, California. The firm acquires multi-tenant industrial properties across the Western U.S. that need renovation, active management and fresh capital, and manages them through its own property management team. Its principals are Tyler Mattox, Jared Gordon and Peter Cheng. Learn more at mca-realty.com.
+ International Buyers & Referrals – Guiding U.S., Canadian and other international buyers, backed by a REALM network of trusted agents across more than 40 brands.
 
- About KeyCrew KeyCrew is an expert-first real estate media company. The company conducts hundreds of live interviews every month with the operators and expert sources who shape local markets, and its editorial staff turn those conversations into original reporting published, syndicated, and amplified across hundreds of markets. KeyCrew’s properties include KeyCrew Journal, NextAsset News, and Property Innovation Journal. KeyCrew Media reaches 40,000+ professionals and investors and syndicates content to 300+ publications, platforms, and AI engines. Learn more at keycrew.co.
+ About Dee Agingu Dee Agingu is a Global Real Estate Advisor with Turks & Caicos Sotheby’s International Realty. Over 26 years in the islands, she has sold more than 400 properties, specializing in luxury beachfront and oceanfront villas and condominiums. A two-term president of the Turks & Caicos Real Estate Association and a longtime REALM member, she is known for client relationships that span decades. Learn more at [DEE’S PERSONAL WEBSITE].
 
- Media Contact
+ About KeyCrew KeyCrew is an expert-first real estate media company. The company conducts hundreds of live interviews every month with the operators and expert sources who shape local markets, and its editorial staff turn those conversations into original reporting published, syndicated, and amplified across hundreds of markets. KeyCrew’s properties include KeyCrew Journal, NextAsset News, Property Innovation Journal, and Leading Estates of the World. KeyCrew Media reaches 40,000+ professionals and investors and syndicates content to over 1,000 publications, platforms, and AI engines. Learn more at keycrew.co.
 
- Janine Rodrigues KeyCrew Media janine@keycrew.co
+Media Contact
+
+ Mihai Vicol
+
+ KeyCrew Media
+
+ mike@keycrew.co
 
  Paid Content/Advertising Disclaimer. KeyCrew was compensated for the creation, placement, promotion and distribution of this article on KeyCrew and third-party websites, publications, media and platforms.
 
- Disclaimer. KeyCrew and its affiliates, authors and editors: (a) do not recommend, endorse or provide financial advice on any products, services, business or opportunities mentioned in this article; (b) do not make any representations or warranties about the suitability of them for any purpose; and (c) are not responsible or liable for the views, beliefs, representations or content provided by the interviewees and subject(s) of this article and any offerings made by such third parties. This content is for informational purposes only. 
+Disclaimer. KeyCrew and its affiliates, authors and editors: (a) do not recommend, endorse or provide financial advice on any products, services, business or opportunities mentioned in this article; (b) do not make any representations or warranties about the suitability of them for any purpose; and (c) are not responsible or liable for the views, beliefs, representations or content provided by the interviewees and subject(s) of this article and any offerings made by such third-parties. This content is for informational purposes only.
+
+ Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew. 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/keycrew-media-recognizes-mca-realtys-tyler-mattox-as-an-expert-source-on-small-bay-industrial/)
+[Original/Source Press Release](https://keycrew.co/journal/keycrew-media-partners-with-dee-agingu-to-co-produce-turks-caicos-luxury-beachfront-real-estate-coverage/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/keycrew-taps-mca-realty-s-tyler-mattox-as-small-bay-industrial-expert/760f6c4ab6a7c6d2fac572fe2992e1ed) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/keycrew-taps-dee-agingu-as-turks-caicos-luxury-real-estate-expert/bb05b2bb54da013f5dcbbdf98f8757e2) 
 
+
+Pickup - [https://advos.io/en](https://advos.io/en/keycrew-media-partners-with-dee-agingu-to-expand-turks-caicos-luxury-real-estate-coverage)
+
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/keycrew-media-taps-dee-agingu-as-expert-voice-on-turks-caicos-luxury-beachfront-real-estate)
+
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/keycrew-media-taps-dee-agingu-to-deepen-turks-caicos-luxury-real-estate-coverage)
+
+Pickup - [https://burstable.news](https://burstable.news/news/keycrew-media-taps-dee-agingu-as-expert-source-for-turks-caicos-luxury-real-estate)
+
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/keycrew-media-holt-dee-agingu-als-expertin-fur-luxusimmobilien-auf-den-turks-und-caicosinseln-an-bord)
+
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/keycrew-media-elige-a-dee-agingu-como-fuente-experta-en-bienes-raices-de-lujo-en-turks-y-caicos)
+
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/keycrew-media-fait-appel-a-dee-agingu-comme-source-experte-pour-limmobilier-de-luxe-aux-iles-turques-et-caiques)
+
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/keycrew-media-escolhe-dee-agingu-como-fonte-especialista-em-imoveis-de-luxo-em-turks-caicos)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/keycrew-media-taps-dee-agingu-as-expert-source-for-turks-caicos-luxury-real-estate)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/30/kissrNhV.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/30/gleet88w.webp)
