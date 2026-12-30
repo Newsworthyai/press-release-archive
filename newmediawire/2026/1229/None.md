@@ -1,49 +1,39 @@
-# Kaplan Fox Advises Freedom Holding Corp. (NASDAQ: FRHC) Investors to Contact the Firm About a Potential Securities Claim
+# Nordex Group Receives two Orders Comprising 165 MW in Spain
 
-NEW YORK, NY - December 29, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is investigating potential securities violations against Freedom Holding Corp. (“Freedom” or the “Company”) (NASDAQ: FRHC).
+HAMBURG, GERMANY - December 29, 2026 (NEWMEDIAWIRE) - The Nordex Group has received two orders for a total capacity of around 165 MW in Spain. The orders comprise the supply and installation of 24 Delta4000 turbines for two wind projects in Catalonia. The orders also include a Premium Service for the turbines for 20 years.
 
- CLICK HERE TO RECEIVE MORE INFORMATION ABOUT THIS INVESTIGATION
+ For one project, the Nordex Group will supply eleven N175/6.X turbines with a combined capacity of 74 MW on tubular steel towers with a hub heights of 112 metres.
 
- If you are a Freedom investor and have suffered losses, or if you have information that could assist in the Freedom investigation, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing ffox@kaplanfox.com or by calling (212) 329-8566.
+ The second order covers a wind project with a total capacity of 91 MW. Nordex will supply 13 N163/6.X turbines, which will be installed on 119-metre tubular steel towers.
 
- ![](http://newmediawire.s3.amazonaws.com/6b137510da846f0bfdc826b6_1)
+ Installation of the turbines for the two projects is scheduled to start in May 2028 and is expected to be completed by March 2029.
 
- On December 4, 2026, the U.S. Securities and Exchange Commission (the “SEC”) announced fraud charges against Freedom, a U.S. public company, and its CEO Timur Turlov for misleading investors about the Company’s overseas brokerage business and financial condition and the extent to which it obtained securities of U.S. companies for customers.
+ “We are delighted that Nordex technology has again been chosen for additional important wind projects in Spain. We will supply two Delta4000 models, the N175/6.X and N163/6.X, each well suited to the requirements of its project site in Catalonia,” says Francisco Cejudo, Director Sales Spain at the Nordex Group.
 
- According to the SEC’s complaint, from at least 2019 through the present, Freedom and CEO Turlov deceptively portrayed the Company’s brokerage business, which operated through its wholly owned subsidiaries located overseas, as a gateway to U.S. capital markets and a provider of U.S. securities.
+ The names of the customer and the projects are not being disclosed.
 
- As alleged by the SEC, despite its lack of access to U.S. IPO shares and failure to execute trades for shares of U.S. IPO and other securities, Freedom listed non-existent securities on customer brokerage account statements, charged commissions on customer orders, improperly recognized hundreds of millions of dollars in commission revenues, and failed to record the liabilities associated with securities owed to customers. According to the SEC, the value of U.S. shares that Freedom owes brokerage customers has risen from approximately $400 million in 2020 to almost $4 billion in 2026, according to the complaint. To conceal the scheme, Freedom and CEO Turlov allegedly misled Freedom’s investors, auditors, clearing firms, and an equity research firm covering the Company.
+ About the Nordex GroupThe Group has commissioned more than 67 GW of wind power capacity in over 40 markets since 1985 and generated consolidated sales of around EUR 7.6 billion in 2025. The Company currently has more than 11,100 employees with a manufacturing network that includes factories in Germany, Spain, Brazil, India and USA. Its product portfolio is focused on onshore turbines in the 4 to 7 MW+ classes which are designed to meet the market requirements of countries with limited available space and regions with constrained grid capacity. A global service network ensures the smooth operation of the turbines. Nordex SE is listed on the MDAX and TecDAX of the Frankfurt Stock Exchange (ISIN: DE000A0D6554) in Germany.
 
- On December 4, 2026, the price of Freedom stock fell over $44 per share, or about 25%, to close at $131.01.
+ Contact person for press:Nordex SEFelix LosadaTelephone: +49 (0) 40 30030 1141E-mail: flosada@nordex-online.com
 
- CLICK HERE TO LEARN MORE
+ Contact for investor inquiries:Nordex SEAnja SiehlerPhone: +49 162 3515 334E-mail: asiehler@nordex-online.com
 
- WHY CONTACT KAPLAN FOX?
+ 
 
- Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
+ 
 
- Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
+ 
 
- For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
+ 
 
- This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
-
- If you have any questions about this investigation, please contact:
-
- CONTACT:Frederic S. FoxKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(212) 329-8566ffox@kaplanfox.com
-
- Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
-
- Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
-
- https://www.kaplanfox.com/case/freedom-holding-frhc-investigation-2/ 
+View the original release on www.newmediawire.com 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-advises-freedom-holding-corp-nasdaq-frhc-investors-to-contact-the-firm-about-a-potential-securities-claim-7092159)
+[Original/Source Press Release](https://www.newmediawire.com/news/nordex-group-receives-two-orders-comprising-165-mw-in-spain-7092175)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-investigates-freedom-holding-frhc-after-sec-fraud-charges/2e50ae3445ea17156d3b0575a3a40e72) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/nordex-secures-165-mw-wind-turbine-orders-in-spain/21b6209b48f214f40c37cf0b1a9abd4c) 
 
  
 
@@ -51,4 +41,4 @@ NEW YORK, NY - December 29, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP is
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/29/hushl57a.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/29/arch_vuR.webp)
