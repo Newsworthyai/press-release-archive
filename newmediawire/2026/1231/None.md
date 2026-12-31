@@ -1,94 +1,86 @@
-# Silver Crown Royalties Closes Final Tranche of US$10 Million Soma Gold Silver Royalty
+# Kaplan Fox Encourages Applied Aerospace &amp; Defense, Inc. (NYSE: AADX) Investors to Contact the Firm Before the Lead Plaintiff Deadline on February 22, 2027
 
-TORONTO, ON - December 31, 2026 (NEWMEDIAWIRE) - Silver Crown Royalties Inc. (Cboe: SCRI; OTCQX: SLCRF; BF: QS0) (“Silver Crown”, “SCRi” or the “Company”) announces that it has closed the second and final tranche of its previously announced acquisition of a silver royalty (the “Royalty”) on Soma Gold Corp.’s (“Soma”) producing El Bagre Gold Mining Complex in Antioquia, Colombia (“El Bagre”), further to its news release dated November 23, 2026.
+NEW YORK, NY - December 31, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Applied Aerospace & Defense, Inc. (“Applied” or the “Company”) (NYSE: AADX) on behalf of investors that purchased or otherwise acquired Applied common stock pursuant and/or traceable to the registration statement and prospectus (collectively, the “Registration Statement”) issued in connection with the Company’s June 3, 2026 initial public offering (the “IPO”).
 
- Silver Crown has paid the second tranche of US$7,000,000 in cash, completing the US$10,000,000 purchase price. The acquisition is now complete, and the Royalty has increased from 30% to 100% of its full terms. As the second tranche was paid on or before December 31, 2026, the Royalty applies at 100% for the entire fourth quarter of 2026.
+ CLICK HERE TO JOIN THE CASE
 
- The Royalty pays Silver Crown, quarterly in cash, the greater of 90% of payable silver produced at El Bagre and scheduled minimum deliveries, at the LBMA silver price less a fixed 3% deduction. Minimum deliveries total 305,500 ounces of silver over approximately five and a half years, after which the Royalty converts to a 7.5% net smelter return royalty on silver for the life of the mine.
+ If you are an investor in Applied and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- The security held by Soma’s former gold financier has been released, and first-ranking security over the economic rights under the El Bagre mining titles, future production, the plant and equipment and receivables has been granted and registered in favour of Silver Crown. A mortgage over the privately owned mine that forms part of El Bagre will be granted and registered in Colombia’s national mining registry following closing. Soma’s obligations under the Royalty are also guaranteed by Operadora Minera S.A.S., its Colombian subsidiary that holds the El Bagre mining titles and operates El Bagre.
+ ![](http://newmediawire.s3.amazonaws.com/6b34296eda846f752dd2ee7e_1)
 
- ABOUT SILVER CROWN ROYALTIES INC.
+ DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than February 22, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
 
- Founded by seasoned industry professionals, Silver Crown Royalties (Cboe: SCRI | OTCQX: SLCRF | BF: QS0) is a publicly traded silver royalty company dedicated to generating free cash flow. Silver Crown currently holds nine silver royalties across seven projects. Its business model offers investors exposure to precious metals, providing a natural hedge against currency devaluation while mitigating the adverse effects of production-related cost inflation. Silver Crown strives to minimize the economic burden on mining projects while simultaneously maximizing shareholder returns. For further information, please contact:
+ According to the complaint, Applied designs, engineers, manufactures, repairs, and overhauls highly specialized components and subsystems used in aerospace and defense platforms and conducted its IPO on June 3, 2026 by selling approximately 34.15 million shares of common stock at a price of $20.00 per share, generating net proceeds of $635.6 million for the Company after deducting underwriting discounts, commissions, and offering expenses.
 
- Silver Crown Royalties Inc.
+ Further, according to the complaint, the registration statement and prospectus for the IPO were materially false and misleading and omitted to state, among other things, (i) that Applied was experiencing significant supply-chain constraints, including shortages of critical raw materials and component parts, and delays in qualifying alternative suppliers, (ii) was experiencing difficulties obtaining necessary government and customer approvals, jeopardizing its ability to timely perform existing rotorcraft aftermarket contracts and recognize the associated revenue, and (3) had overstated its operational readiness, and ability to efficiently scale production.
 
- Peter Bures, Chairman and CEOT: (416) 481-1744 | pbures@silvercrownroyalties.com
+ CLICK HERE TO LEARN MORE
 
- FORWARD-LOOKING STATEMENTS
+ WHY CONTACT KAPLAN FOX?
 
- This release contains certain “forward-looking statements” and certain “forward-looking information” as defined under applicable Canadian and U.S. securities laws. Forward-looking statements and information can generally be identified by the use of forward-looking terminology such as “may”, “will”, “should”, “expect”, “intend”, “estimate”, “anticipate”, “believe”, “continue”, “plans” or similar terminology. The forward-looking information contained herein is provided for the purpose of assisting readers in understanding management’s current expectations and plans relating to the future. Readers are cautioned that such information may not be appropriate for other purposes. Forward-looking statements and information include, but are not limited to, statements regarding the grant and registration of a mortgage in favour of Silver Crown following closing, the timing and amount of royalty payments and minimum deliveries under the Royalty, the conversion of the Royalty to a net smelter return royalty, and future production at El Bagre. Forward-looking statements and information are based on forecasts of future results, estimates of amounts not yet determinable and assumptions that, while believed by management to be reasonable, are inherently subject to significant business, economic and competitive uncertainties and contingencies, including assumptions regarding the silver price, the continuation of production at El Bagre at or above current rates, Soma’s performance of its obligations under the royalty agreement and the grant and registration of the mortgage in favour of Silver Crown on the terms and within the time expected.
+ Kaplan Fox & Kilsheimer LLP is a nationally recognized law firm focused on complex litigation, with offices in New York, Oakland, Los Angeles, Chicago, and New Jersey. Founded in 1956, the firm has spent more than 50 years prosecuting securities, antitrust, and consumer protection actions in federal and state courts nationwide, recovering more than $10 billion for clients and the classes it has represented.
 
- Forward-looking information is subject to known and unknown risks, uncertainties and other factors that may cause the actual actions, events or results to be materially different from those expressed or implied by such forward-looking information, including but not limited to: the risk that the mortgage in favour of Silver Crown is not granted or registered as expected; risks related to the validity, ranking and enforcement of security governed by the laws of Colombia; the impact of general business and economic conditions; the absence of control over mining operations from which SCRI will purchase silver and other metals or from which it will receive royalty payments and risks related to those mining operations, including risks related to international operations and operations in Colombia, government and environmental regulation, delays in mine construction and operations, actual results of mining and current exploration activities, conclusions of economic evaluations and changes in project parameters as plans continue to be refined; accidents, equipment breakdowns, title and surface rights matters, labor disputes or other unanticipated difficulties or interruptions in operations; the financial condition of Soma and its ability to fund its operations and perform its obligations; SCRI’s ability to enter into definitive agreements and close proposed royalty transactions; the inherent uncertainties related to the valuations ascribed by SCRI to its royalty interests; problems inherent to the marketability of silver and other metals; the inherent uncertainty of production and cost estimates and the potential for unexpected costs and expenses; industry conditions, including fluctuations in the price of the primary commodities mined at such operations, fluctuations in foreign exchange rates and fluctuations in interest rates; government entities interpreting existing tax legislation or enacting new tax legislation in a way which adversely affects SCRI; stock market volatility; regulatory restrictions; liability, competition, the potential impact of epidemics, pandemics or other public health crises on SCRI’s business, operations and financial condition, loss of key employees. SCRI has attempted to identify important factors that could cause actual results to differ materially from those contained in forward-looking statements, there may be other factors that cause results not to be as anticipated, estimated or intended. There can be no assurance that such statements will prove to be accurate, as actual results and future events could differ materially from those anticipated in such statements. Accordingly, readers are advised not to place undue reliance on forward-looking statements or information. SCRI undertakes no obligation to update forward-looking information except as required by applicable law. Such forward-looking information represents management’s best judgment based on information currently available.
+ Kaplan Fox is widely regarded as one of the nation's premier plaintiffs' securities litigation firms and has received recognition from Chambers and Partners, Benchmark Litigation, Super Lawyers, and Lawdragon. Serving as lead or co-lead counsel in many landmark cases, the firm has secured some of the largest recoveries in the history of securities litigation, including a $2.425 billion recovery on behalf of Bank of America shareholders in In re Bank of America - the largest recovery ever obtained for claims under Section 14(a) of the Securities Exchange Act - $800 million recovered for the Arkansas Teacher Retirement System and other pension funds in ATRS v. Allianz Global Investors, and a $475 million settlement in In re Merrill Lynch.
 
- CBOE CANADA DOES NOT ACCEPT RESPONSIBILITY FOR THE ADEQUACY OR ACCURACY OF THIS NEWS RELEASE. 
+ For decades, Kaplan Fox has represented public pension funds, institutional investors, businesses, and individuals in high-stakes litigation. Through its successful advocacy and precedent-setting victories, the firm has helped shape important areas of securities and corporate law while advancing accountability and protecting investor interests.
+
+ This press release may be considered Attorney Advertising in some jurisdictions under the applicable law and ethical rules. Past results do not guarantee future outcomes.
+
+ If you have any questions about this Notice, your rights, or your interests, please contact:
+
+ CONTACT:Pamela A. MayerKAPLAN FOX & KILSHEIMER LLP800 Third Avenue, 38th FloorNew York, New York 10022(646) 315-9003pmayer@kaplanfox.com
+
+ Laurence D. KingKAPLAN FOX & KILSHEIMER LLP1999 Harrison Street, Suite 1501Oakland, California 94612(415) 772-4704lking@kaplanfox.com
+
+ Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
+
+ https://www.kaplanfox.com/case/applied-aerospace-and-defense-aadx-class-action/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/silver-crown-royalties-closes-final-tranche-of-us-10-million-soma-gold-silver-royalty-7092195)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-applied-aerospace-defense-inc-nyse-aadx-investors-to-contact-the-firm-before-the-lead-plaintiff-deadline-on-february-22-2027-7092196)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/silver-crown-completes-10m-el-bagre-silver-royalty-buy/cbff618907f8b0134b8b6c5614b4cae6) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo/f5c50aedf85d1f886ea48fa32e1587ed) 
 
 
-Pickup - [https://advos.io/en](https://advos.io/en/silver-crown-royalties-finalizes-us10-million-soma-gold-silver-royalty-acquisition)
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/31/kaplan-fox-reminds-applied-aerospace-investors-of-february-22-2027-lead-plaintiff-deadline-in-ipo-class-action/)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/silver-crown-royalties-completes-us10-million-soma-gold-silver-royalty-acquisition)
+Pickup - [https://advos.io/en](https://advos.io/en/applied-aerospace-and-defense-faces-investor-class-action-over-june-ipo-disclosures)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/silver-crown-completes-us10-million-soma-gold-silver-royalty-acquisition)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/applied-aerospace-defense-faces-securities-class-action-over-ipo-disclosures-2)
 
-Pickup - [https://burstable.news](https://burstable.news/news/silver-crown-royalties-completes-us10-million-soma-gold-silver-royalty-acquisition)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/applied-aerospace-defense-investors-face-february-2027-lead-plaintiff-deadline-in-ipo-class-action)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/silver-crown-royalties-schliesst-erwerb-von-soma-gold-silberlizenzgebuhren-im-wert-von-10-mio-us-dollar-ab)
+Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/kaplan-fox-class-action-against-applied-aerospace-defense-alleges-ipo-misstatements-as-lead-plaintiff-deadline-nears)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/silver-crown-royalties-completa-la-adquisicion-de-regalias-de-oro-y-plata-de-soma-gold-por-us10-millones)
+Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-reminds-applied-aerospace-defense-investors-of-february-22-2027-lead-plaintiff-deadline-in-ipo-class-action-2)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/silver-crown-royalties-finalise-lacquisition-dune-redevance-sur-largent-de-soma-gold-pour-10-millions-de-dollars-us)
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-erinnert-anleger-von-applied-aerospace-defense-an-die-frist-zum-22-februar-2027-fur-die-bestellung-eines-hauptklagers-in-der-ipo-sammelklage-2)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/silver-crown-royalties-conclui-aquisicao-de-royalty-de-prata-da-soma-gold-por-us-10-milhoes)
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-recuerda-a-los-inversores-de-applied-aerospace-defense-la-fecha-limite-del-22-de-febrero-de-2027-para-solicitar-ser-demandante-principal-en-la-accion-colectiva-sobre-la-opi-2)
 
-Pickup - [https://news.calgaryobserver.com/canadian-news](https://news.calgaryobserver.com/canadian-news/silver-crown-royalties-completes-us10-million-acquisition-of-soma-gold-silver-royalty)
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-rappelle-aux-investisseurs-dapplied-aerospace-defense-la-date-limite-du-22-fevrier-2027-pour-devenir-demandeur-principal-dans-le-recours-collectif-lie-a-lintroduction-en-bourse)
 
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/silver-crown-completes-us10-million-silver-royalty-acquisition-on-soma-golds-el-bagre-mine)
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-relembra-aos-investidores-da-applied-aerospace-defense-o-prazo-de-22-de-fevereiro-de-2027-para-se-candidatarem-como-autor-principal-em-acao-coletiva-sobre-ipo)
 
-Pickup - [https://news.edmontonobserver.com/canadian-news](https://news.edmontonobserver.com/canadian-news/silver-crown-royalties-completes-us10-million-soma-gold-silver-royalty-acquisition)
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/kaplan-fox-class-action-against-applied-aerospace-defense-highlights-ipo-disclosure-risks)
 
-Pickup - [https://news.manitobareporter.com/canadian-news](https://news.manitobareporter.com/canadian-news/silver-crown-royalties-completes-us10-million-acquisition-of-soma-gold-silver-royalty)
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-alerts-applied-aerospace-investors-to-february-2027-lead-plaintiff-deadline-in-ipo-class-action)
 
-Pickup - [https://news.manitobareporter.com/les-informations](https://news.manitobareporter.com/les-informations/silver-crown-royalties-finalise-lacquisition-pour-10-millions-de-dollars-us-dune-redevance-argentifere-sur-soma-gold)
+Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/applied-aerospace-defense-faces-securities-class-action-over-ipo-disclosures)
 
-Pickup - [https://news.mapleobserver.com/canadian-news](https://news.mapleobserver.com/canadian-news/silver-crown-royalties-completes-us10-million-soma-gold-silver-royalty-acquisition)
+Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-kilsheimer-llp-alerts-applied-aerospace-defense-investors-to-upcoming-lead-plaintiff-deadline-in-class-action-lawsuit)
 
-Pickup - [https://news.mapleobserver.com/les-informations](https://news.mapleobserver.com/les-informations/silver-crown-royalties-finalise-lacquisition-dune-redevance-argentifere-de-10-millions-de-dollars-us-sur-soma-gold)
+Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/applied-aerospace-ipo-investors-face-february-2027-lead-plaintiff-deadline-in-securities-class-action)
 
-Pickup - [https://mining.in-focus.news/mining-news](https://mining.in-focus.news/mining-news/silver-crown-royalties-completes-us10-million-acquisition-of-soma-gold-silver-royalty)
+Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/kaplan-fox-class-action-against-applied-aerospace-defense-alleges-ipo-misstatements)
 
-Pickup - [https://news.montrealbreaking.com/canadian-news](https://news.montrealbreaking.com/canadian-news/silver-crown-royalties-completes-us10-million-soma-gold-silver-royalty-acquisition)
-
-Pickup - [https://news.montrealbreaking.com/les-informations](https://news.montrealbreaking.com/les-informations/silver-crown-royalties-finalise-lacquisition-dune-redevance-argentifere-de-10-millions-de-dollars-us-sur-soma-gold)
-
-Pickup - [https://news.ontariosun.com/canadian-news](https://news.ontariosun.com/canadian-news/silver-crown-royalties-completes-us10-million-silver-royalty-on-soma-golds-el-bagre-mine)
-
-Pickup - [https://news.ontnnariosun.com/les-informations](https://news.ontnnariosun.com/les-informations/silver-crown-royalties-finalise-une-redevance-argentifere-de-10-millions-de-dollars-us-sur-la-mine-el-bagre-de-soma-gold)
-
-Pickup - [https://news.ottawarecorder.com/canadian-news](https://news.ottawarecorder.com/canadian-news/silver-crown-royalties-completes-us10-million-silver-royalty-acquisition-on-soma-golds-el-bagre-mine)
-
-Pickup - [https://news.ottawarecorder.com/les-informations](https://news.ottawarecorder.com/les-informations/silver-crown-royalties-finalise-lacquisition-dune-redevance-argentifere-de-10-millions-de-dollars-us-sur-la-mine-el-bagre-de-soma-gold)
-
-Pickup - [https://news.torontodailyreport.com/canadian-news](https://news.torontodailyreport.com/canadian-news/silver-crown-royalties-completes-us10-million-soma-gold-silver-royalty-acquisition)
-
-Pickup - [https://news.torontodailyreport.com/les-informations](https://news.torontodailyreport.com/les-informations/silver-crown-royalties-finalise-lacquisition-dune-redevance-argentifere-de-10-millions-de-dollars-us-sur-soma-gold)
-
-Pickup - [https://news.vancouverchronicles.com/canadian-news](https://news.vancouverchronicles.com/canadian-news/silver-crown-royalties-completes-us10-million-silver-royalty-acquisition-on-soma-golds-el-bagre-mine)
-
-Pickup - [https://news.vancouverchronicles.com/les-informations](https://news.vancouverchronicles.com/les-informations/silver-crown-royalties-finalise-lacquisition-dune-redevance-argentifere-de-10-millions-de-dollars-americains-sur-la-mine-el-bagre-de-soma-gold)
-
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/31/silver-crown-royalties-completes-us10-million-soma-gold-silver-royalty-acquisition/)
+Pickup - [https://news.yonkersdailynews.com/curated](https://news.yonkersdailynews.com/curated/class-action-against-applied-aerospace-defense-challenges-ipo-disclosures)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/31/healKna5.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/31/dashM6Hh.webp)
