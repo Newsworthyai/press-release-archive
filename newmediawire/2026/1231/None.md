@@ -1,4 +1,4 @@
-# Kaplan Fox Encourages Applied Aerospace &amp; Defense, Inc. (NYSE: AADX) Investors to Contact the Firm Before the Lead Plaintiff Deadline on February 22, 2027
+# Kaplan Fox Encourages Applied Aerospace &amp; Defense, Inc. (NYSE: AADX) Investors to Contact the Firm Before the Deadline on February 22, 2027
 
 NEW YORK, NY - December 31, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Applied Aerospace & Defense, Inc. (“Applied” or the “Company”) (NYSE: AADX) on behalf of investors that purchased or otherwise acquired Applied common stock pursuant and/or traceable to the registration statement and prospectus (collectively, the “Registration Statement”) issued in connection with the Company’s June 3, 2026 initial public offering (the “IPO”).
 
@@ -38,49 +38,15 @@ NEW YORK, NY - December 31, 2026 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP an
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-applied-aerospace-defense-inc-nyse-aadx-investors-to-contact-the-firm-before-the-lead-plaintiff-deadline-on-february-22-2027-7092196)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-applied-aerospace-defense-inc-nyse-aadx-investors-to-contact-the-firm-before-the-deadline-on-february-22-2027-7092207)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo/f5c50aedf85d1f886ea48fa32e1587ed) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-applied-aerospace-defense-aadx/c8b529d0247df5fce233d08a8e50397c) 
 
-
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/31/kaplan-fox-reminds-applied-aerospace-investors-of-february-22-2027-lead-plaintiff-deadline-in-ipo-class-action/)
-
-Pickup - [https://advos.io/en](https://advos.io/en/applied-aerospace-and-defense-faces-investor-class-action-over-june-ipo-disclosures)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/applied-aerospace-defense-faces-securities-class-action-over-ipo-disclosures-2)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/applied-aerospace-defense-investors-face-february-2027-lead-plaintiff-deadline-in-ipo-class-action)
-
-Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/kaplan-fox-class-action-against-applied-aerospace-defense-alleges-ipo-misstatements-as-lead-plaintiff-deadline-nears)
-
-Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-reminds-applied-aerospace-defense-investors-of-february-22-2027-lead-plaintiff-deadline-in-ipo-class-action-2)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-erinnert-anleger-von-applied-aerospace-defense-an-die-frist-zum-22-februar-2027-fur-die-bestellung-eines-hauptklagers-in-der-ipo-sammelklage-2)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-recuerda-a-los-inversores-de-applied-aerospace-defense-la-fecha-limite-del-22-de-febrero-de-2027-para-solicitar-ser-demandante-principal-en-la-accion-colectiva-sobre-la-opi-2)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-rappelle-aux-investisseurs-dapplied-aerospace-defense-la-date-limite-du-22-fevrier-2027-pour-devenir-demandeur-principal-dans-le-recours-collectif-lie-a-lintroduction-en-bourse)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-relembra-aos-investidores-da-applied-aerospace-defense-o-prazo-de-22-de-fevereiro-de-2027-para-se-candidatarem-como-autor-principal-em-acao-coletiva-sobre-ipo)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/kaplan-fox-class-action-against-applied-aerospace-defense-highlights-ipo-disclosure-risks)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-alerts-applied-aerospace-investors-to-february-2027-lead-plaintiff-deadline-in-ipo-class-action)
-
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/applied-aerospace-defense-faces-securities-class-action-over-ipo-disclosures)
-
-Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-kilsheimer-llp-alerts-applied-aerospace-defense-investors-to-upcoming-lead-plaintiff-deadline-in-class-action-lawsuit)
-
-Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/applied-aerospace-ipo-investors-face-february-2027-lead-plaintiff-deadline-in-securities-class-action)
-
-Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/kaplan-fox-class-action-against-applied-aerospace-defense-alleges-ipo-misstatements)
-
-Pickup - [https://news.yonkersdailynews.com/curated](https://news.yonkersdailynews.com/curated/class-action-against-applied-aerospace-defense-challenges-ipo-disclosures)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/31/dashM6Hh.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/2612/31/knoblW5e.webp)

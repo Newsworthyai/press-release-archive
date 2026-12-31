@@ -1,33 +1,37 @@
-# US DOE Gives Five Towns in North Carolina Grants for Renewable Energy
+# AINewsBreaks – GridAI Power Corp. (NASDAQ: GRDX) Acquires Platform to Fuel AI Data Center Expansion
 
-Five rural communities in North Carolina have received a combined $575,000 grant from the Department of Energy to explore renewable energy projects aimed at improving electricity reliability and reducing household energy costs. The funding will support Robersonville, Scotland Neck, Farmville, Louisburg, and Enfield as they develop plans for community microgrids over the next two years.
+GridAI (NASDAQ: GRDX) has completed its acquisition of Wyoming-based Pronghorn Resources LLC, giving the company direct access to a substantial natural gas production and infrastructure platform as it expands into the rapidly growing AI data center energy market. Pronghorn brings approximately 100 million cubic feet per day of gross natural gas production, more than 450 miles of pipeline infrastructure and an estimated 2 trillion cubic feet of proved, probable and possible reserves. GridAI plans to leverage these assets to develop dedicated natural gas-fired electricity generation for AI data centers, initially targeting 300 megawatts of power delivery in 2027, with longer-term ambitions to support multi-gigawatt campuses. The acquisition marks a strategic shift toward an integrated energy business combining natural gas production, power generation and AI-powered energy management technology. GridAI also secured exclusive Wyoming territorial rights under its arrangement with 1st American Nuclear Co., providing a potential longer-term opportunity in advanced nuclear power, although natural gas generation remains its immediate priority.
 
- These towns show that communities are hungry for new energy solutions. As time goes by, novel innovations like the natural hydrogen being explored by companies like MAX Power Mining Corp. (CSE: MAXX) (OTC: MAXXF) (FSE: 89N) could come in handy to address the…
+ To view the full article, visit https://ibn.fm/TfnNX
 
- Read More>>
+ About GridAI Power Corp.
 
- About MiningNewsWire
+ GridAI is developing an integrated energy and infrastructure platform focused on supporting large-scale electricity demand from artificial intelligence, data centers, and other energy-intensive industries. The company’s strategy emphasizes access to energy resources, dedicated generation infrastructure, and long-term power development opportunities.
 
- MiningNewsWire (“MNW”) is a specialized communications platform with a focus on developments and opportunities in the Global Mining and Resources sectors. It is one of 70+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, MNW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists and the general public. By cutting through the overload of information in today’s market, MNW brings its clients unparalleled recognition and brand awareness.
+ NOTE TO INVESTORS: The latest news and updates relating to GRDX are available in the company’s newsroom at https://ibn.fm/GRDX
 
- MNW is where breaking news, insightful content and actionable information converge.
+ About AINewsWire
 
- To receive SMS alerts from MiningNewsWire, text “BigHole” to 888-902-4192 (U.S. Mobile Phones Only)
+ AINewsWire (“AINW”) is a specialized communications platform with a focus on the latest advancements in artificial intelligence (“AI”), including the technologies, trends and trailblazers driving innovation forward. It is one of 75+ brands within the Dynamic Brand Portfolio @ IBN that delivers: (1) access to a vast network of wire solutions via InvestorWire to efficiently and effectively reach a myriad of target markets, demographics and diverse industries; (2) article and editorial syndication to 5,000+ outlets; (3) enhanced press release enhancement to ensure maximum impact; (4) social media distribution via IBN to millions of social media followers; and (5) a full array of tailored corporate communications solutions. With broad reach and a seasoned team of contributing journalists and writers, AINW is uniquely positioned to best serve private and public companies that want to reach a wide audience of investors, influencers, consumers, journalists, and the general public. By cutting through the overload of information in today’s market, AINW brings its clients unparalleled recognition and brand awareness.
 
- For more information, please visit https://www.MiningNewsWire.com
+ AINW is where breaking news, insightful content and actionable information converge.
 
- Please see full terms of use and disclaimers on the MiningNewsWire website applicable to all content provided by MNW, wherever published or republished: https://www.MiningNewsWire.com/Disclaimer
+ To receive SMS alerts from AINewsWire, text “AI” to 888-902-4192 (U.S. Mobile Phones Only)
 
- MiningNewsWireLos Angeles, CAwww.MiningNewsWire.com310.299.1717 OfficeEditor@MiningNewsWire.com
+ For more information, please visit www.AINewsWire.com
 
- MiningNewsWire is powered by IBN 
+ Please see full terms of use and disclaimers on the AINewsWire website applicable to all content provided by AINW, wherever published or re-published: https://www.AINewsWire.com/Disclaimer
+
+ AINewsWireAustin, Texaswww.AINewsWire.com512.354.7000 OfficeEditor@AINewsWire.com
+
+ AINewsWire is powered by IBN 
 
 ---
 
-[Original/Source Press Release](https://rss.investorbrandnetwork.com/mnw/us-doe-gives-five-towns-in-north-carolina-grants-for-renewable-energy/)
+[Original/Source Press Release](https://rss.investorbrandnetwork.com/ainw/ainewsbreaks-gridai-power-corp-nasdaq-grdx-acquires-platform-to-fuel-ai-data-center-expansion/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/nc-towns-get-575k-doe-grant-for-microgrids/17a933d2511ae37a3bdd5affa36cbc3c) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/gridai-acquires-pronghorn-to-power-ai-data-centers-with-natural-gas/661695a854c385ee7f42c5660daf345a) 
 
  
 
@@ -35,4 +39,4 @@ Five rural communities in North Carolina have received a combined $575,000 grant
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/31/tallnBP9.webp)
+![Blockchain Registration](https://cdn.newsramp.app/ibn/qrcode/2612/31/even634s.webp)
