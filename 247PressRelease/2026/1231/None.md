@@ -1,0 +1,18 @@
+# CanopyLAB Enters 2027 With Co-Founder Sahra-Josephine Hjorth Continuing as Chairman
+
+MEXICO CITY, MEXICO, December 31, 2026 /24-7PressRelease/ -- CanopyLAB LLC enters 2027 with co-founder Sahra-Josephine Hjorth continuing as Chairman, at a time when education technology, or EdTech, faces unprecedented change.  Sahra-Josephine Hjorth co-founded CanopyLAB in 2015. As CEO, she led a team across five countries, and CanopyLAB reached more than 500,000 learners in over 90 countries. In 2019 she invented AICATO, which CanopyLAB launched as the world's first AI course authoring tool. Over 120 NGOs have worked with CanopyLAB. She later moved from CEO to Chairman.  In her 2026 essay series "How 90% of EdTech Disappears," she sets out where the industry is going after generative AI.  "People have not stopped learning," says Sahra-Josephine Hjorth. "What is disappearing is the need for so many separate companies to deliver it. We may learn more using technology than ever before while buying less EdTech than ever."  She describes the change through what she calls the Five Cs of disappearance: Capital, Compression, Container, Customer and Category. Investors move their money elsewhere. Fewer companies do the same work. People keep learning, but no longer inside a separate platform. The largest customers begin to build what they used to buy. In the end, the job is absorbed by companies that were never in the industry.  Sahra-Josephine Hjorth expects the largest customers to form coalitions that cut out the software provider. For twenty years, schools could demand changes from an EdTech company because they could always buy from another one, and she warns that they are losing that power. She advises governments to own each student's record and rent the software around it. She also expects professional and academic credentials to become the most fought-over part of education between now and 2029.  "A student can make her own version of almost everything EdTech sold her school," says Sahra-Josephine Hjorth. "What she cannot make for herself is an employer's trust in what she learned."  Her advice to EdTech boards is to ask management one question: who could walk away from this company and still chooses it?  "As Chairman, it is my job to make sure that CanopyLAB can answer that question too," says Sahra-Josephine Hjorth.  The essays are available at https://sahra-josephine.com/blog. CanopyLAB LLC will launch new software in 2027, replacing its current products.  About CanopyLAB CanopyLAB LLC is a learning technology company registered in the United States. The first CanopyLAB company was co-founded by Sahra-Josephine Hjorth in 2015. More information at https://www.canopylab.com.  About Sahra-Josephine Hjorth Sahra-Josephine Hjorth is a Danish entrepreneur and AI advisor. She is co-founder and Chairman of CanopyLAB LLC, a member of the faculty at Singularity University, and an Obama Foundation Leader. She writes at https://sahra-josephine.com. 
+
+---
+
+[Original/Source Press Release](https://www.24-7pressrelease.com/press-release/541680/canopylab-enters-2027-with-co-founder-sahra-josephine-hjorth-continuing-as-chairman)
+                    
+
+[Newsramp.com TLDR](https://newsramp.com/curated-news/canopylab-enters-2027-as-chairman-warns-90-of-edtech-may-disappear/371005f5205f21e2b178bbf837146bc4) 
+
+ 
+
+ 
+
+
+
+![Blockchain Registration](https://cdn.newsramp.app/24-7PressRelease/qrcode/2612/31/divewIWD.webp)
