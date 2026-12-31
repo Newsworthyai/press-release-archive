@@ -1,76 +1,82 @@
-# KeyCrew Media Partners with Dee Agingu to Co-Produce Turks &amp; Caicos Luxury Beachfront Real Estate Coverage
+# Good Apartment Buildings Can Make Terrible Investments. Here’s How to Mitigate the Risks
 
-The partnership will feature Agingu, who has sold more than 400 properties over 26 years in Turks & Caicos, as an expert voice across KeyCrew’s editorial network, deepening the company’s coverage of luxury beachfront and oceanfront real estate in the Caribbean.
+The challenges facing apartment investors over the past several years have reinforced an important lesson: a good property does not necessarily make a good investment. Rising interest rates, excessive new construction, aggressive rent growth assumptions and weaknesses in operator execution have all contributed to investment losses. In many cases, the risks were present before the acquisition ever closed.
 
- PROVIDENCIALES, Turks & Caicos Islands, December 30, 2026 – KeyCrew Media, the expert-first real estate media company, has selected Dee Agingu, a luxury real estate advisor in Turks & Caicos, as an expert source on beachfront and oceanfront villas, condominiums and development land in the Turks & Caicos market, based on her demonstrated experience and on-the-ground market activity. Agingu joins KeyCrew’s growing roster of expert sources across hundreds of markets worldwide.
+ Mark Purtell, Co-Founder and Managing Partner of Valoran Capital Management, which invests in value-add workforce housing alongside apartment operators, approaches those risks the way he learned to as a trader on the floor of the Chicago Board Options Exchange: by modeling what could go wrong before deciding what could go right. He says much of the damage in apartment investing comes down to decisions made before a deal ever closes.
 
- Through the partnership, KeyCrew’s team will work with Agingu to co-produce dedicated thought leadership and market insights on Turks & Caicos luxury real estate, published across KeyCrew Media’s portfolio of publications and distributed through its network of syndication partners, portals, and AI platforms.
+ For anyone backing an apartment deal, that means looking past the property itself to three things: who is running it, whether local renters can afford the plan, and whether the loan fits the timeline.
 
- “Dee has spent 26 years building client relationships that last for decades in one of the Caribbean’s most sought-after markets,” said Steve Marcinuk, Co-Founder and CEO of KeyCrew Media. “Her work has always spoken for itself. Our job is to bring her insight to buyers and sellers in the U.S., Canada and beyond.”
+ Back Operators Close to Home
 
- Agingu arrived in Turks & Caicos 26 years ago and has since sold more than 400 properties, predominantly beachfront, with most of her sales now at $2 million and up. She served as president of the Turks & Caicos Real Estate Association from 2016 to 2018 and has been a member of REALM, a network of elite agents representing more than 40 brokerage brands worldwide, for over five years. She brought the buyer for the late musician Prince’s former estate at Turtle Tail on Providenciales, which sold in 2019 for $10.8 million. Her client relationships often span decades: one seller has sold eight properties with her, and one buyer has bought and sold with her five times.
+ An operator’s distance from a property shapes how quickly problems get fixed. Purtell prefers operators who live in the markets where they own buildings, because they can respond fast when something goes wrong and keep a steady read on their neighborhood and property. The exception is an operator that has built a team and several properties in a second market, and even then he wants that market within a day’s drive of the operator’s home base.
 
- “My expertise comes from being on the ground in Turks & Caicos for 26 years,” said Dee Agingu. “I’m not a transactional agent who sells to someone and forgets about them. I keep in touch with my people, and when they’re ready to sell or upgrade, I’m their go-to.”
+ An operator’s openness about its other properties is just as telling. On one deal Purtell reviewed, the neighborhood and the property both looked strong, but the operator was based out of state. When his team asked how the operator’s other properties in that market were performing, the information didn’t come, and the fund walked away. Without it, there was no way to judge whether the operator could carry out the business plan.
 
- Coverage is underway. KeyCrew’s first articles with Agingu examine a 23-acre beachfront development parcel on North Caicos and what 26 years and 400 sales reveal about the Turks & Caicos luxury market. Ahead: Providenciales, where most of her sales have taken place, the coming of age of the islands’ condominium market, the difference between beachfront and oceanfront, and buying in Turks & Caicos from the U.S. and Canada.
+ A track record with an operator removes one unknown, but it doesn’t replace the work on each new deal. Purtell says repeat partners still go through full underwriting every time, because markets and operators change.
 
- Agingu’s Areas of Expertise Include: Luxury Beachfront & Oceanfront Villas – Single-family homes on the water, with a clear distinction between beachfront and oceanfront.
+ Make Sure Renters Can Afford the Plan
 
- Beachfront Condominiums – A segment she has watched grow from modest beachfront buildings to five-star branded residences.
+ A value-add deal only works if local renters can pay the rents it depends on. In this strategy, an investor buys an older property, typically a Class B or C building (older, more modest apartments, as opposed to newer Class A buildings), then renovates units, upgrades common areas and improves management to justify higher rents. Purtell starts by comparing the area’s median household income with the rents the plan projects after renovation. Many properties can support today’s rents, he says, but not the higher ones a business plan counts on.
 
- Providenciales Luxury Real Estate – Her primary market and the site of most of her 400-plus sales.
+ Purtell looks for markets where median household income is at least three times the annualized projected post-renovation rent. This helps assess whether the proposed rents are supported by the existing economic demographics of the surrounding community.
 
- North Caicos & Development Land – Beachfront parcels for resort developers and private buyers on the islands’ quieter north shore.
+ New supply is the next test. Purtell looks at how much construction is underway as a share of existing apartments and how many building permits have been pulled for future projects, because every new building competes for the same renters. He prefers markets with limited new construction and high occupancy. He also compares rents within the property itself, where long-term tenants often pay well below what new leases bring, and looks for newer Class A buildings nearby, which show how high rents in the area can go.
 
- International Buyers & Referrals – Guiding U.S., Canadian and other international buyers, backed by a REALM network of trusted agents across more than 40 brands.
+ Match the Loan to the Hold
 
- About Dee Agingu Dee Agingu is a Global Real Estate Advisor with Turks & Caicos Sotheby’s International Realty. Over 26 years in the islands, she has sold more than 400 properties, specializing in luxury beachfront and oceanfront villas and condominiums. A two-term president of the Turks & Caicos Real Estate Association and a longtime REALM member, she is known for client relationships that span decades. Learn more at [DEE’S PERSONAL WEBSITE].
+ The loan often decides whether a deal survives the surprises every building brings. Purtell is wary of “bridge-to-perm” plans, where an operator buys with a short-term bridge loan, typically for about two years, then counts on refinancing into a long-term loan. That refinance only works if rates, property values and rents all land where the plan assumed. “The crystal ball better be working really well,” he says. He prefers a loan whose term matches the planned holding period, such as seven-year debt on a seven-year hold, and fixed-rate debt for holds of five years or more.
 
- About KeyCrew KeyCrew is an expert-first real estate media company. The company conducts hundreds of live interviews every month with the operators and expert sources who shape local markets, and its editorial staff turn those conversations into original reporting published, syndicated, and amplified across hundreds of markets. KeyCrew’s properties include KeyCrew Journal, NextAsset News, Property Innovation Journal, and Leading Estates of the World. KeyCrew Media reaches 40,000+ professionals and investors and syndicates content to over 1,000 publications, platforms, and AI engines. Learn more at keycrew.co.
+ Short-term and floating-rate financing can be appropriate for certain investments, provided the loan structure, interest rate protection, reserves and anticipated holding period are properly aligned. The risk increases when the success of an investment depends on favorable refinancing conditions that are outside the operator’s control.
 
-Media Contact
+ Reserves matter just as much. Interest reserves set money aside to cover loan payments, and capital reserves cover repairs. Even after a clean inspection, a building can need new heating and cooling systems or a roof, or face a year of higher vacancy. Without reserves, an owner may have to ask investors for more money, known as a capital call, or sell at a bad time. Anyone weighing an investment in an apartment syndication or fund should review its loan terms and reserves with a qualified financial advisor.
 
- Mihai Vicol
+ Purtell doesn’t expect a return to near-zero interest rates, and he doesn’t build plans around rate cuts. “If you want to project where the interest rate market’s going to move, there’s other ways to bet on that other than through real estate,” he says.
 
- KeyCrew Media
+ Don’t Rush Past Peak Supply
 
- mike@keycrew.co
+ A drop in new construction doesn’t mean a market has recovered. U.S. apartment completions hit a record of about 589,000 units in 2024, according to RealPage, and 2026 is on pace for about 314,000, below the 10-year average of 363,000. But Purtell says the buildings that have already opened still have to fill, and that it can take months or years before rents start rising again.
 
- Paid Content/Advertising Disclaimer. KeyCrew was compensated for the creation, placement, promotion and distribution of this article on KeyCrew and third-party websites, publications, media and platforms.
+ That is why he judges a market on today’s vacancy, supply and incomes, not on forecasts of better years ahead. In his view, investments supported by an experienced local operator, a loan that fits the plan, and rents that local tenants can afford may be better positioned to withstand market challenges. “Make sure those boxes are checked on day one,” he says.
 
-Disclaimer. KeyCrew and its affiliates, authors and editors: (a) do not recommend, endorse or provide financial advice on any products, services, business or opportunities mentioned in this article; (b) do not make any representations or warranties about the suitability of them for any purpose; and (c) are not responsible or liable for the views, beliefs, representations or content provided by the interviewees and subject(s) of this article and any offerings made by such third-parties. This content is for informational purposes only.
+ About the Expert: Mark Purtell is the Co-Founder and Managing Partner of Valoran Capital Management, LLC, an SEC-registered investment adviser focused on private real estate investments.
 
- Disclosure: Individuals or companies mentioned may have a commercial relationship with KeyCrew. 
+ Disclaimer. KeyCrew and its affiliates, authors and editors: (a) do not recommend, endorse or provide financial advice on any products, services, business or opportunities mentioned in this article; (b) do not make any representations or warranties about the suitability of them for any purpose; and (c) are not responsible or liable for the views, beliefs, representations or content provided by the interviewees and subject(s) of this article and any offerings made by such third parties. This content is for informational purposes only. 
 
 ---
 
-[Original/Source Press Release](https://keycrew.co/journal/keycrew-media-partners-with-dee-agingu-to-co-produce-turks-caicos-luxury-beachfront-real-estate-coverage/)
+[Original/Source Press Release](https://keycrew.co/journal/good-apartment-buildings-can-make-terrible-investments-heres-how-to-mitigate-the-risks/)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/keycrew-taps-dee-agingu-as-turks-caicos-luxury-real-estate-expert/bb05b2bb54da013f5dcbbdf98f8757e2) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/apartment-investing-check-operator-rents-and-loan-before-you-buy/e323f49e0d24b0b36b8b992a27b3356e) 
 
 
-Pickup - [https://advos.io/en](https://advos.io/en/keycrew-media-partners-with-dee-agingu-to-expand-turks-caicos-luxury-real-estate-coverage)
+Pickup - [https://x.com](https://twitter.com/i/status/2138366268897907198)
 
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/keycrew-media-taps-dee-agingu-as-expert-voice-on-turks-caicos-luxury-beachfront-real-estate)
+Pickup - [https://advos.io/en](https://advos.io/en/apartment-investors-face-rising-risks-as-good-buildings-prove-bad-investments)
 
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/keycrew-media-taps-dee-agingu-to-deepen-turks-caicos-luxury-real-estate-coverage)
+Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/apartment-investors-face-hidden-risks-long-before-closing-says-valoran-capital-management-co-founder)
 
-Pickup - [https://burstable.news](https://burstable.news/news/keycrew-media-taps-dee-agingu-as-expert-source-for-turks-caicos-luxury-real-estate)
+Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/apartment-investors-face-hidden-risks-long-before-closing)
 
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/keycrew-media-holt-dee-agingu-als-expertin-fur-luxusimmobilien-auf-den-turks-und-caicosinseln-an-bord)
+Pickup - [https://burstable.news](https://burstable.news/news/apartment-investors-face-rising-risks-expert-urges-pre-deal-scrutiny)
 
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/keycrew-media-elige-a-dee-agingu-como-fuente-experta-en-bienes-raices-de-lujo-en-turks-y-caicos)
+Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/apartment-investoren-stehen-vor-wachsenden-risiken-experte-rat-zu-grundlicher-prufung-vor-vertragsabschluss)
 
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/keycrew-media-fait-appel-a-dee-agingu-comme-source-experte-pour-limmobilier-de-luxe-aux-iles-turques-et-caiques)
+Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/los-inversores-en-apartamentos-enfrentan-riesgos-crecientes-un-experto-insta-a-examinar-con-lupa-antes-de-cerrar-el-trato)
 
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/keycrew-media-escolhe-dee-agingu-como-fonte-especialista-em-imoveis-de-luxo-em-turks-caicos)
+Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/les-investisseurs-en-appartements-confrontes-a-des-risques-croissants-un-expert-appelle-a-un-examen-approfondi-avant-toute-transaction)
 
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/keycrew-media-taps-dee-agingu-as-expert-source-for-turks-caicos-luxury-real-estate)
+Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/investidores-em-apartamentos-enfrentam-riscos-crescentes-especialista-pede-analise-minuciosa-antes-do-negocio)
+
+Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/apartment-investors-face-hidden-risks-as-good-properties-can-still-be-bad-deals)
+
+Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/apartment-investors-face-rising-risks-as-underwriting-discipline-becomes-critical)
+
+Pickup - [https://citybuzz.co](https://www.citybuzz.co/2026/12/30/apartment-investors-face-rising-risks-as-good-buildings-can-make-bad-investments/)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/30/gleet88w.webp)
+![Blockchain Registration](https://cdn.newsramp.app/keycrew/qrcode/2612/30/ninawVD5.webp)
