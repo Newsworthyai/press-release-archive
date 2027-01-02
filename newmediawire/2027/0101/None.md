@@ -1,18 +1,22 @@
-# Kaplan Fox Encourages Applied Aerospace &amp; Defense, Inc. (NYSE: AADX) Investors Seeking Recovery to Contact the Firm Before February 22, 2027
+# Kaplan Fox Urges Stryker Corporation (NYSE: SYK) Investors to Contact the Firm Before the Deadline on February 22, 2027
 
-NEW YORK, NY - January 1, 2027 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Applied Aerospace & Defense, Inc. (“Applied” or the “Company”) (NYSE: AADX) on behalf of investors that purchased or otherwise acquired Applied common stock pursuant and/or traceable to the registration statement and prospectus (collectively, the “Registration Statement”) issued in connection with the Company’s June 3, 2026 initial public offering (the “IPO”).
+NEW YORK, NY - January 1, 2027 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP announces that a class action lawsuit has been filed against Stryker Corporation (“Stryker” or the “Company”) (NYSE: SYK) on behalf of investors that purchased or otherwise acquired Stryker common stock between April 10, 2026 and September 7, 2026 (the “Class Period”).
 
  CLICK HERE TO JOIN THE CASE
 
- If you are an investor in Applied and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
+ If you are an investor in Stryker and have suffered losses, you may CLICK HERE to contact us. You may also contact Kaplan Fox by emailing pmayer@kaplanfox.com or by calling (646) 315-9003.
 
- ![](http://newmediawire.s3.amazonaws.com/6b34296eda846f752dd2ee7e_1)
+ ![](http://newmediawire.s3.amazonaws.com/6b2c8a68da846f752dd2ee61_1)
 
  DEADLINE REMINDER: If you are a member of the proposed Class, you may move the court no later than February 22, 2027 for an opportunity to be lead plaintiff for the purported class. If you have losses we encourage you to contact us to learn more about the lead plaintiff process. You need not seek to become a lead plaintiff in order to share in any possible recovery.
 
- According to the complaint, Applied designs, engineers, manufactures, repairs, and overhauls highly specialized components and subsystems used in aerospace and defense platforms and conducted its IPO on June 3, 2026 by selling approximately 34.15 million shares of common stock at a price of $20.00 per share, generating net proceeds of $635.6 million for the Company after deducting underwriting discounts, commissions, and offering expenses.
+ Stryker is a global medical device company. According to the complaint, in February 2025, Stryker acquired Inari Medical, Inc. (“Inari”) for approximately $4.9 billion. Inari’s devices, which physicians use to remove potentially life-threatening blood clots, are part of Stryker’s Peripheral Vascular (“PV”) business. On March 11, 2026, Stryker disclosed a cyberattack (the “Cyberattack”) that disrupted its information technology systems worldwide. In response, Stryker suspended manufacturing operations, including at the plant that produced most of Inari’s devices.
 
- Further, according to the complaint, the registration statement and prospectus for the IPO were materially false and misleading and omitted to state, among other things, (i) that Applied was experiencing significant supply-chain constraints, including shortages of critical raw materials and component parts, and delays in qualifying alternative suppliers, (ii) was experiencing difficulties obtaining necessary government and customer approvals, jeopardizing its ability to timely perform existing rotorcraft aftermarket contracts and recognize the associated revenue, and (3) had overstated its operational readiness, and ability to efficiently scale production.
+ According to the Complaint, Defendants’ statements during the Class Period about Stryker’s recovery from the Cyberattack and its ability to produce and supply Inari devices were materially false and misleading when made because they failed to disclose that (i) Stryker continued to experience significant difficulties integrating Inari’s operations, including unresolved deficiencies in manufacturing processes and systems, (ii) the Cyberattack exacerbated these integration problems, significantly impairing Stryker’s ability to restore production at Inari’s primary manufacturing facility, and (iii) these production constraints impaired Stryker’s ability to meet customer demand and replenish inventories, exposing the Company to substantial backorders, lost sales, and market share losses.
+
+ The truth allegedly began to emerge after the market closed on July 30, 2026 in connection with Stryker’s announcement of financial results for the second quarter of 2026. During the earnings call, Stryker allegedly disclosed that production problems at the single manufacturing facility responsible for producing most of Inari’s products had caused significant supply disruption in Stryker’s PV business. The disruption allegedly resulted in substantial backorders and lost sales during the quarter and contributed to a 6.7% year-over-year decline in U.S. Vascular organic sales. On this news, Stryker shares fell $22.34 per share, or 6.4%, to close at $325.70 on July 31, 2026.
+
+ Then, on September 8, 2026, according to the complaint, Stryker disclosed that the same supply disruption had persisted longer than expected and would likely extend into the fourth quarter. The resulting shortages continued to impair Stryker’s ability to supply existing customers and win new business. On this news, Stryker shares fell $26.70 per share, or 8.8%, to close at $276.43 on September 8, 2026.
 
  CLICK HERE TO LEARN MORE
 
@@ -34,55 +38,19 @@ NEW YORK, NY - January 1, 2027 (NEWMEDIAWIRE) - Kaplan Fox & Kilsheimer LLP anno
 
  Contacting or submitting information to Kaplan Fox & Kilsheimer LLP does not create an attorney-client relationship, nor an obligation on the part of Kaplan Fox to retain you as a client.
 
- https://www.kaplanfox.com/case/applied-aerospace-and-defense-aadx-class-action/ 
+ https://www.kaplanfox.com/case/stryker-syk-class-action/ 
 
 ---
 
-[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-encourages-applied-aerospace-defense-inc-nyse-aadx-investors-seeking-recovery-to-contact-the-firm-before-february-22-2027-7092218)
+[Original/Source Press Release](https://www.newmediawire.com/news/kaplan-fox-urges-stryker-corporation-nyse-syk-investors-to-contact-the-firm-before-the-deadline-on-february-22-2027-7092226)
                     
 
-[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo/750fe856d5cb3d557333e2cbcbd2c27d) 
+[Newsramp.com TLDR](https://newsramp.com/curated-news/kaplan-fox-files-stryker-class-action-over-inari-supply-woes/f0cbab127896dd4aa8f0ece640196761) 
 
-
-Pickup - [https://citybuzz.co](https://www.citybuzz.co/2027/01/01/kaplan-fox-alerts-applied-aerospace-defense-investors-to-february-2027-lead-plaintiff-deadline-in-ipo-class-action/)
-
-Pickup - [https://advos.io/en](https://advos.io/en/kaplan-fox-files-class-action-against-applied-aerospace-defense-over-ipo-disclosures-2)
-
-Pickup - [https://ai-industrynews.com](https://ai-industrynews.com/news/applied-aerospace-defense-investors-face-february-22-lead-plaintiff-deadline-in-ipo-class-action)
-
-Pickup - [https://bayareametrowire.com](https://bayareametrowire.com/news/kaplan-fox-class-action-against-applied-aerospace-defense-alleges-ipo-misstatements-2)
-
-Pickup - [https://news.buffalodailytribune.com/curated](https://news.buffalodailytribune.com/curated/applied-aerospace-defense-faces-securities-class-action-over-june-2026-ipo-disclosures)
-
-Pickup - [https://burstable.news](https://burstable.news/news/kaplan-fox-alerts-applied-aerospace-defense-investors-to-february-22-2027-lead-plaintiff-deadline-in-ipo-class-action)
-
-Pickup - [https://platzennachrichten.de/nachrichten](https://platzennachrichten.de/nachrichten/kaplan-fox-informiert-anleger-von-applied-aerospace-defense-uber-die-frist-zum-22-februar-2027-fur-die-bestellung-als-hauptklager-in-der-ipo-sammelklage)
-
-Pickup - [https://estallarnoticias.com/noticias](https://estallarnoticias.com/noticias/kaplan-fox-alerta-a-los-inversores-de-applied-aerospace-defense-sobre-el-plazo-del-22-de-febrero-de-2027-para-ser-demandante-principal-en-la-accion-colectiva-por-la-opi)
-
-Pickup - [https://actueclair.com/actualites](https://actueclair.com/actualites/kaplan-fox-alerte-les-investisseurs-dapplied-aerospace-defense-sur-la-date-limite-du-22-fevrier-2027-pour-devenir-demandeur-principal-dans-laction-collective-liee-a-lipo)
-
-Pickup - [https://oestouro.com/noticias](https://oestouro.com/noticias/kaplan-fox-alerta-investidores-da-applied-aerospace-defense-sobre-prazo-de-22-de-fevereiro-de-2027-para-requerer-posicao-de-autor-principal-em-acao-coletiva-sobre-ipo)
-
-Pickup - [https://chicagometrowire.com](https://chicagometrowire.com/news/applied-aerospace-defense-investors-face-february-22-lead-plaintiff-deadline-in-ipo-class-action)
-
-Pickup - [https://dallasmetrowire.com](https://dallasmetrowire.com/news/applied-aerospace-investors-face-february-22-lead-plaintiff-deadline-in-ipo-class-action)
-
-Pickup - [https://ecs.burstable.news/business-news](https://ecs.burstable.news/business-news/kaplan-fox-alerts-applied-aerospace-investors-to-february-2027-lead-plaintiff-deadline-in-ipo-class-action-2)
-
-Pickup - [https://legal.in-focus.news/legal-news](https://legal.in-focus.news/legal-news/applied-aerospace-defense-faces-securities-class-action-over-ipo-disclosures-2)
-
-Pickup - [https://news.longbeachdailynews.com/curated](https://news.longbeachdailynews.com/curated/kaplan-fox-class-action-against-applied-aerospace-defense-alleges-ipo-misstatements-investor-lead-plaintiff-deadline-set-for-february-22-2027)
-
-Pickup - [https://news.newyorkdailytribune.com/curated](https://news.newyorkdailytribune.com/curated/applied-aerospace-defense-class-action-alleges-ipo-misstatements-on-supply-chain-and-approvals)
-
-Pickup - [https://news.rochesternewsdaily.com/curated](https://news.rochesternewsdaily.com/curated/applied-aerospace-defense-investors-face-february-22-2027-lead-plaintiff-deadline-in-ipo-class-action)
-
-Pickup - [https://news.yonkersdailynews.com/curated](https://news.yonkersdailynews.com/curated/applied-aerospace-faces-securities-class-action-over-ipo-disclosures)
  
 
  
 
 
 
-![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/271/1/silk7PQN.webp)
+![Blockchain Registration](https://cdn.newsramp.app/newmediawire/qrcode/271/1/loftfU5z.webp)
